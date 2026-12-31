@@ -47,8 +47,8 @@
   {"i":3,"t":"Años de experiencia, y la pregunta ganó por conocimiento del oficio."},
   {"i":2,"t":"\"Así lo hacemos en mi equipo\" no aparece como opción. Ya busqué."}
  ]},
- "fallo.limite": {"cuando": "Falló valores límite", "mensajes": [
-  {"i":2,"t":"Te pasaste por uno. Qué ironía, tratándose de valores límite."},
+ "fallo.limite": {"cuando": "Falló valor frontera", "mensajes": [
+  {"i":2,"t":"Te pasaste por uno. Qué ironía, tratándose de valores frontera."},
   {"i":2,"t":"El defecto estaba en el borde. Tú también, pero del otro lado."},
   {"i":2,"t":"Los límites son para probarlos, no para ignorarlos."},
   {"i":1,"t":"Escribe primero las particiones y después sus bordes. En ese orden no falla."},
@@ -90,11 +90,11 @@
   {"i":2,"t":"Ejecutaste primero lo que dependía de lo que venía después. Ambicioso."},
   {"i":3,"t":"Pusiste de último lo más riesgoso. Producción te lo agradece desde el hospital."}
  ]},
- "fallo.reporte": {"cuando": "Falló reporte de defectos", "mensajes": [
-  {"i":2,"t":"Con ese reporte, desarrollo responde \"en mi máquina funciona\". Y con razón."},
+ "fallo.reporte": {"cuando": "Falló informe de defecto", "mensajes": [
+  {"i":2,"t":"Con ese informe, desarrollo responde \"en mi máquina funciona\". Y con razón."},
   {"i":1,"t":"Piensa qué necesita quien va a corregir: pasos, esperado, obtenido y ambiente."},
   {"i":2,"t":"\"No funciona, por favor revisar\". Así suena esa respuesta."},
-  {"i":3,"t":"Ese reporte vuelve como \"no reproducible\" antes de que sueltes el mouse."}
+  {"i":3,"t":"Ese informe vuelve como \"no reproducible\" antes de que sueltes el mouse."}
  ]},
  "fallo.conceptos": {"cuando": "Confundió error, defecto y fallo", "mensajes": [
   {"i":2,"t":"Error, defecto, fallo... total, son sinónimos. Bueno, no. Justo ese es el capítulo."},

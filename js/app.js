@@ -67,9 +67,11 @@ function anotar(p, ok, extra = {}) {
 }
 
 // ---------- Pregunta ----------
+// Busca el término como palabra completa, en singular o plural y con o sin artículo ("caso(s) de (la) prueba")
+const patron = (s) => new RegExp(`(?<!\\p{L})${s.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/^(\S+) /, '$1(?:e?s)? ').replace(/ de /g, ' del? (?:la )?')}(?:e?s)?(?!\\p{L})`, 'u');
 function terminos(p) {
-  const t = [p.enunciado, ...Object.values(p.opciones), ...(p.tabla ? p.tabla.flat() : [])].join(' ').toLowerCase();
-  return glosario.filter((g) => t.includes(g.es.toLowerCase()) || (g.variantes || []).some((v) => t.includes(v.toLowerCase())));
+  const t = [p.enunciado, p.pregunta, ...Object.values(p.opciones), ...(p.tabla ? p.tabla.flat() : [])].join(' ').toLowerCase();
+  return glosario.filter((g) => { g.re ||= [g.es, ...(g.variantes || [])].map(patron); return g.re.some((r) => r.test(t)); });
 }
 const tabla = (p) => (p.tabla ? `<div class="tabla"><table><thead><tr>${p.tabla[0].map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${p.tabla.slice(1).map((f) => `<tr>${f.map((c, i) => (i ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>` : '');
 function cuerpo(p, orden, sel, { revela = false } = {}) {
