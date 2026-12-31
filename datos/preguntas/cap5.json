@@ -1,0 +1,1455 @@
+[
+{
+ "id": "C5-001",
+ "cap": 5,
+ "oa": "FL-5.1.2",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "5.1.2",
+ "enunciado": "¿Qué hace un probador durante la planificación de la liberación (release)?",
+ "opciones": {
+  "a": "Ayudar a escribir historias comprobables y criterios de aceptación",
+  "b": "Dividir las historias de la iteración en tareas de prueba",
+  "c": "Definir la comprobabilidad detallada de cada historia de la iteración",
+  "d": "Cerrar los informes de defecto que quedaron abiertos"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "En la planificación de la liberación, los probadores ayudan a escribir historias y criterios comprobables, participan en los análisis de riesgos, estiman el esfuerzo de prueba, definen el enfoque y planifican la prueba de la liberación.",
+ "distractores": {
+  "b": "Es propio de la planificación de la iteración.",
+  "c": "También corresponde a la planificación de la iteración.",
+  "d": "Es parte de la gestión de defectos, no de esta planificación."
+ }
+},
+{
+ "id": "C5-002",
+ "cap": 5,
+ "oa": "FL-5.1.2",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "5.1.2",
+ "enunciado": "¿Cuáles DOS actividades hace un probador en la planificación de la iteración?",
+ "opciones": {
+  "a": "Estimar el esfuerzo de todas las tareas de prueba",
+  "b": "Redefinir la lista de trabajo del producto completa",
+  "c": "Dividir las historias de usuario en tareas, en especial de prueba",
+  "d": "Planificar las pruebas de toda la liberación",
+  "e": "Redactar el informe de compleción de la prueba"
+ },
+ "respuesta": [
+  "a",
+  "c"
+ ],
+ "explicacion": "En la planificación de la iteración, los probadores analizan en detalle los riesgos de las historias, determinan su comprobabilidad, las dividen en tareas, estiman las tareas de prueba y refinan aspectos funcionales y no funcionales.",
+ "distractores": {
+  "b": "Es propio de la planificación de la liberación.",
+  "d": "También es parte de la planificación de la liberación.",
+  "e": "Se prepara al completar una actividad de prueba, no al planificar la iteración."
+ }
+},
+{
+ "id": "C5-003",
+ "cap": 5,
+ "oa": "FL-5.1.6",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "5.1.6",
+ "enunciado": "Según la pirámide de prueba, ¿cómo son las pruebas de la capa inferior?",
+ "opciones": {
+  "a": "Pocas, manuales y de alto nivel",
+  "b": "Aisladas, lentas y de alto nivel",
+  "c": "Complejas, de extremo a extremo y lentas",
+  "d": "Pequeñas, aisladas y rápidas"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Las pruebas de la capa inferior son pequeñas, aisladas y rápidas, y cada una comprueba una parte pequeña de la funcionalidad. Por eso suelen necesitarse muchas.",
+ "distractores": {
+  "a": "En la base se necesitan muchas pruebas y suelen automatizarse.",
+  "b": "Son aisladas, pero rápidas y de detalle fino.",
+  "c": "Así son las de la capa superior."
+ }
+},
+{
+ "id": "C5-004",
+ "cap": 5,
+ "oa": "FL-5.1.6",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "5.1.6",
+ "enunciado": "¿Qué ocurre al subir por las capas de la pirámide de prueba?",
+ "opciones": {
+  "a": "Baja el tiempo de ejecución y aumenta el aislamiento de las pruebas",
+  "b": "Aumenta el tiempo de ejecución y baja el aislamiento de las pruebas",
+  "c": "Aumenta la cantidad de pruebas y baja su tiempo de ejecución",
+  "d": "Aumentan a la vez el aislamiento y la granularidad de las pruebas"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Cuanto más alta es la capa, menor es la granularidad de la prueba, menor su aislamiento y mayor su tiempo de ejecución.",
+ "distractores": {
+  "a": "Es lo que ocurre al bajar hacia la base.",
+  "c": "Arriba suele haber menos pruebas, y son más lentas.",
+  "d": "Las dos características disminuyen al subir."
+ }
+},
+{
+ "id": "C5-005",
+ "cap": 5,
+ "oa": "FL-5.2.1",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "5.2.1",
+ "enunciado": "¿Con qué factores se determina el nivel de un riesgo?",
+ "opciones": {
+  "a": "Cobertura y alcance",
+  "b": "Severidad y prioridad",
+  "c": "Probabilidad e impacto",
+  "d": "Costo y duración"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El nivel de riesgo depende de la probabilidad de que ocurra y del impacto (daño) que tendría. Cuanto mayor es el nivel, más importante es tratarlo.",
+ "distractores": {
+  "a": "Describen la prueba, no el riesgo.",
+  "b": "Son atributos de un informe de defecto.",
+  "d": "Pueden ser consecuencias, pero no determinan por sí solos el nivel."
+ }
+},
+{
+ "id": "C5-006",
+ "cap": 5,
+ "oa": "FL-5.3.1",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "5.3.1",
+ "enunciado": "¿Cuál es un ejemplo de métrica de defectos?",
+ "opciones": {
+  "a": "Cobertura de requisitos",
+  "b": "Casos ejecutados y no ejecutados",
+  "c": "Tiempo medio hasta el fallo",
+  "d": "Densidad de defectos"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Las métricas de defectos incluyen la cantidad y prioridad de defectos encontrados y corregidos, la densidad de defectos y el porcentaje de detección.",
+ "distractores": {
+  "a": "Es una métrica de cobertura.",
+  "b": "Es una métrica de avance de la prueba.",
+  "c": "Es una métrica de calidad del producto."
+ }
+},
+{
+ "id": "C5-007",
+ "cap": 5,
+ "oa": "FL-5.1.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.1.1",
+ "enunciado": "¿Cuál es uno de los propósitos de un plan de prueba?",
+ "opciones": {
+  "a": "Explicar cómo reproducir los fallos encontrados y qué tan urgente es corregir cada uno",
+  "b": "Mostrar que la prueba respetará la política y la estrategia existentes, o explicar por qué se aparta",
+  "c": "Registrar los resultados reales de cada caso y compararlos con los resultados esperados",
+  "d": "Describir paso a paso las acciones que debe seguir quien ejecuta cada una de las pruebas"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "El plan documenta los medios y el calendario para lograr los objetivos, ayuda a asegurar que se cumplan los criterios, sirve para comunicar y muestra que la prueba se ajusta a la política y la estrategia, o por qué se desvía.",
+ "distractores": {
+  "a": "Es el contenido de un informe de defecto.",
+  "c": "Eso se hace durante la ejecución, en las bitácoras de prueba.",
+  "d": "Es el contenido de un procedimiento de prueba."
+ }
+},
+{
+ "id": "C5-008",
+ "cap": 5,
+ "oa": "FL-5.1.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.1.1",
+ "enunciado": "¿Cuál elemento forma parte del contenido típico de un plan de prueba?",
+ "opciones": {
+  "a": "El registro de riesgos, con riesgos de producto y de proyecto",
+  "b": "Las bitácoras de prueba, con fecha y resultado de cada prueba",
+  "c": "Las lecciones aprendidas, con las mejoras para otros proyectos",
+  "d": "El código de los guiones, con sus datos de entrada"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Un plan típico incluye contexto, supuestos y restricciones, partes interesadas, comunicación, registro de riesgos, enfoque de prueba, presupuesto y calendario.",
+ "distractores": {
+  "b": "Se generan al ejecutar, después de planificar.",
+  "c": "Son parte de la compleción de la prueba.",
+  "d": "Es un producto de la implementación de la prueba."
+ }
+},
+{
+ "id": "C5-009",
+ "cap": 5,
+ "oa": "FL-5.1.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.1.1",
+ "enunciado": "¿En qué parte del plan de prueba deberían quedar los niveles, los tipos y las técnicas de prueba que se van a usar?",
+ "opciones": {
+  "a": "En los supuestos y restricciones",
+  "b": "En el registro de riesgos",
+  "c": "En el enfoque de prueba",
+  "d": "En el contexto de la prueba"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El enfoque de prueba reúne niveles, tipos, técnicas, entregables, criterios de entrada y salida, independencia, métricas, y requisitos de datos y entorno, entre otros.",
+ "distractores": {
+  "a": "Recogen condiciones y límites del proyecto de prueba.",
+  "b": "Contiene los riesgos de producto y de proyecto.",
+  "d": "Contiene el alcance, los objetivos y la base de prueba."
+ }
+},
+{
+ "id": "C5-010",
+ "cap": 5,
+ "oa": "FL-5.1.3",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "5.1.3",
+ "enunciado": "¿Cuál es un criterio de ENTRADA típico para la prueba de sistema?",
+ "opciones": {
+  "a": "Que todas las pruebas de humo hayan pasado",
+  "b": "Que se hayan reportado los defectos encontrados",
+  "c": "Que se hayan ejecutado las pruebas planificadas",
+  "d": "Que se haya logrado la cobertura planificada"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Los criterios de entrada son precondiciones: disponibilidad de recursos y de productos de prueba, y un nivel de calidad inicial, por ejemplo que hayan pasado las pruebas de humo.",
+ "distractores": {
+  "b": "También es un criterio de salida de tipo sí o no.",
+  "c": "Es un criterio de salida de tipo sí o no.",
+  "d": "Es una medida de completitud: criterio de salida."
+ }
+},
+{
+ "id": "C5-011",
+ "cap": 5,
+ "oa": "FL-5.1.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.1.3",
+ "enunciado": "Se acabó el presupuesto de prueba y no se cumplieron todos los criterios de salida.\n¿Cuál afirmación es correcta?",
+ "opciones": {
+  "a": "Se debe continuar la prueba hasta cumplirlos, porque no admiten ninguna excepción",
+  "b": "Se puede terminar la prueba si las partes interesadas revisan y aceptan el riesgo de liberar",
+  "c": "Se puede terminar la prueba si quien la lidera modifica los resultados del informe",
+  "d": "Se debe cancelar la liberación, porque sin presupuesto no se puede evaluar el riesgo"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Quedarse sin tiempo o presupuesto puede verse como un criterio de salida válido, siempre que las partes interesadas hayan revisado y aceptado el riesgo de salir sin más pruebas.",
+ "distractores": {
+  "a": "El syllabus admite terminar si se revisa y acepta el riesgo.",
+  "c": "Alterar un informe no es aceptable; la información debe ser fiel.",
+  "d": "El riesgo se puede evaluar con la información disponible."
+ }
+},
+{
+ "id": "C5-012",
+ "cap": 5,
+ "oa": "FL-5.1.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.1.3",
+ "enunciado": "En el desarrollo ágil, ¿cómo suelen llamarse los criterios de entrada y los de salida, en ese orden?",
+ "opciones": {
+  "a": "Definición de Terminado (DoD) y Definición de Preparado (DoR)",
+  "b": "Criterios de aceptación y Definición de Terminado (DoD)",
+  "c": "Definición de Preparado (DoR) y criterios de aceptación",
+  "d": "Definición de Preparado (DoR) y Definición de Terminado (DoD)"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Los criterios que debe cumplir una historia para empezar su desarrollo o prueba se llaman Definition of Ready. Los criterios de salida suelen llamarse Definition of Done.",
+ "distractores": {
+  "a": "Están invertidas.",
+  "b": "Los criterios de aceptación definen qué debe cumplir la historia para aceptarse, no cuándo empezar.",
+  "c": "La primera es correcta, pero los criterios de salida suelen llamarse Definición de Terminado."
+ }
+},
+{
+ "id": "C5-013",
+ "cap": 5,
+ "oa": "FL-5.1.7",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "5.1.7",
+ "enunciado": "¿Para qué sirven los cuadrantes de prueba?",
+ "opciones": {
+  "a": "Para decidir cuántas pruebas automatizadas debe haber en cada capa de granularidad",
+  "b": "Para calcular el nivel de cada riesgo según su probabilidad y su impacto",
+  "c": "Para agrupar niveles, tipos y técnicas de prueba según su propósito en el desarrollo ágil",
+  "d": "Para ordenar los casos de prueba según la prioridad de sus requisitos"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Los cuadrantes agrupan los niveles con tipos, actividades, técnicas y productos de trabajo adecuados. Ayudan a visualizarlos y a comprobar que estén incluidos en el ciclo de vida.",
+ "distractores": {
+  "a": "Esa idea corresponde a la pirámide de prueba.",
+  "b": "Eso se hace en la evaluación de riesgos.",
+  "d": "Es una estrategia de priorización de casos."
+ }
+},
+{
+ "id": "C5-014",
+ "cap": 5,
+ "oa": "FL-5.1.7",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.1.7",
+ "enunciado": "¿Qué contiene el cuadrante Q1, orientado a la tecnología y a apoyar al equipo?",
+ "opciones": {
+  "a": "Pruebas de componente y de integración de componentes",
+  "b": "Pruebas exploratorias, de usabilidad y de aceptación de usuario",
+  "c": "Pruebas de humo y no funcionales, salvo usabilidad",
+  "d": "Pruebas funcionales, ejemplos y prototipos de experiencia de usuario"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Q1 contiene pruebas de componente y de integración de componentes. Deberían automatizarse e incluirse en la integración continua.",
+ "distractores": {
+  "b": "Pertenecen a Q3: orientado al negocio y a criticar el producto.",
+  "c": "Pertenecen a Q4: orientado a la tecnología y a criticar el producto.",
+  "d": "Pertenecen a Q2: orientado al negocio y a apoyar al equipo."
+ }
+},
+{
+ "id": "C5-015",
+ "cap": 5,
+ "oa": "FL-5.1.7",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.1.7",
+ "diario": true,
+ "enunciado": "Un equipo invita a usuarios de una app de recaudo a explorarla y opinar sobre su facilidad de uso, para evaluar el producto desde la mirada del negocio.\n¿En qué cuadrante de prueba está esta actividad?",
+ "opciones": {
+  "a": "Q1",
+  "b": "Q4",
+  "c": "Q3",
+  "d": "Q2"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Q3 está orientado al negocio y critica el producto. Contiene prueba exploratoria, de usabilidad y de aceptación de usuario, y suele ser manual.",
+ "distractores": {
+  "a": "Está orientado a la tecnología y apoya al equipo: componentes y su integración.",
+  "b": "Critica el producto, pero está orientado a la tecnología.",
+  "d": "Está orientado al negocio, pero apoya al equipo a construir, en lugar de criticar el producto."
+ }
+},
+{
+ "id": "C5-016",
+ "cap": 5,
+ "oa": "FL-5.1.7",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.1.7",
+ "enunciado": "La prueba de rendimiento de una pasarela y las pruebas de humo, ¿a qué cuadrante pertenecen?",
+ "opciones": {
+  "a": "A Q1: orientado a la tecnología y a apoyar al equipo",
+  "b": "A Q4: orientado a la tecnología y a criticar el producto",
+  "c": "A Q2: orientado al negocio y a apoyar al equipo",
+  "d": "A Q3: orientado al negocio y a criticar el producto"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Q4 contiene pruebas de humo y no funcionales, excepto las de usabilidad. Suelen automatizarse.",
+ "distractores": {
+  "a": "Q1 contiene pruebas de componente y de integración de componentes.",
+  "c": "Q2 contiene pruebas funcionales, ejemplos y prototipos, entre otras.",
+  "d": "Q3 contiene pruebas exploratorias, de usabilidad y de aceptación de usuario."
+ }
+},
+{
+ "id": "C5-017",
+ "cap": 5,
+ "oa": "FL-5.1.7",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "5.1.7",
+ "enunciado": "Un equipo tiene muchas pruebas de componente automatizadas y buenas pruebas de rendimiento. Al revisar los cuadrantes, nota que no usa ejemplos ni pruebas de historias de usuario para comprobar los criterios de aceptación.\n¿Qué cuadrante tiene descuidado?",
+ "opciones": {
+  "a": "Q3",
+  "b": "Q1",
+  "c": "Q4",
+  "d": "Q2"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Q2 está orientado al negocio y apoya al equipo. Incluye pruebas funcionales, ejemplos, pruebas de historias de usuario, prototipos de experiencia de usuario, pruebas de API y simulaciones.",
+ "distractores": {
+  "a": "Trata de pruebas exploratorias, de usabilidad y de aceptación de usuario; no es lo que describe el caso.",
+  "b": "Está cubierto con las pruebas de componente.",
+  "c": "Está cubierto con las pruebas de rendimiento."
+ }
+},
+{
+ "id": "C5-018",
+ "cap": 5,
+ "oa": "FL-5.1.7",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.1.7",
+ "enunciado": "¿Qué diferencia a las pruebas que \"apoyan al equipo\" de las que \"critican el producto\" en los cuadrantes?",
+ "opciones": {
+  "a": "Las primeras son estáticas; las segundas son dinámicas",
+  "b": "Las primeras son siempre automáticas; las segundas son siempre manuales",
+  "c": "Las primeras las hace desarrollo; las segundas las hace un equipo independiente",
+  "d": "Las primeras guían el desarrollo; las segundas miden el producto frente a las expectativas"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Las pruebas que apoyan al equipo guían el desarrollo. Las que critican el producto miden su comportamiento frente a las expectativas. La otra división es entre negocio y tecnología.",
+ "distractores": {
+  "a": "En los cuadrantes que apoyan al equipo también hay prueba dinámica.",
+  "b": "Depende del cuadrante: en Q4, por ejemplo, suelen automatizarse.",
+  "c": "Los cuadrantes clasifican por propósito y no por quién ejecuta."
+ }
+},
+{
+ "id": "C5-019",
+ "cap": 5,
+ "oa": "FL-5.2.2",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "5.2.2",
+ "trampa": "riesgo",
+ "enunciado": "¿Cuál es un riesgo de PRODUCTO?",
+ "opciones": {
+  "a": "Que falte personal con experiencia en el dominio",
+  "b": "Que el cálculo de intereses dé un resultado equivocado",
+  "c": "Que un proveedor entregue tarde un ambiente de pruebas",
+  "d": "Que el alcance crezca sin ajustar el presupuesto"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Los riesgos de producto se relacionan con las características de calidad: funciones incorrectas o faltantes, cálculos errados, mala arquitectura, respuesta lenta o vulnerabilidades, entre otros.",
+ "distractores": {
+  "a": "Es un riesgo de proyecto relacionado con las personas.",
+  "c": "Es un riesgo de proyecto relacionado con proveedores.",
+  "d": "Es un riesgo de proyecto (corrupción del alcance)."
+ }
+},
+{
+ "id": "C5-020",
+ "cap": 5,
+ "oa": "FL-5.2.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.2.2",
+ "trampa": "riesgo",
+ "diario": true,
+ "enunciado": "Un equipo de una app de giros registra cuatro riesgos:\n1. Que dos integrantes clave renuncien.\n2. Que un giro se pueda enviar dos veces.\n3. Que la app tarde más de 10 segundos en días de quincena.\n4. Que el proveedor de mensajes incumpla la entrega.\n¿Cómo se clasifican?",
+ "opciones": {
+  "a": "Proyecto: 1 y 4. Producto: 2 y 3",
+  "b": "Proyecto: 2 y 3. Producto: 1 y 4",
+  "c": "Proyecto: 1. Producto: 2, 3 y 4",
+  "d": "Proyecto: 1, 3 y 4. Producto: 2"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Los riesgos de proyecto afectan la gestión y el control: personas, proveedores, plazos. Los de producto afectan las características de calidad: aquí, un giro duplicado y una respuesta lenta.",
+ "distractores": {
+  "b": "Está invertido.",
+  "c": "El incumplimiento de un proveedor afecta el proyecto.",
+  "d": "La lentitud es una característica del producto (eficiencia de desempeño)."
+ }
+},
+{
+ "id": "C5-021",
+ "cap": 5,
+ "oa": "FL-5.2.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.2.3",
+ "enunciado": "¿Cómo influye el análisis de riesgos de producto en la prueba?",
+ "opciones": {
+  "a": "Define las personas que serán responsables de cada defecto que se encuentre después",
+  "b": "Permite omitir la prueba de los elementos cuyo riesgo todavía no se ha identificado",
+  "c": "Ayuda a definir su alcance, sus niveles y tipos, sus técnicas y la cobertura necesaria",
+  "d": "Reemplaza la estimación del esfuerzo, porque el nivel de riesgo equivale a horas"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Los resultados del análisis se usan para definir el alcance, los niveles y tipos de prueba, las técnicas y la cobertura, estimar el esfuerzo, priorizar y decidir si hay otras medidas para reducir el riesgo.",
+ "distractores": {
+  "a": "El análisis de riesgos no asigna culpas.",
+  "b": "Que un riesgo no se haya identificado no significa que no exista.",
+  "d": "Aporta información para estimar, pero no sustituye la estimación."
+ }
+},
+{
+ "id": "C5-022",
+ "cap": 5,
+ "oa": "FL-5.2.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.2.3",
+ "trampa": "riesgo",
+ "enunciado": "¿Qué actividades componen el análisis de riesgos de producto?",
+ "opciones": {
+  "a": "Mitigación y monitorización de riesgos",
+  "b": "Evaluación y monitorización de riesgos",
+  "c": "Identificación y mitigación de riesgos",
+  "d": "Identificación y evaluación de riesgos"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "El análisis de riesgos se compone de la identificación y la evaluación. El control se compone de la mitigación y la monitorización.",
+ "distractores": {
+  "a": "Son las actividades del control de riesgos.",
+  "b": "La monitorización pertenece al control.",
+  "c": "La mitigación pertenece al control."
+ }
+},
+{
+ "id": "C5-023",
+ "cap": 5,
+ "oa": "FL-5.2.4",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.2.4",
+ "enunciado": "Para una función con alto riesgo de seguridad, el equipo decide asignar probadores expertos en el tema y exigir más cobertura.\n¿Qué respuesta al riesgo es esta?",
+ "opciones": {
+  "a": "Transferencia del riesgo",
+  "b": "Aceptación del riesgo",
+  "c": "Mitigación mediante la prueba",
+  "d": "Plan de contingencia"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Elegir probadores con la experiencia adecuada y aplicar técnicas y niveles de cobertura apropiados son acciones para mitigar riesgos de producto mediante la prueba.",
+ "distractores": {
+  "a": "Transferir es pasar el riesgo a un tercero, por ejemplo con un seguro.",
+  "b": "Aceptar es convivir con el riesgo sin actuar para reducirlo.",
+  "d": "Define qué hacer si el riesgo llega a ocurrir."
+ }
+},
+{
+ "id": "C5-024",
+ "cap": 5,
+ "oa": "FL-5.2.4",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.2.4",
+ "enunciado": "¿Cuáles DOS son objetivos de la monitorización de riesgos?",
+ "opciones": {
+  "a": "Comprobar que las acciones de mitigación son eficaces",
+  "b": "Asignar por primera vez la probabilidad y el impacto",
+  "c": "Eliminar todos los riesgos antes de la liberación",
+  "d": "Identificar riesgos que van surgiendo",
+  "e": "Ejecutar las acciones que reducen el nivel de riesgo"
+ },
+ "respuesta": [
+  "a",
+  "d"
+ ],
+ "explicacion": "La monitorización busca asegurar que las acciones de mitigación sean eficaces, obtener más información para mejorar la evaluación e identificar riesgos emergentes.",
+ "distractores": {
+  "b": "Es parte de la evaluación de riesgos.",
+  "c": "No es realista; algún riesgo residual suele permanecer.",
+  "e": "Es la mitigación de riesgos."
+ }
+},
+{
+ "id": "C5-025",
+ "cap": 5,
+ "oa": "FL-5.3.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.3.2",
+ "enunciado": "¿Qué información es propia de un informe de AVANCE de la prueba?",
+ "opciones": {
+  "a": "Las pruebas planificadas para el siguiente periodo",
+  "b": "Las lecciones aprendidas relevantes para la prueba",
+  "c": "La evaluación de la calidad frente al plan original",
+  "d": "Los riesgos no mitigados y los defectos sin corregir al cierre"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El informe de avance incluye el periodo, el progreso frente al plan, los impedimentos, las métricas, los riesgos nuevos o cambiados y las pruebas previstas para el siguiente periodo.",
+ "distractores": {
+  "b": "Son propias del informe de compleción.",
+  "c": "Es propia del informe de compleción.",
+  "d": "Son propios del informe de compleción."
+ }
+},
+{
+ "id": "C5-026",
+ "cap": 5,
+ "oa": "FL-5.3.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.3.2",
+ "enunciado": "Terminó la prueba de sistema. El informe resume lo que se probó, compara la calidad con el plan original, lista los defectos sin corregir y recoge lecciones aprendidas.\n¿Qué informe es y cuándo se prepara?",
+ "opciones": {
+  "a": "Informe de avance, de forma periódica mientras se ejecuta la prueba",
+  "b": "Informe de compleción, al terminar un proyecto, un nivel o un tipo de prueba",
+  "c": "Informe de revisión, cuando se corrige un producto de trabajo revisado",
+  "d": "Informe de defecto, cada vez que se observa un fallo durante la ejecución"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "El informe de compleción se prepara cuando termina un proyecto, un nivel o un tipo de prueba, idealmente con los criterios de salida cumplidos. Usa los informes de avance y otros datos.",
+ "distractores": {
+  "a": "El de avance apoya el control continuo e incluye lo previsto para el próximo periodo.",
+  "c": "Presenta los resultados de una revisión, no los de la prueba de sistema.",
+  "d": "Un informe de defecto describe una anomalía, no toda la prueba."
+ }
+},
+{
+ "id": "C5-027",
+ "cap": 5,
+ "oa": "FL-5.3.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.3.2",
+ "enunciado": "¿Cuál afirmación sobre la audiencia de los informes de prueba es correcta?",
+ "opciones": {
+  "a": "La audiencia influye en el grado de formalidad y en la frecuencia de los informes",
+  "b": "Los informes para el propio equipo son los más formales, porque incluyen más detalle",
+  "c": "El informe de compleción se repite cada semana, para que la gerencia siga el avance",
+  "d": "Todas las partes interesadas deben recibir el mismo informe, para evitar confusiones"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Distintas audiencias necesitan información distinta. El informe de avance dentro del equipo suele ser frecuente e informal; el de compleción sigue una plantilla y se hace una vez.",
+ "distractores": {
+  "b": "Suelen ser frecuentes e informales.",
+  "c": "El de compleción se hace una sola vez; el periódico es el de avance.",
+  "d": "La información debe adaptarse a cada audiencia."
+ }
+},
+{
+ "id": "C5-028",
+ "cap": 5,
+ "oa": "FL-5.3.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.3.3",
+ "enunciado": "Un equipo está repartido en tres países con nueve horas de diferencia.\n¿Qué forma de comunicar el estado de la prueba es la más adecuada como base?",
+ "opciones": {
+  "a": "Una comunicación verbal diaria, sin dejar registro para no recargar al equipo",
+  "b": "Una comunicación más formal, por ejemplo informes escritos y tableros en línea",
+  "c": "Un informe solo para la gerencia, porque es quien toma las decisiones",
+  "d": "Una única reunión al final del proyecto, para no interrumpir el trabajo"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Cuando la distancia o el horario impiden la comunicación cara a cara, puede ser más apropiada una comunicación más formal. Se pueden combinar varias opciones.",
+ "distractores": {
+  "a": "Con nueve horas de diferencia, la conversación directa no siempre es posible.",
+  "c": "Otras partes interesadas también necesitan información sobre el estado.",
+  "d": "Dejaría a las partes interesadas sin información durante la prueba."
+ }
+},
+{
+ "id": "C5-029",
+ "cap": 5,
+ "oa": "FL-5.3.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.3.3",
+ "enunciado": "¿Cuál de estos medios muestra de un vistazo y de forma continua el trabajo pendiente en una iteración?",
+ "opciones": {
+  "a": "Una conversación con el patrocinador",
+  "b": "Un correo con la política de prueba",
+  "c": "Un informe formal de compleción de la prueba",
+  "d": "Un gráfico de trabajo pendiente (burn-down) en el tablero"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Los tableros de control, como los de CI/CD, los tableros de tareas y los gráficos burn-down, comunican el estado de forma visual y continua.",
+ "distractores": {
+  "a": "Es útil, pero no es visual ni continua.",
+  "b": "La política no informa el estado del trabajo.",
+  "c": "Se hace una vez, al completar una actividad de prueba."
+ }
+},
+{
+ "id": "C5-030",
+ "cap": 5,
+ "oa": "FL-5.3.3",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "5.3.3",
+ "enunciado": "La gerencia pide conocer el estado de la prueba. El líder envía los registros completos de ejecución, con 4 000 líneas, y nadie los lee.\n¿Qué debió hacer?",
+ "opciones": {
+  "a": "Enviar los registros también al resto de la empresa, para que alguien los explique",
+  "b": "Dejar de informar a la gerencia, porque el estado de la prueba es un asunto del equipo",
+  "c": "Adaptar la información a lo que esa audiencia necesita, por ejemplo con un resumen de riesgos",
+  "d": "Enviar los mismos registros con más frecuencia, para que la gerencia se familiarice"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "A cada parte interesada le interesa un tipo distinto de información, por lo que la comunicación debe adaptarse. La gerencia suele necesitar un resumen del estado y los riesgos.",
+ "distractores": {
+  "a": "Difundir información inadecuada no la hace más útil.",
+  "b": "Las partes interesadas necesitan información para decidir.",
+  "d": "La frecuencia no resuelve que la información no sea la adecuada."
+ }
+},
+{
+ "id": "C5-031",
+ "cap": 5,
+ "oa": "FL-5.4.1",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "5.4.1",
+ "enunciado": "¿Cómo apoya la gestión de la configuración a la prueba?",
+ "opciones": {
+  "a": "Identifica de forma única los elementos y controla sus versiones y cambios",
+  "b": "Calcula el esfuerzo necesario para completar la prueba",
+  "c": "Mide qué porcentaje del código ejercitan las pruebas",
+  "d": "Define qué casos de prueba se ejecutan primero según el riesgo"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "La gestión de la configuración asegura que los elementos se identifiquen de forma única, se controlen sus versiones y cambios, y se relacionen entre sí para mantener la trazabilidad.",
+ "distractores": {
+  "b": "Eso es estimación del esfuerzo.",
+  "c": "Eso lo hace una herramienta de cobertura.",
+  "d": "Eso es priorización de casos de prueba."
+ }
+},
+{
+ "id": "C5-032",
+ "cap": 5,
+ "oa": "FL-5.4.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.4.1",
+ "diario": true,
+ "enunciado": "Un fallo reportado hace un mes ya no se puede reproducir, y nadie sabe qué versión de la app, de los datos y del entorno se usó.\n¿Qué faltó?",
+ "opciones": {
+  "a": "Prueba de regresión",
+  "b": "Gestión de la configuración",
+  "c": "Análisis del valor frontera",
+  "d": "Criterios de salida"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Con gestión de la configuración se registran las versiones de los elementos y sus relaciones, y es posible volver a una línea base anterior para reproducir resultados.",
+ "distractores": {
+  "a": "Busca efectos adversos de los cambios; no permite recuperar el entorno anterior.",
+  "c": "Es una técnica de diseño; no registra versiones.",
+  "d": "Definen cuándo termina una actividad, no qué versiones se usaron."
+ }
+},
+{
+ "id": "C5-033",
+ "cap": 5,
+ "oa": "FL-5.4.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.4.1",
+ "enunciado": "Un elemento de configuración se aprobó para la prueba y ahora es una línea base.\n¿Qué implica?",
+ "opciones": {
+  "a": "Ya no puede cambiarse hasta que el producto se retire",
+  "b": "Puede cambiarlo cualquier integrante sin dejar registro",
+  "c": "Debe eliminarse cuando se cree la siguiente versión",
+  "d": "Solo puede cambiarse mediante un proceso formal de control de cambios"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Cuando un elemento se aprueba para la prueba, se convierte en una línea base y solo puede modificarse mediante un control formal de cambios.",
+ "distractores": {
+  "a": "Sí puede cambiarse, siguiendo el control de cambios.",
+  "b": "Se guarda un registro de los elementos modificados.",
+  "c": "Conservar las anteriores permite reproducir resultados."
+ }
+},
+{
+ "id": "C5-034",
+ "cap": 5,
+ "oa": "FL-5.4.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.4.1",
+ "enunciado": "¿Cuáles DOS elementos pueden tratarse como elementos de configuración en la prueba?",
+ "opciones": {
+  "a": "La motivación del equipo de prueba",
+  "b": "La probabilidad de que ocurra un fallo",
+  "c": "La experiencia de quienes prueban",
+  "d": "El entorno de prueba",
+  "e": "Los guiones de prueba"
+ },
+ "respuesta": [
+  "d",
+  "e"
+ ],
+ "explicacion": "Planes, estrategias, condiciones, casos, guiones, resultados, bitácoras e informes de prueba pueden ser elementos de configuración. También los complejos, como un entorno de prueba.",
+ "distractores": {
+  "a": "No es un producto de trabajo que pueda versionarse.",
+  "b": "Es un factor para evaluar riesgos; por sí sola no es un producto de trabajo.",
+  "c": "Es una característica de las personas, no un producto de trabajo."
+ }
+},
+{
+ "id": "C5-035",
+ "cap": 5,
+ "oa": "FL-5.4.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "5.4.1",
+ "enunciado": "Para un entorno de prueba con varios servidores, una base de datos y dos servicios simulados, ¿qué registra la gestión de la configuración?",
+ "opciones": {
+  "a": "Las horas que cada persona lo usó durante el ciclo",
+  "b": "Los defectos que se encontraron en él y su severidad",
+  "c": "Los elementos que lo componen, sus relaciones y sus versiones",
+  "d": "Los riesgos de cada servidor y su nivel de impacto"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Para un elemento de configuración complejo, como un entorno de prueba, se registran sus componentes, las relaciones entre ellos y sus versiones.",
+ "distractores": {
+  "a": "Es información sobre el esfuerzo o los recursos.",
+  "b": "Eso se registra en la gestión de defectos.",
+  "d": "Eso va en el registro de riesgos."
+ }
+},
+{
+ "id": "C5-036",
+ "cap": 5,
+ "oa": "FL-5.4.1",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "5.4.1",
+ "enunciado": "¿Cuál situación muestra un beneficio directo de la gestión de la configuración en la prueba?",
+ "opciones": {
+  "a": "Reducir la cantidad de casos al agrupar valores que se procesan de la misma manera",
+  "b": "Acordar en equipo el esfuerzo de una historia mediante rondas de estimación",
+  "c": "Encontrar un defecto en los requisitos antes de que exista código ejecutable",
+  "d": "Volver a una línea base anterior para repetir una prueba y obtener el mismo resultado"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La gestión de la configuración permite volver a una línea base anterior y reproducir resultados de prueba previos.",
+ "distractores": {
+  "a": "Es un beneficio de la partición de equivalencia.",
+  "b": "Es propio de técnicas como Planning Poker.",
+  "c": "Es un beneficio de la prueba estática."
+ }
+},
+{
+ "id": "C5-037",
+ "cap": 5,
+ "oa": "FL-5.1.4",
+ "k": "K3",
+ "dificultad": 1,
+ "seccion": "5.1.4",
+ "ordenFijo": true,
+ "enunciado": "En los proyectos anteriores de una organización, la relación entre esfuerzo de desarrollo y de prueba fue de 5:2. Para el proyecto nuevo se calculan 350 días-persona de desarrollo.\nCon la estimación basada en proporciones, ¿cuál es el esfuerzo de prueba?",
+ "opciones": {
+  "a": "70 días-persona",
+  "b": "100 días-persona",
+  "c": "140 días-persona",
+  "d": "875 días-persona"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Por cada 5 días de desarrollo hay 2 de prueba: 350 × 2 / 5 = 140.",
+ "distractores": {
+  "a": "Es una quinta parte del desarrollo, es decir, una proporción de 5:1.",
+  "b": "Reparte los 350 días entre desarrollo y prueba, pero los 350 son solo de desarrollo.",
+  "d": "Invierte la proporción: 350 × 5 / 2."
+ }
+},
+{
+ "id": "C5-038",
+ "cap": 5,
+ "oa": "FL-5.1.4",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "5.1.4",
+ "diario": true,
+ "ordenFijo": true,
+ "enunciado": "El esfuerzo de prueba de las últimas cuatro iteraciones fue de 30, 42, 38 y 46 horas-persona, en ese orden. El equipo extrapola el esfuerzo de la próxima iteración como el promedio de las tres últimas.\n¿Cuál es la estimación?",
+ "opciones": {
+  "a": "37 horas-persona",
+  "b": "39 horas-persona",
+  "c": "42 horas-persona",
+  "d": "46 horas-persona"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Se promedian las tres últimas: (42 + 38 + 46) / 3 = 126 / 3 = 42.",
+ "distractores": {
+  "a": "Aproxima el promedio de las tres primeras iteraciones y no el de las tres últimas.",
+  "b": "Promedia las cuatro iteraciones.",
+  "d": "Repite el valor de la última iteración, sin promediar."
+ }
+},
+{
+ "id": "C5-039",
+ "cap": 5,
+ "oa": "FL-5.1.4",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "5.1.4",
+ "enunciado": "Para probar un módulo, los expertos dan tres estimaciones en horas-persona: la más optimista es 4, la más probable es 7 y la más pesimista es 16.\nCon la estimación de tres puntos, E = (a + 4m + b) / 6, ¿cuál es el resultado con su error de medición?",
+ "opciones": {
+  "a": "9 ± 2 horas-persona",
+  "b": "8 ± 2 horas-persona",
+  "c": "8 ± 12 horas-persona",
+  "d": "7 ± 2 horas-persona"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "E = (4 + 4 × 7 + 16) / 6 = 48 / 6 = 8. SD = (b − a) / 6 = (16 − 4) / 6 = 2.",
+ "distractores": {
+  "a": "Usa el promedio simple (27 / 3 = 9), sin dar más peso a la estimación más probable.",
+  "c": "Usa la diferencia entre los extremos sin dividirla por 6.",
+  "d": "Usa solo la estimación más probable."
+ }
+},
+{
+ "id": "C5-040",
+ "cap": 5,
+ "oa": "FL-5.1.4",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "5.1.4",
+ "enunciado": "Una actividad de prueba tiene estas estimaciones en horas-persona: a = 10, m = 16 y b = 34.\nCon la estimación de tres puntos, ¿entre qué valores está el esfuerzo si se resta y se suma una vez el error de medición (SD)?",
+ "opciones": {
+  "a": "Entre 14 y 22",
+  "b": "Entre 10 y 34",
+  "c": "Entre 12 y 20",
+  "d": "Entre 16 y 24"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "E = (10 + 4 × 16 + 34) / 6 = 108 / 6 = 18. SD = (34 − 10) / 6 = 4. El rango es 18 ± 4: de 14 a 22.",
+ "distractores": {
+  "b": "Son los extremos de las estimaciones, no el resultado de la técnica.",
+  "c": "Aplica el error al valor más probable, 16, y no a la estimación final.",
+  "d": "Parte del promedio simple, 20, en lugar del promedio ponderado, 18."
+ }
+},
+{
+ "id": "C5-041",
+ "cap": 5,
+ "oa": "FL-5.1.4",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "5.1.4",
+ "ordenFijo": true,
+ "enunciado": "Un proyecto tiene un presupuesto total de 500 días-persona para desarrollo y prueba juntos. En proyectos similares, la relación de esfuerzo entre desarrollo y prueba fue de 3:2.\n¿Cuántos días-persona corresponden a la prueba?",
+ "opciones": {
+  "a": "200",
+  "b": "250",
+  "c": "300",
+  "d": "333"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El total se reparte en 3 + 2 = 5 partes de 100 días. A la prueba le corresponden 2 partes: 200 días-persona.",
+ "distractores": {
+  "b": "Divide el presupuesto en partes iguales, sin aplicar la proporción.",
+  "c": "Es lo que corresponde al desarrollo (3 partes).",
+  "d": "Calcula 500 × 2 / 3, como si los 500 días fueran solo de desarrollo."
+ }
+},
+{
+ "id": "C5-042",
+ "cap": 5,
+ "oa": "FL-5.1.4",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "5.1.4",
+ "enunciado": "Cuatro personas estiman una historia con Planning Poker, una variante de Wideband Delphi. Muestran sus cartas: 5, 5, 8 y 20. La diferencia supera lo acordado por el equipo.\n¿Qué deben hacer a continuación?",
+ "opciones": {
+  "a": "Descartar la carta de 20 y tomar 5, porque es el valor más repetido",
+  "b": "Pedir a la persona con más experiencia que defina el valor",
+  "c": "Conversar sobre las diferencias y volver a estimar cada quien por su cuenta",
+  "d": "Tomar el promedio, 9,5, como la estimación definitiva de la historia"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "En Wideband Delphi, si hay desviaciones fuera de lo acordado, los expertos discuten sus estimaciones y vuelven a estimar de forma individual. Se repite hasta llegar a un consenso.",
+ "distractores": {
+  "a": "La estimación más alta puede revelar algo que los demás no vieron.",
+  "b": "El resultado surge del consenso, no de la decisión de una persona.",
+  "d": "La técnica busca consenso mediante rondas, no un promedio inmediato."
+ }
+},
+{
+ "id": "C5-043",
+ "cap": 5,
+ "oa": "FL-5.1.5",
+ "k": "K3",
+ "dificultad": 1,
+ "seccion": "5.1.5",
+ "enunciado": "Estos casos de prueba están asociados a riesgos. La probabilidad y el impacto van de 1 (bajo) a 5 (alto):",
+ "tabla": [
+  [
+   "Caso",
+   "Probabilidad",
+   "Impacto"
+  ],
+  [
+   "CP1",
+   "5",
+   "1"
+  ],
+  [
+   "CP2",
+   "2",
+   "5"
+  ],
+  [
+   "CP3",
+   "4",
+   "4"
+  ],
+  [
+   "CP4",
+   "3",
+   "4"
+  ]
+ ],
+ "pregunta": "Con priorización basada en riesgos, y nivel de riesgo = probabilidad × impacto, ¿en qué orden se ejecutan?",
+ "opciones": {
+  "a": "CP1, CP3, CP4, CP2",
+  "b": "CP1, CP2, CP4, CP3",
+  "c": "CP3, CP4, CP2, CP1",
+  "d": "CP2, CP3, CP4, CP1"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Los niveles son CP1 = 5, CP2 = 10, CP3 = 16 y CP4 = 12. Primero se ejecutan los que cubren los riesgos más altos: 16, 12, 10 y 5.",
+ "distractores": {
+  "a": "Ordena solo por probabilidad.",
+  "b": "Es el orden inverso: empieza por el riesgo más bajo.",
+  "d": "Ordena solo por impacto."
+ }
+},
+{
+ "id": "C5-044",
+ "cap": 5,
+ "oa": "FL-5.1.5",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "5.1.5",
+ "enunciado": "Un equipo prioriza por cobertura: primero, los casos que cubren más ramas en total. No usa la variante de cobertura adicional.",
+ "tabla": [
+  [
+   "Caso",
+   "Ramas que cubre"
+  ],
+  [
+   "CP1",
+   "R9, R10"
+  ],
+  [
+   "CP2",
+   "R1, R2, R3, R4, R5"
+  ],
+  [
+   "CP3",
+   "R6, R7, R8"
+  ],
+  [
+   "CP4",
+   "R1, R2, R3, R4"
+  ]
+ ],
+ "pregunta": "¿Cuál es el orden de ejecución?",
+ "opciones": {
+  "a": "CP1, CP3, CP4, CP2",
+  "b": "CP2, CP3, CP4, CP1",
+  "c": "CP2, CP3, CP1, CP4",
+  "d": "CP2, CP4, CP3, CP1"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Con cobertura total se ordena por la cantidad de ramas de cada caso: CP2 (5), CP4 (4), CP3 (3) y CP1 (2), aunque CP4 no agregue ramas nuevas.",
+ "distractores": {
+  "a": "Empieza por el caso que cubre menos ramas.",
+  "b": "CP4 cubre 4 ramas y CP3 solo 3, así que CP4 va antes.",
+  "c": "Es el orden de la variante de cobertura adicional, que aquí no se usa."
+ }
+},
+{
+ "id": "C5-045",
+ "cap": 5,
+ "oa": "FL-5.1.5",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "5.1.5",
+ "enunciado": "Un equipo usa la priorización por cobertura adicional. Cada caso cubre estas funciones:",
+ "tabla": [
+  [
+   "Caso",
+   "Funciones que cubre"
+  ],
+  [
+   "CP1",
+   "F1, F2, F3, F4, F5"
+  ],
+  [
+   "CP2",
+   "F1, F2, F3, F6"
+  ],
+  [
+   "CP3",
+   "F6, F7"
+  ],
+  [
+   "CP4",
+   "F5, F8"
+  ]
+ ],
+ "pregunta": "¿Qué caso se ejecuta en TERCER lugar?",
+ "opciones": {
+  "a": "CP4",
+  "b": "CP3",
+  "c": "CP1",
+  "d": "CP2"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Primero va CP1 (5 funciones). Luego CP3, que agrega 2 (F6 y F7). Después, CP4 agrega 1 (F8) y CP2 no agrega nada, porque F6 ya está cubierta. El tercero es CP4.",
+ "distractores": {
+  "b": "Es el segundo, porque agrega dos funciones nuevas.",
+  "c": "Es el primero, porque cubre más funciones que los demás.",
+  "d": "Sería el segundo por cobertura total, pero después de CP1 y CP3 ya no agrega ninguna función."
+ }
+},
+{
+ "id": "C5-046",
+ "cap": 5,
+ "oa": "FL-5.1.5",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "5.1.5",
+ "diario": true,
+ "enunciado": "La prioridad 1 es la más alta. Algunos casos dependen de que otro se haya ejecutado antes:",
+ "tabla": [
+  [
+   "Caso",
+   "Prioridad",
+   "Depende de"
+  ],
+  [
+   "CP1: reversar un pago",
+   "1",
+   "CP4"
+  ],
+  [
+   "CP2: consultar movimientos",
+   "2",
+   "–"
+  ],
+  [
+   "CP3: descargar un recibo",
+   "3",
+   "–"
+  ],
+  [
+   "CP4: registrar un pago",
+   "4",
+   "–"
+  ]
+ ],
+ "pregunta": "Si cada caso debe ejecutarse lo antes posible según su prioridad, ¿cuál es el orden?",
+ "opciones": {
+  "a": "CP4, CP2, CP1, CP3",
+  "b": "CP4, CP1, CP2, CP3",
+  "c": "CP1, CP2, CP3, CP4",
+  "d": "CP2, CP3, CP4, CP1"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "CP1 tiene la prioridad más alta, pero depende de CP4, así que CP4 se ejecuta primero. Luego siguen CP1, CP2 y CP3.",
+ "distractores": {
+  "a": "Respeta la dependencia, pero CP1 podía ejecutarse antes que CP2.",
+  "c": "Sigue las prioridades, pero CP1 no se puede ejecutar antes que CP4.",
+  "d": "Respeta la dependencia, pero deja de último el caso más prioritario."
+ }
+},
+{
+ "id": "C5-047",
+ "cap": 5,
+ "oa": "FL-5.1.5",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "5.1.5",
+ "enunciado": "El equipo usa la priorización basada en requisitos. La prioridad 1 es la más alta:",
+ "tabla": [
+  [
+   "Caso",
+   "Requisito que cubre",
+   "Prioridad del requisito",
+   "Duración"
+  ],
+  [
+   "CP1",
+   "Generar certificado",
+   "3",
+   "5 minutos"
+  ],
+  [
+   "CP2",
+   "Consultar saldo",
+   "2",
+   "20 minutos"
+  ],
+  [
+   "CP3",
+   "Cambiar el idioma",
+   "4",
+   "2 minutos"
+  ],
+  [
+   "CP4",
+   "Pagar una factura",
+   "1",
+   "45 minutos"
+  ]
+ ],
+ "pregunta": "¿En qué orden se ejecutan?",
+ "opciones": {
+  "a": "CP4, CP2, CP1, CP3",
+  "b": "CP1, CP2, CP3, CP4",
+  "c": "CP3, CP1, CP2, CP4",
+  "d": "CP4, CP1, CP2, CP3"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Se siguen las prioridades de los requisitos, definidas por las partes interesadas: pagar (1), consultar (2), certificado (3) e idioma (4). La duración no interviene.",
+ "distractores": {
+  "b": "Sigue la numeración de los casos.",
+  "c": "Ordena por duración, de menor a mayor.",
+  "d": "Consultar saldo (2) tiene más prioridad que generar certificado (3)."
+ }
+},
+{
+ "id": "C5-048",
+ "cap": 5,
+ "oa": "FL-5.1.5",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "5.1.5",
+ "enunciado": "Hay tres casos de prueba, cada uno dura medio día y solo se puede ejecutar uno a la vez. CP1 tiene prioridad 1 (la más alta), CP2 tiene prioridad 2 y CP3 tiene prioridad 3. CP3 necesita un simulador que solo está disponible el lunes por la tarde. La prueba empieza el lunes por la mañana y termina el martes al mediodía.\n¿En qué orden deben ejecutarse?",
+ "opciones": {
+  "a": "CP3, CP1, CP2",
+  "b": "CP1, CP2, CP3",
+  "c": "CP1, CP3, CP2",
+  "d": "CP2, CP3, CP1"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El orden también debe tener en cuenta la disponibilidad de recursos. El lunes por la mañana va CP1, el más prioritario. Por la tarde va CP3, porque es el único momento con simulador. CP2 queda para el martes.",
+ "distractores": {
+  "a": "El lunes por la mañana el simulador aún no está disponible para CP3.",
+  "b": "Sigue las prioridades, pero el martes CP3 ya no tiene simulador.",
+  "d": "Aprovecha el simulador, pero deja de último el caso más prioritario."
+ }
+},
+{
+ "id": "C5-049",
+ "cap": 5,
+ "oa": "FL-5.5.1",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "5.5.1",
+ "trampa": "sevpri",
+ "enunciado": "A una palabra de la página de inicio le falta la tilde. El texto se entiende y ninguna función se ve afectada. Comunicaciones pide corregirla hoy, antes de una presentación pública.\n¿Qué combinación es la más razonable para el informe?",
+ "opciones": {
+  "a": "Severidad baja y prioridad baja",
+  "b": "Severidad alta y prioridad baja",
+  "c": "Severidad alta y prioridad alta",
+  "d": "Severidad baja y prioridad alta"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La severidad es el grado de impacto en las partes interesadas o los requisitos: aquí es mínimo, porque el texto se entiende y nada deja de funcionar. La prioridad es la urgencia de corregir, que es alta porque hay que hacerlo hoy.",
+ "distractores": {
+  "a": "El impacto es bajo, pero se pidió corregirlo hoy mismo: no puede esperar.",
+  "b": "Describe lo contrario: un gran impacto que puede esperar.",
+  "c": "La urgencia es alta, pero el impacto es mínimo: el texto se entiende y todo funciona."
+ }
+},
+{
+ "id": "C5-050",
+ "cap": 5,
+ "oa": "FL-5.5.1",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "5.5.1",
+ "trampa": "sevpri",
+ "enunciado": "Un reporte heredado se cierra de forma inesperada y pierde los datos digitados. Solo lo usa una persona, una vez al año. La próxima vez será en once meses y el módulo se retira en dos.\n¿Qué combinación es la más razonable para el informe de defecto?",
+ "opciones": {
+  "a": "Severidad baja y prioridad alta",
+  "b": "Severidad alta y prioridad baja",
+  "c": "Severidad alta y prioridad alta",
+  "d": "Severidad baja y prioridad baja"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Cerrarse y perder datos es un impacto grave: severidad alta. Corregirlo no es urgente, porque el módulo se retira antes de que alguien vuelva a usarlo: prioridad baja.",
+ "distractores": {
+  "a": "Es lo contrario: perder datos es grave y no hay urgencia.",
+  "c": "La gravedad es alta, pero no hay urgencia: el módulo desaparecerá antes de volver a usarse.",
+  "d": "Que se use poco reduce la urgencia, no la gravedad de perder datos."
+ }
+},
+{
+ "id": "C5-051",
+ "cap": 5,
+ "oa": "FL-5.5.1",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "5.5.1",
+ "diario": true,
+ "enunciado": "Un informe de defecto dice:\nId: D-318. Fecha: 12 de mayo. Autora: analista de pruebas.\nTítulo: El reverso no devuelve el dinero al saldo.\nEntorno: ambiente de pruebas 2, app versión 4.1.\nPasos: 1. Pagar 50 000. 2. Reversar el pago. 3. Consultar el saldo.\nResultado real: el saldo sigue 50 000 por debajo del inicial.\nSeveridad: alta. Prioridad: alta. Estado: abierto.\n¿Qué información importante falta?",
+ "opciones": {
+  "a": "Los pasos para reproducir el fallo",
+  "b": "La identificación del entorno y del objeto de prueba",
+  "c": "El grado de impacto en las partes interesadas",
+  "d": "El resultado esperado"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Un informe típico incluye el resultado esperado y el real. Aquí falta decir que, tras el reverso, el saldo debería volver a su valor inicial.",
+ "distractores": {
+  "a": "Están: son tres pasos concretos.",
+  "b": "Está: ambiente de pruebas 2 y app versión 4.1.",
+  "c": "Está: es la severidad, indicada como alta."
+ }
+},
+{
+ "id": "C5-052",
+ "cap": 5,
+ "oa": "FL-5.5.1",
+ "k": "K3",
+ "dificultad": 1,
+ "seccion": "5.5.1",
+ "enunciado": "¿Cuál es el mejor título para un informe de defecto?",
+ "opciones": {
+  "a": "La validación de la línea 214 debería usar \"mayor o igual\"",
+  "b": "Al pagar con saldo exacto, la app muestra \"saldo insuficiente\"",
+  "c": "El equipo de desarrollo volvió a dañar el módulo de los pagos",
+  "d": "Error en pagos, por favor revisar con urgencia lo antes posible"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "El título debe resumir brevemente la anomalía. Este dice en qué condición ocurre y qué se observa.",
+ "distractores": {
+  "a": "Propone una corrección, pero no describe el fallo observado.",
+  "c": "Culpa a personas y no describe la anomalía.",
+  "d": "No dice qué ocurre ni cuándo, y la urgencia va en la prioridad."
+ }
+},
+{
+ "id": "C5-053",
+ "cap": 5,
+ "oa": "FL-5.5.1",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "5.5.1",
+ "enunciado": "Desarrollo devuelve este informe porque no logra reproducir el fallo:\nTítulo: La búsqueda de clientes no encuentra algunos registros.\nEntorno: ambiente de pruebas 1, versión 2.7.\nDescripción: busqué varios clientes y algunos no salieron.\nResultado esperado: que salgan todos. Severidad: media. Prioridad: media. Estado: abierto.\n¿Qué cambio ayudaría más a reproducirlo?",
+ "opciones": {
+  "a": "Escribir en el título el nombre de la persona que desarrolló la búsqueda de clientes",
+  "b": "Cambiar el estado a \"cerrado\" y abrir otro informe cuando vuelva a ocurrir",
+  "c": "Escribir los pasos y los datos exactos, por ejemplo \"buscar Núñez, con tilde: 0 resultados\"",
+  "d": "Subir la severidad y la prioridad a alta, para que se revise antes que los demás informes"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La descripción debe permitir reproducir y resolver el fallo, con los pasos y los datos que lo revelaron. \"Varios\" y \"algunos\" no permiten repetir la prueba.",
+ "distractores": {
+  "a": "Señalar a alguien no aporta información para reproducir el fallo.",
+  "b": "Se pierde el seguimiento sin mejorar la información.",
+  "d": "Cambia la urgencia, pero sigue sin poderse reproducir."
+ }
+},
+{
+ "id": "C5-054",
+ "cap": 5,
+ "oa": "FL-5.5.1",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "5.5.1",
+ "enunciado": "Se reportó que un formulario acepta fechas de nacimiento futuras. Desarrollo entregó la corrección y el informe está en espera de la prueba de confirmación.\n¿Cuáles DOS acciones son correctas?",
+ "opciones": {
+  "a": "Asignar un identificador nuevo al informe por cada intento de corrección",
+  "b": "Bajar la severidad a \"ninguna\", porque ya existe una corrección",
+  "c": "Repetir los pasos con los datos registrados en el informe",
+  "d": "Cambiar el estado a \"cerrado\" si ya no falla, o a \"reabierto\" si sigue fallando",
+  "e": "Reemplazar la fecha de observación por la fecha de la corrección"
+ },
+ "respuesta": [
+  "c",
+  "d"
+ ],
+ "explicacion": "La prueba de confirmación repite los pasos que revelaron el fallo. Según el resultado, el estado cambia: por ejemplo, de \"en espera de prueba de confirmación\" a \"cerrado\" o \"reabierto\".",
+ "distractores": {
+  "a": "El identificador no cambia; permite seguir el mismo informe de principio a fin.",
+  "b": "La severidad describe el impacto del defecto; no cambia por entregar una corrección.",
+  "e": "Esa fecha indica cuándo se observó la anomalía y debe conservarse."
+ }
+}
+]
