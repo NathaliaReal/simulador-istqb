@@ -29,7 +29,7 @@ Ocho preguntas son K1 (recordar), 24 son K2 (comprender) y ocho son K3 (aplicar)
 
 ## Cómo usar cada modo
 
-- **Simulacro real.** 40 preguntas con reloj y con la distribución oficial. No muestra respuestas hasta entregar. Si cierras la página, el reloj sigue y puedes retomarlo. Los primeros seis simulacros no repiten preguntas.
+- **Simulacro real.** 40 preguntas con reloj y con la distribución oficial. No muestra respuestas hasta entregar. Si cierras la página, el reloj sigue y puedes retomarlo. Los primeros seis simulacros no repiten preguntas y al terminarlos llega el gran final.
 - **Práctica.** Eliges capítulo, objetivo o nivel K. Cada respuesta se explica al instante.
 - **Mis errores.** Junta lo que fallaste. Una pregunta sale de la lista con tres aciertos: el primero cuando quieras, el segundo al menos un día después y el tercero al menos tres días después.
 - **Vals del minuto.** Preguntas cortas durante 60 segundos, para repasar.
@@ -40,6 +40,24 @@ Si respondiste sin saber, marca **La adiviné**. Así un golpe de suerte no cuen
 Con teclado: `1` a `5` o `A` a `E` eligen una opción. En práctica, `Enter` responde y avanza. En el simulacro, las flechas cambian de pregunta y `M` la marca para revisar.
 
 En **Ajustes** puedes cambiar el tono (Suave, Sarcástico, Sin anestesia), activar el modo serio, usar 75 minutos, reducir el movimiento y exportar, importar o borrar tu avance.
+
+## El gran final
+
+Aparece al completar seis simulacros. Cuenta cada uno que entregues con al menos la mitad respondida.
+
+- **Si cumples el criterio**, Regresión se rinde, sella tu resultado y te manda al examen. También puedes crear tu constancia.
+- **Si todavía no lo cumples**, te muestra cuánto falta en cada capítulo y te deja practicarlo ahí mismo. Cuando lo cumplas, aparece el final completo.
+
+**Empezar otra ronda** reinicia la cuenta y el criterio, y conserva el historial y las constancias.
+
+![Regresión se rinde y pone el sello de apto](docs/capturas/pc-final-a-4-rendida.jpg)
+
+## Constancia y reporte
+
+- **Constancia "Sobreviví a Regresión".** Tiene tu nombre, la fecha en que cumpliste el criterio, tus puntajes y un código. Es una constancia de práctica, no un certificado oficial de ISTQB. El código no se puede verificar en línea.
+- **Reporte de resultados.** Está en el resultado de cada simulacro. Es sobrio, para compartirlo con quien quieras.
+
+Los dos se descargan en PDF tamaño carta o como imagen. Se crean en tu navegador y no se envían a ningún servidor.
 
 ## Ruta de estudio de cuatro semanas
 
@@ -57,7 +75,7 @@ Supone cerca de una hora al día, cinco días por semana.
 - **Por capítulo** muestra dónde pierdes puntos. El 4 y el 5 suman la mitad del examen.
 - **Por nivel K** muestra el tipo de problema. Si fallas en K1, faltan definiciones. Si fallas en K3, falta práctica con ejercicios.
 - **Para reforzar** elige tres temas, con su sección del syllabus y un botón para practicarlos.
-- **¿Ya puedes presentarlo?** dice que sí cuando tienes tres simulacros distintos con 80 % o más y ningún capítulo por debajo de 65 %. Es una orientación, no una garantía.
+- **¿Ya puedes presentarlo?** dice que sí cuando, en la ronda actual, tienes tres simulacros distintos con 80 % o más y ningún capítulo por debajo de 65 %. Es una orientación, no una garantía.
 
 ## Cómo corregir o agregar preguntas
 
@@ -84,7 +102,7 @@ Las preguntas están en `datos/preguntas/`, un archivo por capítulo. **Reportar
 - No cites letras de opción en las explicaciones: la práctica cambia el orden.
 - `npm test` exige 240 preguntas repartidas para seis simulacros exactos. Si agregas una, reemplaza otra del mismo grupo o ajusta esa prueba. Si cambias los datos de una pregunta con cálculo, actualiza `pruebas/calculos.js`.
 
-Los mensajes de Regresión están en `datos/mensajes.json`, agrupados por situación. `i` es la intensidad: 1 suave, 2 sarcástico, 3 sin anestesia. Las burlas van dirigidas a la respuesta, nunca a la inteligencia, el cuerpo, el género, el origen, la edad, la salud o la vida personal de nadie.
+Los mensajes de Regresión están en `datos/mensajes.json`, agrupados por situación. `i` es la intensidad: 1 suave, 2 sarcástico, 3 sin anestesia. Los textos del gran final están en `datos/finales.json`, con al menos una versión por intensidad. Las burlas van dirigidas a la respuesta, nunca a la inteligencia, el cuerpo, el género, el origen, la edad, la salud o la vida personal de nadie.
 
 ## Pruebas
 

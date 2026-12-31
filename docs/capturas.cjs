@@ -10,6 +10,7 @@ const base = (n, petalos) => ({ v: 1, ajustes: { intensidad: 2 }, mem: {}, histo
 const vistas = [['pc', { viewport: { width: 1280, height: 860 }, deviceScaleFactor: 2 }], ['tel', { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }]];
 
 (async () => {
+  const { avance } = await import('../pruebas/util.js');
   const b = await chromium.launch();
   await Promise.all(vistas.map(async ([n, o]) => {
     const abrir = async (ruta, estado, esquema = 'light') => {
@@ -34,6 +35,20 @@ const vistas = [['pc', { viewport: { width: 1280, height: 860 }, deviceScaleFact
     for (const [i, x] of [[1, 0.1], [2, 0.55], [3, 1]]) {
       const p = await abrir('?hora=tarde&h=14', base(x, i * 4));
       await p.waitForSelector('.pagoda'); await foto(p, `pagoda-${i}`, '.pagoda'); await p.context().close();
+    }
+    for (const [t, ps] of [['a', [24, 27, 30, 34, 33, 36]], ['b', [20, 22, 25, 27, 29, 33]]]) {
+      const q = await abrir('?h=10#final', avance(ps)); await q.waitForSelector('dialog.final'); const ya = new Set();
+      while (await q.locator('dialog.final').count()) {
+        const e = await q.getAttribute('dialog.final', 'data-escena');
+        if (!ya.has(e)) { ya.add(e); await q.waitForTimeout(e === 'aleja' ? 900 : 700); await foto(q, `final-${t}-${ya.size}-${e}`); }
+        await q.click('[data-seguir]');
+      }
+      await q.screenshot({ path: path.join(D, `${n}-final-${t}-pagina.jpg`), type: 'jpeg', quality: 78, fullPage: true });
+      if (t === 'a') {
+        await q.goto(`${U}#constancia`); await q.fill('#nombre', 'Nombre de Ejemplo Muñoz'); await foto(q, 'constancia');
+        await q.goto(`${U}#reporte/6`); await foto(q, 'reporte');
+      }
+      await q.context().close();
     }
     let p = await abrir('interno/reacciones.html'); await p.waitForTimeout(800);
     await p.screenshot({ path: path.join(D, `${n}-reacciones.jpg`), type: 'jpeg', quality: 80, fullPage: true }); await p.context().close();
