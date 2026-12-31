@@ -1,0 +1,10 @@
+{
+  "name": "simulador-istqb",
+  "private": true,
+  "type": "module",
+  "description": "Simulador independiente en español para el CTFL 4.0. La página no necesita instalación; esto solo sirve para las pruebas.",
+  "scripts": {
+    "test": "node --test pruebas/motor.test.js pruebas/banco.test.js pruebas/tono.test.js",
+    "test:navegador": "node --test pruebas/navegador.test.js"
+  }
+}

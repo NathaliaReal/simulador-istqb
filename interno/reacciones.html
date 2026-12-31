@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Interno · Reacciones de Regresión</title>
+<link rel="stylesheet" href="../css/regresion.css">
+<style>
+@font-face{font-family:"Kaisei Tokumin";src:url(../fuentes/kaisei-tokumin-latin-700-normal.woff2);font-weight:700}
+body{margin:0;padding:1rem;font:16px/1.4 system-ui,sans-serif;background:#FBF7F2;color:#1D1F27}body.osc{background:#171A26;color:#F3EEE6}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1.2rem 1rem}figure{margin:0;padding:1rem .8rem .5rem}figcaption{text-align:center;margin-top:.4rem}
+.chica{width:120px}button{font:inherit;padding:.5rem 1rem;margin:0 .4rem .4rem 0}
+</style></head><body>
+<h1>Reacciones de Regresión</h1>
+<p><button id="r">Repetir todas</button><button id="o">Claro u oscuro</button><button id="i">Intensidad normal o "Sin anestesia"</button><button id="t">Tamaño 120 px</button></p>
+<div class="g" id="g"></div>
+<script type="module">
+import {REACCIONES,dibujar,deEspaldas} from '../js/regresion.js';
+let intenso=false,chica=false;const g=document.getElementById('g');
+const pintar=()=>{g.innerHTML=Object.entries(REACCIONES).map(([k,r])=>`<figure><div class="${chica?'chica':''}">${dibujar(k,{intenso})}</div><figcaption>${r.nombre}</figcaption></figure>`).join('')+`<figure><div class="${chica?'chica':''}">${deEspaldas()}</div><figcaption>De espaldas</figcaption></figure>`};
+r.onclick=pintar;o.onclick=()=>document.body.classList.toggle('osc');i.onclick=()=>{intenso=!intenso;pintar()};t.onclick=()=>{chica=!chica;pintar()};pintar();
+</script></body></html>

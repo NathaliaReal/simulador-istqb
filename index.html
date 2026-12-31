@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulador CTFL 4.0 en español</title>
+<meta name="description" content="Simulador independiente en español para practicar el examen ISTQB Certified Tester Foundation Level 4.0. Material no oficial.">
+<meta name="theme-color" content="#FBF7F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 22C3 11 9 6 16 6s13 5 13 16z' fill='%231D1F27'/%3E%3Cpath d='M10 16l5 5 8-10' fill='none' stroke='%23F7C6D9' stroke-width='3.500' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fuentes/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/regresion.css">
+<script>
+try{var a=(JSON.parse(localStorage.getItem('simulador-ctfl-4'))||{}).ajustes||{},t=a.tema;
+document.documentElement.dataset.tema=t==='claro'||t==='oscuro'?t:matchMedia('(prefers-color-scheme:dark)').matches?'oscuro':'claro';if(a.quieto)document.documentElement.classList.add('quieto')}catch(e){document.documentElement.dataset.tema='claro'}
+</script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="saltar" href="#principal">Ir al contenido</a>
+<header id="cabecera"></header>
+<main id="principal" tabindex="-1"><p class="cargando">Cargando preguntas…</p></main>
+<footer id="pie">
+<p><strong>Creado por Nathalia Real · QA Tech Leader</strong></p>
+<p>Material de estudio independiente. No es oficial ni cuenta con aval de ISTQB. ISTQB® es marca registrada de su titular.</p>
+</footer>
+<div id="aviso" role="status" aria-live="polite"></div>
+<noscript>Este simulador necesita JavaScript.</noscript>
+</body>
+</html>

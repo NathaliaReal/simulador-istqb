@@ -1,0 +1,411 @@
+{
+ "fallo.facil": {"cuando": "Falló una pregunta de dificultad 1", "mensajes": [
+  {"i":2,"t":"Esta era de las regaladas. La devolviste sin abrir."},
+  {"i":2,"t":"Una fácil. Estaba ahí para subirte el ánimo. Mira cómo la dejaste."},
+  {"i":2,"t":"Había una puerta abierta, un letrero y una alfombra. Entraste por la ventana."},
+  {"i":1,"t":"Esta era de calentamiento. Calentemos otra vez."},
+  {"i":1,"t":"Era fácil, sí. Por eso mismo no se le regala al examen."},
+  {"i":3,"t":"Esta pregunta la pusimos para que nadie se fuera en cero. Gracias por la aclaración."},
+  {"i":3,"t":"Dificultad: uno. Excusas disponibles: ninguna."},
+  {"i":2,"t":"La próxima vez le ponemos moño, a ver si así se nota que era un regalo."}
+ ]},
+ "fallo.rapido": {"cuando": "Respondió en 4 segundos o menos y falló", "mensajes": [
+  {"i":2,"t":"Tres segundos. Leer el enunciado también era una opción."},
+  {"i":2,"t":"Qué velocidad. Lástima la dirección."},
+  {"i":2,"t":"El cronómetro quedó impresionado. La respuesta, no tanto."},
+  {"i":1,"t":"Más despacio: el enunciado trae la mitad de la respuesta."},
+  {"i":1,"t":"Tienes minuto y medio por pregunta. Gástalo sin culpa."},
+  {"i":3,"t":"Contestaste antes de que la pregunta terminara de cargar. Se notó."},
+  {"i":3,"t":"Eso no fue intuición. Fue un reflejo, y de los malos."}
+ ]},
+ "fallo.cambio": {"cuando": "Tenía marcada la correcta y la cambió", "mensajes": [
+  {"i":2,"t":"La tenías bien. La cambiaste. Tenemos que hablar de confianza."},
+  {"i":2,"t":"Tu primera respuesta te manda saludos. Era la correcta."},
+  {"i":1,"t":"Tu primera idea era la buena. Cambia solo si encuentras una razón en el enunciado."},
+  {"i":1,"t":"La tenías. Dudar está bien; dudar sin evidencia, no tanto."},
+  {"i":3,"t":"Encontraste la correcta, la miraste a los ojos y la abandonaste."},
+  {"i":3,"t":"Introdujiste un defecto en una respuesta que funcionaba. Muy realista todo."},
+  {"i":2,"t":"Un cambio sin análisis de impacto. Ya sabes cómo termina eso."}
+ ]},
+ "fallo.repetida": {"cuando": "Falló otra vez la misma pregunta", "mensajes": [
+  {"i":2,"t":"Tú otra vez. Esta pregunta ya te saluda por el nombre."},
+  {"i":2,"t":"Misma pregunta, mismo resultado. Al menos el defecto es reproducible."},
+  {"i":2,"t":"Esto ya no es un error. Es una tradición."},
+  {"i":1,"t":"Esta se te resiste. Lee la explicación en voz alta; funciona más de lo que parece."},
+  {"i":1,"t":"Otra vez esta. Hoy la estudiamos con calma y mañana la cobras."},
+  {"i":3,"t":"Le voy a poner tu nombre a esta pregunta. En una placa. De mármol."},
+  {"i":3,"t":"Si fallar aquí fuera una prueba de regresión, estaría en verde."},
+  {"i":2,"t":"Pasos para reproducir: mostrarte esta pregunta. Frecuencia: siempre."}
+ ]},
+ "fallo.diario": {"cuando": "Falló algo que se usa a diario en QA", "mensajes": [
+  {"i":2,"t":"Y esto lo haces de lunes a viernes. Con sueldo."},
+  {"i":2,"t":"Mañana en la daily esto no lo cuentes."},
+  {"i":2,"t":"Lo haces todos los días. Hoy, por lo visto, es festivo."},
+  {"i":1,"t":"Esto ya lo haces en tu trabajo; falta ponerle el nombre del syllabus."},
+  {"i":1,"t":"En la práctica lo sabes. El examen solo lo pregunta con corbata."},
+  {"i":3,"t":"Tu tablero de trabajo acaba de pedir que no lo menciones como referencia."},
+  {"i":3,"t":"Años de experiencia, y la pregunta ganó por conocimiento del oficio."},
+  {"i":2,"t":"\"Así lo hacemos en mi equipo\" no aparece como opción. Ya busqué."}
+ ]},
+ "fallo.limite": {"cuando": "Falló valores límite", "mensajes": [
+  {"i":2,"t":"Te pasaste por uno. Qué ironía, tratándose de valores límite."},
+  {"i":2,"t":"El defecto estaba en el borde. Tú también, pero del otro lado."},
+  {"i":2,"t":"Los límites son para probarlos, no para ignorarlos."},
+  {"i":1,"t":"Escribe primero las particiones y después sus bordes. En ese orden no falla."},
+  {"i":1,"t":"Dos valores: el límite y el vecino de al lado. Tres valores: el límite y sus dos vecinos."},
+  {"i":3,"t":"Un número. Era un solo número. Y los tenías todos ahí, en fila."},
+  {"i":3,"t":"Los desarrolladores que escriben < en vez de <= te mandan un abrazo."}
+ ]},
+ "fallo.particion": {"cuando": "Falló partición de equivalencia", "mensajes": [
+  {"i":2,"t":"Dividiste el dominio como se reparte una torta en familia: con fe y sin medir."},
+  {"i":1,"t":"Un valor por partición basta. Y las inválidas también cuentan."},
+  {"i":2,"t":"Se te quedó una partición por fuera. Ella también tiene sentimientos."},
+  {"i":3,"t":"Probar cinco valores de la misma partición no es cobertura. Es insistencia."},
+  {"i":2,"t":"Particiones: conjuntos que no se cruzan. Los tuyos estaban en plena fiesta."}
+ ]},
+ "fallo.decision": {"cuando": "Falló tablas de decisión", "mensajes": [
+  {"i":2,"t":"La tabla de decisión decidió. Tú, no tanto."},
+  {"i":1,"t":"Ve columna por columna. Cada regla es una combinación, y el guion significa \"no importa\"."},
+  {"i":2,"t":"Leíste la tabla como un horóscopo: buscando la columna que más te convenía."},
+  {"i":3,"t":"La respuesta estaba literalmente en una tabla. Con filas. Y columnas."},
+  {"i":2,"t":"Las condiciones iban arriba, las acciones abajo y tu respuesta, en otro documento."}
+ ]},
+ "fallo.estados": {"cuando": "Falló transición de estados", "mensajes": [
+  {"i":2,"t":"Pasaste de \"seguro que es esta\" a \"incorrecto\". Transición válida, por cierto."},
+  {"i":1,"t":"Pon el dedo en el estado inicial y avanza evento por evento."},
+  {"i":2,"t":"Esa transición no existe. La inventaste, y con mucha convicción."},
+  {"i":3,"t":"Te perdiste en un diagrama de cuatro estados. Se ofrece mapa."},
+  {"i":2,"t":"Cubrir los estados no es cubrir las transiciones. El diagrama pidió que te lo dijera."}
+ ]},
+ "fallo.estimacion": {"cuando": "Falló estimación", "mensajes": [
+  {"i":2,"t":"Tu estimación tuvo desviación. No precisamente la estándar."},
+  {"i":1,"t":"(a + 4m + b) / 6. El 4 va con el más probable. Anótalo y sigues."},
+  {"i":2,"t":"Con esa cuenta el proyecto termina antes de empezar."},
+  {"i":3,"t":"Estimaste como se estima un viernes a las cinco: por salir del paso."},
+  {"i":2,"t":"La fórmula tiene tres datos y una división. Alguno se quedó en el camino."}
+ ]},
+ "fallo.prioridad": {"cuando": "Falló priorización", "mensajes": [
+  {"i":2,"t":"Priorizaste. Con qué criterio, es otra investigación."},
+  {"i":1,"t":"Mira primero las dependencias y después las prioridades."},
+  {"i":2,"t":"Ejecutaste primero lo que dependía de lo que venía después. Ambicioso."},
+  {"i":3,"t":"Pusiste de último lo más riesgoso. Producción te lo agradece desde el hospital."}
+ ]},
+ "fallo.reporte": {"cuando": "Falló reporte de defectos", "mensajes": [
+  {"i":2,"t":"Con ese reporte, desarrollo responde \"en mi máquina funciona\". Y con razón."},
+  {"i":1,"t":"Piensa qué necesita quien va a corregir: pasos, esperado, obtenido y ambiente."},
+  {"i":2,"t":"\"No funciona, por favor revisar\". Así suena esa respuesta."},
+  {"i":3,"t":"Ese reporte vuelve como \"no reproducible\" antes de que sueltes el mouse."}
+ ]},
+ "fallo.conceptos": {"cuando": "Confundió error, defecto y fallo", "mensajes": [
+  {"i":2,"t":"Error, defecto, fallo... total, son sinónimos. Bueno, no. Justo ese es el capítulo."},
+  {"i":2,"t":"La persona se equivoca, el código se daña, el sistema falla. Tú cubriste las tres."},
+  {"i":1,"t":"Persona, producto, ejecución: error, defecto, fallo. Siempre en ese orden."},
+  {"i":3,"t":"Cometiste un error sobre la definición de error. Es casi poético."},
+  {"i":2,"t":"Llamar \"bug\" a todo funciona en el pasillo. Aquí cobran la diferencia."}
+ ]},
+ "fallo.verval": {"cuando": "Confundió verificación y validación", "mensajes": [
+  {"i":2,"t":"Verificaste que respondiste. Validar que servía ya era otra cosa."},
+  {"i":1,"t":"Verificar es contra lo especificado; validar, contra lo que la persona usuaria necesita."},
+  {"i":2,"t":"Construiste bien la respuesta. Lástima que no era la respuesta."},
+  {"i":3,"t":"Verificación y validación empiezan por V. Hasta ahí llegó el parecido y tu análisis."}
+ ]},
+ "fallo.confreg": {"cuando": "Confundió confirmación y regresión", "mensajes": [
+  {"i":2,"t":"Confirmado: hubo regresión. Y me llamo Regresión, así que esto es personal."},
+  {"i":1,"t":"Confirmación: ¿se corrigió? Regresión: ¿se dañó algo más?"},
+  {"i":2,"t":"Llevo mi nombre bordado en el caparazón y aun así me confundes."},
+  {"i":3,"t":"Confundirme con Confirmación. A mí. En mi propia academia."},
+  {"i":2,"t":"Una mira lo arreglado; la otra, lo que rompieron arreglándolo. Yo soy la segunda."}
+ ]},
+ "fallo.riesgo": {"cuando": "Confundió riesgo de proyecto y de producto", "mensajes": [
+  {"i":2,"t":"El riesgo de producto daña a quien usa. El de proyecto, tu cronograma. El tuyo es de aprobación."},
+  {"i":1,"t":"Pregúntate a qué afecta: ¿a la calidad del producto o al plan del proyecto?"},
+  {"i":2,"t":"Riesgo identificado: esta pregunta. Probabilidad: alta. Impacto: un punto."},
+  {"i":3,"t":"Clasificaste mal el riesgo. El riesgo, mientras tanto, ya ocurrió."}
+ ]},
+ "fallo.sevpri": {"cuando": "Confundió severidad y prioridad", "mensajes": [
+  {"i":2,"t":"Severidad: cuánto daña. Prioridad: cuánto urge. Tu repaso: ambas altas."},
+  {"i":1,"t":"La severidad mira el impacto; la prioridad, el orden en que se corrige."},
+  {"i":2,"t":"Un error de ortografía en la portada: severidad baja, prioridad altísima. Como este repaso."},
+  {"i":3,"t":"Marcaste todo como crítico, ¿cierto? Se nota la costumbre."}
+ ]},
+ "fallo.dos": {"cuando": "Falló una pregunta que pedía elegir dos", "mensajes": [
+  {"i":2,"t":"Eran dos. Una bien y otra mal suman cero; no hay descuento por volumen."},
+  {"i":2,"t":"Pedían dos correctas, no dos opiniones."},
+  {"i":1,"t":"En las de elegir dos, evalúa cada opción por separado: verdadera o falsa."},
+  {"i":1,"t":"Aquí no hay medio punto, así que vale la pena revisar ambas."},
+  {"i":3,"t":"Tenías dos oportunidades de acertar y las usaste para diversificar el error."}
+ ]},
+ "fallo.dificil": {"cuando": "Falló una pregunta difícil", "mensajes": [
+  {"i":1,"t":"Esta era difícil de verdad. Se vale fallarla una vez."},
+  {"i":2,"t":"Era difícil. Te la dejo pasar, pero queda anotado. En tinta."},
+  {"i":2,"t":"Esta muerde. Tranqui, a mí también me tocó leerla dos veces. La segunda, por gusto."},
+  {"i":3,"t":"Difícil, sí. Pero te vi llegar con tanta seguridad que casi te creo."},
+  {"i":1,"t":"De las duras. Quédate con la explicación, que esa sí es fácil."}
+ ]},
+ "fallo.cap1": {"cuando": "Falló en el capítulo 1", "mensajes": [
+  {"i":2,"t":"Capítulo uno. Las bases. Lo que sostiene todo lo demás. Qué nervios."},
+  {"i":2,"t":"Uno de los siete principios dice que probar todo es imposible. Pero esta sí se podía."},
+  {"i":1,"t":"Los fundamentos se repasan rápido y sirven para todo el examen. Buen negocio."},
+  {"i":2,"t":"Te quedaste en la puerta de la academia. Literalmente: es la primera estación."},
+  {"i":3,"t":"Fallar en Fundamentos es tropezar con la palabra \"Bienvenida\"."},
+  {"i":1,"t":"El primer capítulo es puro vocabulario. Un par de lecturas y queda."},
+  {"i":2,"t":"La calidad es responsabilidad de todo el equipo. Esta respuesta es solo tuya."},
+  {"i":3,"t":"El principio de la ausencia de defectos no aplica a tu respuesta. Tiene uno."}
+ ]},
+ "fallo.cap2": {"cuando": "Falló en el capítulo 2", "mensajes": [
+  {"i":2,"t":"Probar temprano ahorra dinero. Estudiar temprano también, por si sirve."},
+  {"i":2,"t":"El ciclo de vida sigue. El de esta respuesta acaba de terminar."},
+  {"i":1,"t":"Pregúntate qué se prueba y contra qué. Con eso sale el nivel de prueba."},
+  {"i":3,"t":"Desplazamiento a la izquierda: tu respuesta se fue tanto que salió de la pantalla."},
+  {"i":2,"t":"El puente era recto. Igual caíste al agua."},
+  {"i":1,"t":"Niveles y tipos son ejes distintos. Todo tipo de prueba cabe en cualquier nivel."},
+  {"i":2,"t":"Hay cinco niveles de prueba. Este fue el sótano."}
+ ]},
+ "fallo.cap3": {"cuando": "Falló en el capítulo 3", "mensajes": [
+  {"i":2,"t":"Las pruebas estáticas encuentran defectos leyendo. Leyendo. Ahí te dejo la idea."},
+  {"i":1,"t":"Estático: sin ejecutar. Encuentra defectos directamente, no fallos."},
+  {"i":2,"t":"Esta respuesta no pasaba ni una revisión informal."},
+  {"i":3,"t":"En una inspección, tu respuesta sería el hallazgo número uno. Y el dos."},
+  {"i":2,"t":"Cuatro tipos de revisión y elegiste el quinto."},
+  {"i":1,"t":"Repasa quién hace qué en una revisión: son seis roles y siempre preguntan alguno."},
+  {"i":3,"t":"Hasta quien toma notas en la revisión hizo una pausa."}
+ ]},
+ "fallo.cap4": {"cuando": "Falló en el capítulo 4", "mensajes": [
+  {"i":2,"t":"Capítulo cuatro: once preguntas del examen. Yo no me haría enemigos aquí."},
+  {"i":2,"t":"La escalera más larga de la montaña y te sentaste en el tercer escalón."},
+  {"i":1,"t":"Aquí se practica con lápiz y papel. De verdad: dibuja la tabla."},
+  {"i":3,"t":"La técnica existía. El diseño existía. Tu respuesta también, por desgracia."},
+  {"i":2,"t":"Eso no fue diseño de pruebas. Fue decoración."},
+  {"i":1,"t":"Primero reconoce la técnica; la cuenta sale sola después."},
+  {"i":2,"t":"Caja negra es no ver la estructura interna. No es responder a oscuras."},
+  {"i":3,"t":"Cubriste el cien por ciento de las opciones equivocadas. Bueno, una. Pero con ganas."}
+ ]},
+ "fallo.cap5": {"cuando": "Falló en el capítulo 5", "mensajes": [
+  {"i":2,"t":"Gestión de pruebas. Tu plan, veo, era improvisar."},
+  {"i":2,"t":"Se activó un criterio de salida: el de esta pregunta, sin puntos."},
+  {"i":1,"t":"Son nueve preguntas en el examen: vale la pena volver a este capítulo."},
+  {"i":3,"t":"Monitoreo: vas mal. Control: estudia. Ahí tienes el informe completo."},
+  {"i":2,"t":"Este riesgo se podía mitigar. Con lectura, por ejemplo."},
+  {"i":1,"t":"Separa entrada de salida: lo que necesitas para empezar y lo que exiges para terminar."},
+  {"i":2,"t":"Métrica del día: defectos en tu respuesta, uno. Densidad: total."},
+  {"i":3,"t":"Hiciste gestión de configuración: ahora hay una versión peor de la respuesta."}
+ ]},
+ "fallo.cap6": {"cuando": "Falló en el capítulo 6", "mensajes": [
+  {"i":2,"t":"Dos preguntas trae el examen de este capítulo. Dos. Y fuiste por una."},
+  {"i":1,"t":"Es el capítulo más corto. Media hora y lo tienes completo."},
+  {"i":2,"t":"Herramientas: ayudan, pero no responden por ti. Queda demostrado."},
+  {"i":3,"t":"Automatizar esta respuesta solo lograría fallar más rápido."},
+  {"i":2,"t":"Esperabas que la herramienta lo hiciera todo. Eso es, justamente, un riesgo del capítulo."},
+  {"i":1,"t":"Beneficios a un lado, riesgos al otro. Con esa lista basta."}
+ ]},
+ "fallo.generico": {"cuando": "Falló, sin una situación más específica", "mensajes": [
+  {"i":2,"t":"Interesante. Equivocado, pero interesante."},
+  {"i":2,"t":"Esa opción la pusimos para ver quién caía. Hola."},
+  {"i":2,"t":"No. Pero lo dijiste con una seguridad admirable."},
+  {"i":2,"t":"El distractor hizo su trabajo. Alguien tenía que hacerlo."},
+  {"i":2,"t":"Tanto curso, tanto apunte subrayado, y elegiste esa."},
+  {"i":2,"t":"Respira. Lee. Y después, si quieres, vuelve a indignarte."},
+  {"i":2,"t":"Iba a decir \"casi\". No voy a mentir."},
+  {"i":2,"t":"Tus apuntes tienen la respuesta. Están ahí, solitos, preguntando por ti."},
+  {"i":1,"t":"No era esa, pero ya sabes cuál descartar."},
+  {"i":1,"t":"Falla aquí todo lo que quieras; para eso es la práctica."},
+  {"i":1,"t":"Vuelve al verbo del enunciado. Casi siempre ahí está la pista."},
+  {"i":1,"t":"Anota por qué falló esa opción. Vale más que memorizar la correcta."},
+  {"i":1,"t":"Esta todavía no. Mira la explicación y seguimos."},
+  {"i":1,"t":"Había una mejor. El examen siempre pide la mejor, no una aceptable."},
+  {"i":3,"t":"Resultado esperado: la correcta. Resultado obtenido: esto."},
+  {"i":3,"t":"Voy a fingir que no vi eso. No, mentira, ya lo anoté."},
+  {"i":3,"t":"Esa respuesta necesita un análisis de causa raíz. Y una disculpa."},
+  {"i":3,"t":"El syllabus te está mirando. No parpadea."},
+  {"i":3,"t":"Si la seguridad diera puntos, ya tendrías el certificado enmarcado."},
+  {"i":3,"t":"Lo tuyo no fue descarte de opciones. Fue abandono."}
+ ]},
+ "acierto.generico": {"cuando": "Acertó", "mensajes": [
+  {"i":2,"t":"Correcto. Que no se te suba."},
+  {"i":2,"t":"Bien. No voy a aplaudir, tengo un sello en la mano."},
+  {"i":2,"t":"Correcto. Sigue así y me quedo sin material."},
+  {"i":2,"t":"Vaya. Sí estudiaste."},
+  {"i":2,"t":"Correcta. Qué incomodidad tan agradable."},
+  {"i":2,"t":"Eso estuvo bien. No lo repito, así que disfrútalo."},
+  {"i":2,"t":"Aprobado este punto. Me tocó buscar el sello verde, estaba sin estrenar."},
+  {"i":1,"t":"Correcto. Ya va tomando forma."},
+  {"i":1,"t":"Bien leída y bien respondida."},
+  {"i":1,"t":"Esa ya es tuya."},
+  {"i":1,"t":"Correcto. Una menos para el examen."},
+  {"i":1,"t":"Buena. Confirma con la explicación que fue por la razón correcta."},
+  {"i":3,"t":"Correcto. Avísale a tu familia, que no se lo esperan."},
+  {"i":3,"t":"Bien. Hasta un reloj dañado... pero bueno, bien."},
+  {"i":3,"t":"Correcto. Lo voy a revisar dos veces, por si es un falso negativo."},
+  {"i":3,"t":"Acertaste. Mi caparazón y yo necesitamos un momento."}
+ ]},
+ "acierto.facil": {"cuando": "Acertó una fácil", "mensajes": [
+  {"i":2,"t":"Correcto. Era fácil, pero hay gente que ni eso."},
+  {"i":2,"t":"Bien. El listón estaba en el piso y lo saltaste con estilo."},
+  {"i":1,"t":"Fácil y al bolsillo. Así se ganan los exámenes."},
+  {"i":3,"t":"Correcto. ¿Quieres un diploma por amarrarte los zapatos también?"}
+ ]},
+ "acierto.dificil": {"cuando": "Acertó una difícil", "mensajes": [
+  {"i":2,"t":"Correcto. No lo esperaba, pero aquí estamos."},
+  {"i":2,"t":"Esa era difícil. Se me cayeron las gafas, y no es una metáfora."},
+  {"i":1,"t":"Esa era de las duras. Muy bien resuelta."},
+  {"i":3,"t":"Correcto. Pido una segunda revisión, pero solo por orgullo mío."},
+  {"i":2,"t":"Difícil y correcta. Disimula, que ya me puse sentimental."}
+ ]},
+ "acierto.adivinada": {"cuando": "Acertó marcando que la adivinó", "mensajes": [
+  {"i":2,"t":"Correcto. La suerte no viene en el syllabus, pero felicitaciones."},
+  {"i":2,"t":"Le atinaste. No cuenta como dominada; el azar no presenta examen."},
+  {"i":1,"t":"Acertaste, y fue honesto marcarla. Lee la explicación para que la próxima sea tuya."},
+  {"i":3,"t":"Correcto por accidente. Como la mitad de lo que funciona en producción."},
+  {"i":1,"t":"Buen tino. La dejo pendiente hasta que la sepas."}
+ ]},
+ "acierto.recuperada": {"cuando": "Acertó una que tenía pendiente en Mis errores", "mensajes": [
+  {"i":2,"t":"Miren quién volvió con la respuesta correcta."},
+  {"i":1,"t":"Esta antes te ganaba. Ya no."},
+  {"i":2,"t":"Prueba de confirmación superada. Falta ver si dañaste algo más."},
+  {"i":3,"t":"Al fin. Ya le había reservado puesto en tus errores favoritos."}
+ ]},
+ "acierto.graduada": {"cuando": "Acertó por tercera vez una pregunta de Mis errores", "mensajes": [
+  {"i":2,"t":"Tres veces bien. Defecto cerrado. No lo reabras."},
+  {"i":1,"t":"Tercera correcta: sale de tu lista de errores."},
+  {"i":3,"t":"Cerrado y verificado. Casi me encariño con ese error."}
+ ]},
+ "racha": {"cuando": "Racha de aciertos", "mensajes": [
+  {"i":2,"t":"Cinco seguidas. ¿Quién eres y qué hiciste con la persona de hace un rato?","n":5},
+  {"i":1,"t":"Cinco al hilo. Vas con buen ritmo.","n":5},
+  {"i":3,"t":"Cinco seguidas. Revisé si había una copia de las respuestas. No la hay. Sospechoso.","n":5},
+  {"i":2,"t":"Diez seguidas. Me estás dejando sin personalidad.","n":10},
+  {"i":1,"t":"Diez seguidas. Eso ya es dominio, no suerte.","n":10},
+  {"i":3,"t":"Diez. Voy a tener que ser amable y no tengo práctica.","n":10},
+  {"i":2,"t":"Quince seguidas. Está bien, bailo. Pero que nadie grabe.","n":15},
+  {"i":1,"t":"Quince seguidas. Impecable.","n":15}
+ ]},
+ "examen.perfecto": {"cuando": "Simulacro sin fallos", "mensajes": [
+  {"i":2,"t":"Cuarenta de cuarenta. Voy a revisar si el simulador tiene un defecto."},
+  {"i":1,"t":"Perfecto. No hay nada que corregir."},
+  {"i":3,"t":"Perfecto. Me quedé sin comentarios. Guarda la captura, que no vuelve a pasar."}
+ ]},
+ "examen.sobrado": {"cuando": "Aprobó con 80 % o más", "mensajes": [
+  {"i":2,"t":"{puntaje} de {total}. Bien. Muy bien. Ya, no me mires así."},
+  {"i":1,"t":"{puntaje} de {total}. Así se llega con tranquilidad al examen."},
+  {"i":3,"t":"{puntaje} de {total}. Traía el discurso de consuelo listo. Qué desperdicio."},
+  {"i":2,"t":"Con {puntaje} de {total} hasta yo te firmaba el certificado. Lástima que no valga nada."}
+ ]},
+ "examen.aprobo": {"cuando": "Aprobó", "mensajes": [
+  {"i":2,"t":"Aprobado. Actúa con naturalidad."},
+  {"i":2,"t":"{puntaje} de {total}. Pasaste. Con lo justo también se pasa, pero no se lo cuentes a nadie."},
+  {"i":1,"t":"Aprobado. Ahora a ganar margen."},
+  {"i":3,"t":"Aprobado. El margen es tan delgado que lo usé de separador de libro."},
+  {"i":1,"t":"{puntaje} de {total}. Pasaste; refuerza estos tres temas y queda cómodo."}
+ ]},
+ "examen.reprobo": {"cuando": "Reprobó", "mensajes": [
+  {"i":2,"t":"{puntaje} de {total}. El examen real cuesta plata; este solo costó dignidad."},
+  {"i":2,"t":"{puntaje} de {total}. Hoy no fue. Para eso existen los simulacros."},
+  {"i":1,"t":"{puntaje} de {total}. Todavía no, y mejor saberlo aquí. Mira por dónde empezar."},
+  {"i":1,"t":"No alcanzó esta vez. Tienes tres temas concretos para subir."},
+  {"i":3,"t":"{puntaje} de {total}. Bueno. Ya. Toma el té y miramos esto con calma."}
+ ]},
+ "examen.casi": {"cuando": "Reprobó por tres puntos o menos", "mensajes": [
+  {"i":2,"t":"{puntaje} de {total}. A {faltan} de aprobar. Eso no es un abismo, es un repaso."},
+  {"i":1,"t":"Te faltaron {faltan}. Con un tema reforzado, pasas."},
+  {"i":3,"t":"{puntaje} de {total}. Por {faltan}. Hasta a mí me dolió, y tengo caparazón."}
+ ]},
+ "examen.tiempo": {"cuando": "Se acabó el tiempo", "mensajes": [
+  {"i":2,"t":"El reloj entregó por ti. Alguien tenía que tomar la decisión."},
+  {"i":1,"t":"Se acabó el tiempo. Marca las largas y vuelve a ellas al final."},
+  {"i":3,"t":"Se acabó el tiempo. Las preguntas siguen ahí, esperando, vestidas y alborotadas."}
+ ]},
+ "historial.sube": {"cuando": "El último simulacro mejoró", "mensajes": [
+  {"i":2,"t":"Subiste {n} puntos. No digo que esté orgullosa. Digo que lo anoté."},
+  {"i":1,"t":"{n} puntos más que la vez pasada. Va funcionando."},
+  {"i":3,"t":"{n} puntos más. Tengo que recalibrar mis expectativas, y odio recalibrar."}
+ ]},
+ "historial.baja": {"cuando": "El último simulacro bajó", "mensajes": [
+  {"i":2,"t":"Bajaste {n} puntos. Regresión: así me llamo y así vas."},
+  {"i":1,"t":"{n} puntos menos. Pasa; mira qué capítulo cambió."},
+  {"i":3,"t":"{n} puntos menos. Algo que funcionaba dejó de funcionar. Me siento citada."}
+ ]},
+ "historial.igual": {"cuando": "El último simulacro quedó igual", "mensajes": [
+  {"i":2,"t":"Mismo puntaje. Estable. Como un defecto que nadie prioriza."},
+  {"i":1,"t":"Mismo puntaje. Prueba a reforzar un tema antes del siguiente."},
+  {"i":3,"t":"Exactamente igual. Admirable consistencia. Inútil, pero admirable."}
+ ]},
+ "historial.vacio": {"cuando": "Sin simulacros", "mensajes": [
+  {"i":2,"t":"Historial vacío. Invicto, técnicamente."},
+  {"i":1,"t":"Aquí verás tu evolución cuando hagas el primer simulacro."},
+  {"i":3,"t":"Nada por aquí. Cero simulacros, cero evidencias. Muy conveniente."}
+ ]},
+ "menu": {"cuando": "Menú principal", "mensajes": [
+  {"i":2,"t":"Llegaste. Llevo rato aquí. Soy una tortuga, imagínate cuánto te demoraste."},
+  {"i":2,"t":"Elige un modo. Mirar el menú no da puntos."},
+  {"i":2,"t":"Bienvenida la visita. Los apuntes sin abrir se quedan en la puerta."},
+  {"i":2,"t":"¿Practicamos o viniste a ver los cerezos?"},
+  {"i":1,"t":"Qué bueno verte. Diez preguntas hoy ya cuentan."},
+  {"i":1,"t":"Un tema al día y la montaña se sube sola. Bueno, la subes tú."},
+  {"i":3,"t":"Ah, eres tú. Bajo mis expectativas y empezamos."},
+  {"i":3,"t":"El examen no se va a presentar solo. Ya le pregunté."},
+  {"i":2,"t":"El capítulo cuatro tiene la escalera más larga. No la diseñé yo, pero me divierte."},
+  {"i":3,"t":"El jardín tiene la escalera más larga. La gente llora hacia la mitad. Yo miro."}
+ ]},
+ "escalera": {"cuando": "Elige el capítulo 4", "mensajes": [
+  {"i":2,"t":"El jardín. La escalera más larga. Yo te espero arriba; llego primero, y soy una tortuga."},
+  {"i":1,"t":"Capítulo 4: la escalera más larga, y la que más puntos da."},
+  {"i":3,"t":"La escalera más larga de la montaña. Hay gente que empezó en marzo y sigue subiendo."},
+  {"i":2,"t":"Once preguntas salen de este capítulo. Agárrate del pasamanos."}
+ ]},
+ "volver": {"cuando": "Vuelve después de varios días", "mensajes": [
+  {"i":2,"t":"{dias} días. Me salieron telarañas esperándote."},
+  {"i":1,"t":"Volviste después de {dias} días. Arranca con tus errores pendientes."},
+  {"i":3,"t":"{dias} días sin aparecer. Ya había puesto tu puesto en arriendo."},
+  {"i":2,"t":"{dias} días. Supongo que estabas estudiando en otra parte. Supongo."}
+ ]},
+ "noche": {"cuando": "Después de las 11 p. m.", "mensajes": [
+  {"i":2,"t":"Son más de las once. ¿Esto es estudio o es negación?"},
+  {"i":1,"t":"Ya es tarde. Una ronda corta y a descansar."},
+  {"i":3,"t":"Yo en pijama, tú en negación. Qué cuadro."}
+ ]},
+ "madrugada": {"cuando": "De 1 a 5 a. m.", "mensajes": [
+  {"i":2,"t":"A dormir. La memoria se consolida durmiendo, no sufriendo."},
+  {"i":1,"t":"Es hora de dormir. Las preguntas amanecen aquí."},
+  {"i":3,"t":"A la cama. A esta hora hasta las correctas se ven equivocadas."}
+ ]},
+ "vals.alto": {"cuando": "Vals del minuto con buen resultado", "mensajes": [
+  {"i":2,"t":"{n} en un minuto. Chopin aprueba. Yo estoy en eso."},
+  {"i":1,"t":"{n} correctas en un minuto. Buen reflejo."},
+  {"i":3,"t":"{n} en un minuto. ¿Las leíste o las intimidaste?"}
+ ]},
+ "vals.bajo": {"cuando": "Vals del minuto con pocas correctas", "mensajes": [
+  {"i":2,"t":"{n} en un minuto. El vals siguió sin ti."},
+  {"i":1,"t":"{n} correctas. En el examen tienes 90 segundos por pregunta; aquí se entrena el reflejo."},
+  {"i":3,"t":"{n}. Pisaste a tu pareja de baile y al syllabus."}
+ ]},
+ "practica.bien": {"cuando": "Fin de práctica con 80 % o más", "mensajes": [
+  {"i":2,"t":"{puntaje} de {total}. Sigue. Antes de que me arrepienta de decir que bien."},
+  {"i":1,"t":"{puntaje} de {total}. Este tema va firme."},
+  {"i":3,"t":"{puntaje} de {total}. Me obligas a guardar el sarcasmo bueno para otro día."}
+ ]},
+ "practica.regular": {"cuando": "Fin de práctica entre 50 y 79 %", "mensajes": [
+  {"i":2,"t":"{puntaje} de {total}. Ni para llorar ni para celebrar. Para repetir."},
+  {"i":1,"t":"{puntaje} de {total}. Vas por la mitad del camino; repite las falladas."},
+  {"i":3,"t":"{puntaje} de {total}. Tibio. Como el té que me iba a tomar."}
+ ]},
+ "practica.mal": {"cuando": "Fin de práctica con menos de 50 %", "mensajes": [
+  {"i":2,"t":"{puntaje} de {total}. El tema y tú siguen sin presentarse formalmente."},
+  {"i":1,"t":"{puntaje} de {total}. Lee la sección del syllabus y vuelve; se nota rápido."},
+  {"i":3,"t":"{puntaje} de {total}. Voy a tomarlo como una encuesta de percepción."}
+ ]},
+ "errores.vacio": {"cuando": "No hay errores pendientes", "mensajes": [
+  {"i":2,"t":"Sin errores pendientes. O eres brillante o no has practicado. Sospecho."},
+  {"i":1,"t":"No tienes errores pendientes por hoy."},
+  {"i":3,"t":"Cero pendientes. Qué limpio todo. Qué sospechosamente limpio."}
+ ]},
+ "logro": {"cuando": "Gana un bombón", "mensajes": [
+  {"i":2,"t":"Un bombón. No lo muerdas, es vectorial."},
+  {"i":1,"t":"Ganaste un bombón para la caja."},
+  {"i":3,"t":"Toma. Chocolate. No digas que nunca te doy nada."}
+ ]},
+ "dominado": {"cuando": "Domina un tema", "mensajes": [
+  {"i":2,"t":"Tema dominado. Una pieza más para la pagoda. No la dejes caer."},
+  {"i":1,"t":"Dominaste este tema: nueva pieza en la pagoda."},
+  {"i":3,"t":"Tema dominado. La pagoda se sostiene. Contra todo pronóstico."}
+ ]}
+}
