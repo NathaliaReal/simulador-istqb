@@ -84,5 +84,20 @@
 .intenso.rx-enojo { animation:rg-sacude .1s .95s 5 alternate; } @keyframes rg-sacude { from { transform:translate(-4px,2px) } to { transform:translate(5px,-3px) } }
 .intenso.rx-risa, .intenso.rx-verguenza, .intenso.rx-decepcion, .intenso.rx-incredulidad, .intenso.rx-patasarriba, .intenso.rx-sorpresa { animation:rg-crece .5s cubic-bezier(.2,1.8,.4,1) both; transform-origin:50% 100%; } @keyframes rg-crece { from { transform:scale(.8) } 60% { transform:scale(1.14) } }
 
+/* Gran final */
+.rx-revisa .rg-pagina { transform-origin:0 50%; animation:rg-pagina .75s 5 ease-in-out both; } @keyframes rg-pagina { from { transform:none } to { transform:scaleX(-1) skewY(-13deg) } }
+.rx-revisa .rg-pupila { animation:rg-lee .75s 5 linear; } @keyframes rg-lee { from { transform:translateX(-5px) } to { transform:translateX(7px) } }
+.rx-revisa .rg-todo { animation:rg-entra .8s cubic-bezier(.2,1.4,.4,1) both; }
+.rx-molesta .rg-carpeta { animation:rg-azota .5s .2s cubic-bezier(.4,0,.4,1.6) both; } @keyframes rg-azota { 40% { transform:translateY(-16px) } 75% { transform:translateY(6px) } }
+.rx-molesta .rg-cabeza { animation:rg-niega 1s .6s both; } @keyframes rg-niega { 20%,60% { transform:rotate(-6deg) } 40%,80% { transform:rotate(6deg) } }
+.rx-escapa .rg-tapa { transform-origin:20% 100%; animation:rg-tapa 2.4s both; } @keyframes rg-tapa { 0%,42% { transform:translateY(60px) rotate(50deg) scale(.5); opacity:0 } 55% { opacity:1 } 60%,100% { transform:none } }
+.rx-escapa .rg-cabeza { animation:rg-esconde 2.4s both; } @keyframes rg-esconde { 0%,40% { transform:none } 60% { transform:rotate(9deg) } 72% { transform:rotate(9deg) translateY(3px) } 100% { transform:rotate(7deg) } }
+.rx-rendida .rg-todo { animation:rg-rie .24s 9 alternate ease-in-out; } .rx-rendida .rg-caparazon { animation:rg-tiembla .1s 22 alternate; } .rx-rendida .rg-cabeza { animation:rg-atras 2.2s both; }
+.rx-rendida .rg-brazo-d { animation:rg-golpe 1.1s .5s cubic-bezier(.5,0,.3,1.5) both; }
+.rx-despide .rg-brazo-d, .rx-ofrece .rg-brazo-d { animation:rg-ofrece 1.1s cubic-bezier(.3,1.4,.5,1) both; }
+.rx-despide .rg-senala { animation:rg-senala 1.3s .5s cubic-bezier(.3,1.5,.5,1) both; } @keyframes rg-senala { 0% { transform:rotate(-50deg) } 50%,80% { transform:rotate(6deg) } 65%,100% { transform:none } }
+.rx-aplaude .rg-palma-i { animation:rg-palma-i .95s infinite cubic-bezier(.6,0,.4,1); } @keyframes rg-palma-i { 50% { transform:translateX(-17px) rotate(-10deg) } }
+.rx-aplaude .rg-palma-d { animation:rg-palma-d .95s infinite cubic-bezier(.6,0,.4,1); } @keyframes rg-palma-d { 50% { transform:translateX(17px) rotate(10deg) } }
+
 .quieto .regresion, .quieto .regresion * { animation:none !important; }
 @media (prefers-reduced-motion:reduce) { .regresion, .regresion * { animation:none !important; } }

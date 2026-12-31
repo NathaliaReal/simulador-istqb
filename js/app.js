@@ -3,6 +3,7 @@ import * as M from './motor.js';
 import { ponerMensajes, decir, situaciones } from './tono.js';
 import { dibujar, deEspaldas, reaccionPara } from './regresion.js';
 import { sendero, pagoda, rama, petalos, bombon, horaDelDia, ESTACIONES, HORAS, LOGROS } from './escenario.js';
+import * as F from './final.js';
 import { sonarVals, pararVals } from './vals.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -10,7 +11,7 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const principal = $('#principal'), cabecera = $('#cabecera');
 const url = new URLSearchParams(location.search);
-let banco = [], porId = {}, est, glosario = [], sesion = null, reloj = 0, ocio = [];
+let textosFinal, banco = [], porId = {}, est, glosario = [], sesion = null, reloj = 0, ocio = [];
 
 const fecha = (t) => new Date(t).toLocaleDateString('es-CO', { day: 'numeric', month: 'short', year: 'numeric' });
 const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
@@ -117,11 +118,12 @@ function saludo() {
   return [decir('menu'), 'quieta'];
 }
 function vistaListo() {
-  const l = M.listo(E.historial);
+  const l = M.listo(F.deRonda()), pg = F.progreso(), t = F.tipo(), lg = F.logros().at(-1);
   const cond = [[l.buenos >= 3, `Tres simulacros distintos de 80 % o más: llevas ${l.buenos}.`],
     [l.buenos > 0 && !l.flojos.length, l.buenos ? (l.flojos.length ? `Ningún capítulo por debajo de 65 %: refuerza ${l.flojos.map((c) => `el ${c}`).join(', ')}.` : 'Ningún capítulo por debajo de 65 %.') : 'Ningún capítulo por debajo de 65 % en esos simulacros.']];
   return `<section class="listo" aria-labelledby="t-listo"><h2 id="t-listo">¿Ya puedes presentarlo?</h2><p class="veredicto ${l.si ? 'si' : ''}">${l.si ? 'Sí, los datos te respaldan.' : 'Todavía no.'}</p><ul>${cond.map(([ok, t]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : '○'}</span> ${t}</li>`).join('')}</ul>
-<p class="nota">El porcentaje de cada capítulo se suma entre esos simulacros. Es una guía basada en tu práctica, no una garantía del resultado oficial.</p></section>`;
+<p class="nota">El porcentaje de cada capítulo se suma entre esos simulacros. Es una guía basada en tu práctica, no una garantía del resultado oficial.</p>
+${t ? `<p><a class="btn chico suave" href="#final">Ver el gran final</a></p>` : `<p class="nota">Gran final: llevas ${pg.van} de ${pg.meta} simulacros completos${E.rondas.length > 1 ? ' en esta ronda' : ''}. Cuenta el que entregas con al menos la mitad respondida.</p>`}${lg ? `<p><a href="#constancia/${lg.ronda}">Ver mi constancia</a></p>` : ''}</section>`;
 }
 const pisos = () => est.capitulos.map((c) => ({ total: oasDe(c.id).length, hechas: oasDe(c.id).filter((x) => E.dominados[x]).length }));
 function inicio() {
@@ -130,7 +132,8 @@ function inicio() {
   E.ultimaVisita = Date.now(); persistir();
   const err = M.erroresPendientes(E.mem), ex = E.enCurso;
   const modos = [
-    ex ? ['examen', 'Retomar simulacro', `Quedan ${M.reloj(M.restante(ex))} y el reloj sigue corriendo.`, 'principal'] : ['simulacro', 'Simulacro real', '40 preguntas con reloj, como el examen.', 'principal'],
+    ...(F.porVer() ? [['final', 'Tu gran final', 'Completaste los simulacros. Alguien quiere hablar contigo.', 'principal']] : []),
+    ex ? ['examen', 'Retomar simulacro', `Quedan ${M.reloj(M.restante(ex))} y el reloj sigue corriendo.`, 'principal'] : ['simulacro', 'Simulacro real', '40 preguntas con reloj, como el examen.', F.porVer() ? '' : 'principal'],
     ['practica', 'Práctica', 'Por capítulo, objetivo, nivel K o tema débil.'],
     ['errores', 'Mis errores', err.hoy.length ? `${plural(err.hoy.length, 'pregunta', 'preguntas')} para hoy.` : err.despues.length ? `Próximo repaso: ${fecha(err.despues[0].prox)}.` : 'Nada pendiente.'],
     ['vals', 'Vals del minuto', `Un minuto, las que alcances.${E.mejorVals ? ` Tu mejor: ${E.mejorVals}.` : ''}`],
@@ -143,7 +146,7 @@ ${globo(texto, reac, 'saludo').replace('data-tortuga', reac === 'quieta' ? 'data
 <ul class="modos">${modos.map(([r, t, d, c]) => `<li><a class="modo ${c || ''}" href="#${r}"><b>${t}</b><span>${d}</span></a></li>`).join('')}</ul></div>
 <div class="montana">${sendero(horaActual(), Object.fromEntries(est.capitulos.map((c) => [c.id, avanceCap(c.id)])), est.capitulos.map((c) => c.nombre))}<p class="nota">Toca una estación para practicar su capítulo.</p></div></div>
 <section class="avance" aria-labelledby="t-av"><h2 id="t-av">Tu avance</h2>${rama(avanceTotal(), 'Temas dominados')}<p class="nota">Porcentaje de temas dominados. Un tema queda dominado cuando aciertas dos preguntas distintas sin adivinar y no tienes ninguna fallada en el último intento.</p>
-<div class="tres"><div>${pagoda(pisos(), M.listo(E.historial).si)}</div>${vistaListo()}</div></section>
+<div class="tres"><div>${pagoda(pisos(), M.listo(F.deRonda()).si)}</div>${vistaListo()}</div></section>
 <section class="caja-b" aria-labelledby="t-bom"><h2 id="t-bom">Caja de bombones</h2><p class="nota">${tot} de ${Object.keys(LOGROS).length} logros.</p><ul class="bombones">${Object.keys(LOGROS).map((id) => bombon(id, E.logros[id])).join('')}</ul></section>`;
   esperar();
 }
@@ -218,7 +221,7 @@ function entregar(porTiempo = false) {
   const r = M.calificar(ex, porId, est);
   r.porTiempo = porTiempo;
   r.racha = E.racha;
-  const listoAntes = M.listo(E.historial).si;
+  const listoAntes = M.listo(F.deRonda()).si;
   for (const id of ex.ids) M.registrar(E.mem, id, { ok: !r.falladas.includes(id), adivinada: !!ex.adivinadas[id], ahora: r.fecha });
   E.petalos += r.falladas.length;
   E.historial.push(r);
@@ -228,8 +231,10 @@ function entregar(porTiempo = false) {
   if (r.porcentaje >= 80) premiar('sobrado');
   if (r.puntaje === r.total) premiar('perfecto');
   actualizarDominio(ex.ids.map((id) => porId[id].oa));
-  if (!listoAntes && M.listo(E.historial).si) premiar('listo');
+  if (!listoAntes && M.listo(F.deRonda()).si) premiar('listo');
+  F.revisar();
   persistir();
+  if (F.porVer()) return ir('final');
   reciente = E.historial.length;
   ir(`resultado/${E.historial.length}`);
 }
@@ -265,7 +270,7 @@ ${r.reforzar.length ? `<section><h2>Para reforzar</h2><ol class="reforzar">${r.r
 <section><h2>Por nivel K</h2><ul class="barras">${['K1', 'K2', 'K3'].map((k) => r.k[k] && barra({ K1: 'K1 Recordar', K2: 'K2 Comprender', K3: 'K3 Aplicar' }[k], r.k[k])).join('')}</ul></section>
 <section><h2>Por objetivo de aprendizaje</h2><details><summary>Ver ${Object.keys(r.oa).length} objetivos evaluados</summary><ul class="barras">${Object.keys(r.oa).filter((oa) => est.objetivos[oa]).sort().map((oa) => barra(`${oa} ${esc(nombreOa(oa))}`, r.oa[oa])).join('')}</ul></details></section>
 <section><h2>Revisar preguntas</h2><div class="filtros" role="group" aria-label="Filtro">${[['falladas', `Falladas (${r.falladas.length})`], ['adivinadas', `Adivinadas (${Object.values(r.adivinadas).filter(Boolean).length})`], ['todas', 'Todas']].map(([f, t], i) => `<button data-ir="filtro:${f}" aria-pressed="${!i}">${t}</button>`).join('')}</div><div id="revision"></div></section>
-<p class="acciones"><a class="btn" href="#simulacro">Otro simulacro</a><a class="btn suave" href="#historial">Ver evolución</a></p></div>`;
+<p class="acciones"><a class="btn" href="#simulacro">Otro simulacro</a><a class="btn suave" href="#reporte/${n}">Reporte para compartir</a><a class="btn suave" href="#historial">Ver evolución</a></p></div>`;
   revision(r, 'falladas');
   persistir();
 }
@@ -457,19 +462,20 @@ function tema_() {
 let porImportar = '';
 
 // ---------- Rutas y eventos ----------
-const RUTAS = { inicio, simulacro: antesDelSimulacro, examen, practica, errores, vals, trampas, historial, ajustes, sesion: pregunta, resultado: (n) => resultado(+n) };
+const RUTAS = { inicio, simulacro: antesDelSimulacro, examen, practica, errores, vals, trampas, historial, ajustes, sesion: pregunta, final: F.pagina, constancia: F.paginaConstancia, reporte: (n) => F.paginaReporte(+n), resultado: (n) => resultado(+n) };
 function ir(r) { if (location.hash === `#${r}`) navegar(); else location.hash = r; }
 function navegar() {
   const [r, arg] = (location.hash.slice(1) || 'inicio').split('/');
   if (r === 'principal') return;
   if (r !== 'examen') clearInterval(reloj);
-  pararVals();
+  pararVals(); F.salir();
   if (sesion && r !== 'sesion') sesion = null;
   ocio.forEach(clearTimeout);
   (RUTAS[r] || inicio)(arg);
   if (r !== 'sesion') { scrollTo(0, 0); principal.focus({ preventScroll: true }); }
 }
 const ACC = {
+  ...F.acciones,
   capitulo: (c) => ir(`practica/${c}`), empezar: empezarExamen, confirmar: confirmarEntrega, entregar: () => { $('#dlg-fin').close(); entregar(); }, cerrar: (_, b) => b.closest('dialog').close(),
   mapa: () => $('#dlg-mapa').showModal(), q: (i) => { E.enCurso.i = +i; persistir(); examen(); scrollTo(0, 0); }, ant: () => mover(-1), sig: () => mover(1),
   tema, responder, siguiente: () => { sesion.i++; pregunta(); }, terminar: finSesion,
@@ -535,10 +541,12 @@ addEventListener('hashchange', navegar);
 (async () => {
   try {
     const j = async (r) => { const x = await fetch(r); if (!x.ok) throw new Error(r); return x.json(); };
-    const [e, g, m, ...caps] = await Promise.all([j('datos/estructura.json'), j('datos/glosario.json'), j('datos/mensajes.json'), ...[1, 2, 3, 4, 5, 6].map((c) => j(`datos/preguntas/cap${c}.json`))]);
-    est = e; glosario = g; ponerMensajes(m); banco = caps.flat(); porId = Object.fromEntries(banco.map((p) => [p.id, p]));
+    const [e, g, m, fi, ...caps] = await Promise.all([j('datos/estructura.json'), j('datos/glosario.json'), j('datos/mensajes.json'), j('datos/finales.json'), ...[1, 2, 3, 4, 5, 6].map((c) => j(`datos/preguntas/cap${c}.json`))]);
+    est = e; glosario = g; textosFinal = fi; ponerMensajes(m); banco = caps.flat(); porId = Object.fromEntries(banco.map((p) => [p.id, p]));
   } catch (err) { principal.innerHTML = '<p class="cargando">No se pudieron cargar las preguntas. Revisa la conexión y recarga la página.</p>'; throw err; }
   cargar(); tema_();
+  F.preparar({ banco, porId, est, esc, globo, persistir, avisar, ir, quieto, pisos, plural, resumen, ordenar, iniciarSesion, cabecera: () => ponerCabecera('normal') }, textosFinal);
+  F.revisar(); persistir();
   if (E.enCurso && !E.enCurso.ids.every((id) => porId[id])) { E.enCurso = null; persistir(); avisar('El simulacro guardado usaba preguntas que ya no existen y se descartó.'); }
   if (E.enCurso && M.vencido(E.enCurso)) return entregar(true);
   navegar();

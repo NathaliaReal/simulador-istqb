@@ -1,0 +1,155 @@
+{
+ "nota": "{N} = 'Seis simulacros', {n} = 'seis simulacros', {todos} = 'Los hiciste todos', {los} = 'los seis'. La versión 'i' es la intensidad. La primera de cada intensidad es la que sale primero.",
+ "escenas": {
+  "A": {
+   "revisa": "A ver qué hiciste mal esta vez.",
+   "molesta": "Nada. No hay nada que reportar. Qué fastidio.",
+   "escapa": "No me estoy riendo. Es alergia.",
+   "rendida": "¡Está bien! ¡Está bien, me rindo!",
+   "corona": "La última pieza. La estaba guardando."
+  },
+  "B": {
+   "aplaude": "Clap. Clap. Clap.",
+   "mira": "Ajá. Ya vi los números."
+  }
+ },
+ "A": [
+  {
+   "i": 2,
+   "lineas": [
+    "{N}. {todos}. Buen trabajo.",
+    "No te acostumbres, no lo voy a repetir.",
+    "Ya puedes presentar el examen. Sí, en serio. Deja de buscar excusas.",
+    "Lee bien los enunciados, administra el tiempo y no cambies respuestas por nervios. Te estoy viendo.",
+    "Buena suerte. Y más te vale pasarlo, que yo no hice todo esto para nada."
+   ],
+   "susurro": "...Estoy orgullosa. Si lo cuentas, lo niego."
+  },
+  {
+   "i": 2,
+   "lineas": [
+    "Revisé {n} buscando un motivo para retenerte.",
+    "No lo encontré. Me arruinaste la tarde.",
+    "Ya puedes presentar el examen. Lo dicen los datos, y con los datos no discuto.",
+    "Lee cada enunciado completo, reparte el tiempo y cambia una respuesta solo si tienes una razón.",
+    "Buena suerte. Vuelve con un aprobado y con chocolate."
+   ],
+   "susurro": "...Voy a extrañar tachar tus respuestas. No lo repitas."
+  },
+  {
+   "i": 1,
+   "lineas": [
+    "{N}. {todos}. Muy buen trabajo.",
+    "Lo digo una vez, así que disfrútalo.",
+    "Ya puedes presentar el examen. Los datos te respaldan.",
+    "Lee bien los enunciados, cuida el tiempo y confía en lo que practicaste.",
+    "Buena suerte. Aquí queda tu bombón y aquí quedo yo."
+   ],
+   "susurro": "...Estoy orgullosa. Se me nota un poco, ¿no?"
+  },
+  {
+   "i": 1,
+   "lineas": [
+    "Terminaste {los}, y terminaste bien.",
+    "Busqué algo para corregirte. Hoy no hubo.",
+    "Ya puedes presentarlo. Pide la fecha con tranquilidad.",
+    "Lee cada enunciado completo, respira y no cambies respuestas por nervios.",
+    "Buena suerte. Y guarda un momento para celebrarlo."
+   ],
+   "susurro": "...Qué orgullo. Bueno, ya, sigue caminando."
+  },
+  {
+   "i": 3,
+   "lineas": [
+    "{N}. {todos}. Te miré esperando el desastre, y el desastre no llegó.",
+    "Felicitaciones. Me dolió decirlo, así que anótalo.",
+    "Ya puedes presentar el examen. Se te acabaron las excusas y a mí los tachones.",
+    "Lee el enunciado. Completo. Hasta el punto. Y no cambies respuestas por nervios, que ya vi esa película.",
+    "Buena suerte. Si no lo pasas después de todo esto, me meto al caparazón hasta marzo."
+   ],
+   "susurro": "...Estoy orgullosa. Repítelo en voz alta y lo niego con acta."
+  },
+  {
+   "i": 3,
+   "lineas": [
+    "{N} bajo la lupa, con mala intención. Cero hallazgos.",
+    "¿Sabes lo que le hace eso a una auditora? Me dejaste sin oficio.",
+    "Ya puedes presentar el examen. Vete antes de que encuentre algo.",
+    "Lee cada enunciado como si yo lo hubiera escrito con ganas de tumbarte. Administra el tiempo.",
+    "Buena suerte. Allá no hay té, ni pistas, ni tortuga."
+   ],
+   "susurro": "...Me vas a hacer falta. Esto queda sin evidencia."
+  }
+ ],
+ "B": [
+  {
+   "i": 2,
+   "lineas": [
+    "Terminaste {los}. Eso tiene mérito, de verdad.",
+    "Pero todavía no te mando al examen. Ese cobra; yo no.",
+    "Te falta esto, y es menos de lo que parece:"
+   ]
+  },
+  {
+   "i": 2,
+   "lineas": [
+    "{N}. Llegaste hasta el final, y eso ya es más de lo que esperaba.",
+    "Al examen, todavía no. Prefiero tacharte yo, que sale gratis.",
+    "Lo que falta cabe en una lista corta:"
+   ]
+  },
+  {
+   "i": 1,
+   "lineas": [
+    "Terminaste {los}. Eso tiene mérito, de verdad.",
+    "Todavía no es momento del examen, y no pasa nada.",
+    "Te falta esto, y es menos de lo que parece:"
+   ]
+  },
+  {
+   "i": 1,
+   "lineas": [
+    "{N}, de principio a fin. Eso pide constancia, y la tuviste.",
+    "Un repaso más antes del examen te va a ahorrar plata y nervios.",
+    "Empieza por aquí:"
+   ]
+  },
+  {
+   "i": 3,
+   "lineas": [
+    "Terminaste {los}. Aplaudo la terquedad, que es una virtud.",
+    "Los puntajes son otro tema. Con esos números, el examen te cobra y encima te regaña.",
+    "Te falta esto. Lo revisé dos veces porque quería que fuera peor:"
+   ]
+  },
+  {
+   "i": 3,
+   "lineas": [
+    "{N}. Sobreviviste, y tus respuestas no todas.",
+    "Todavía no te mando al examen. Ese no trae té ni segunda vuelta gratis.",
+    "Esto es lo que se interpone. Es menos de lo que parece:"
+   ]
+  }
+ ],
+ "serio": {
+  "A": [
+   "Completaste {n} y cumples el criterio de preparación. Ya puedes presentar el examen.",
+   "Lee cada enunciado completo, administra el tiempo y evita cambiar respuestas por nervios. Buena suerte."
+  ],
+  "B": [
+   "Completaste {n}. Todavía no cumples el criterio de preparación.",
+   "Estos son los temas pendientes:"
+  ]
+ },
+ "examen": {
+  "paso": {
+   "tono": "Lo sabía. Bueno, lo sospechaba.",
+   "serio": "Felicitaciones por aprobar el examen."
+  },
+  "no": [
+   "Lamento que esta vez no haya salido. Presentarse también cuesta, y lo hiciste.",
+   "Un resultado no borra lo que ya aprendiste. Muestra qué repasar antes del siguiente intento.",
+   "Armé un repaso con lo que más te ha costado. Empieza cuando quieras."
+  ]
+ }
+}

@@ -45,7 +45,7 @@ const BOCAS = {
   torcida: linea('M120 122q10 -8 18 -1t18 -4', 5),
   triste: linea('M120 125q19 -14 38 0', 5),
 };
-const gafas = `<g class="rg-gafas"><rect x="93" y="92" width="38" height="19" rx="9" fill="#ffffff66" stroke="${TINTA}" stroke-width="4"/><rect x="147" y="92" width="38" height="19" rx="9" fill="#ffffff66" stroke="${TINTA}" stroke-width="4"/>${linea('M131 99q8 -5 16 0M93 99l-14 -9M185 99l14 -9')}</g>`;
+const gafas = (punta) => `<g class="rg-gafas"${punta ? ' transform="translate(0 9)"' : ''}><rect x="93" y="92" width="38" height="19" rx="9" fill="#ffffff66" stroke="${TINTA}" stroke-width="4"/><rect x="147" y="92" width="38" height="19" rx="9" fill="#ffffff66" stroke="${TINTA}" stroke-width="4"/>${linea('M131 99q8 -5 16 0M93 99l-14 -9M185 99l14 -9')}</g>`;
 
 function cabeza(r, id) {
   const forma = 'M70 80C70 40 100 20 139 20s70 20 70 60c0 22-8 34-14 44-10 20-30 30-56 30s-46-10-56-30c-6-10-13-22-13-44z';
@@ -57,7 +57,7 @@ ${r.rojo ? `<g clip-path="url(#${id})"><rect class="rg-rojo" x="60" y="14" width
 ${r.rubor ? '<g fill="#F19AA5" opacity=".8"><ellipse cx="88" cy="108" rx="11" ry="7"/><ellipse cx="190" cy="108" rx="11" ry="7"/></g>' : ''}
 <path d="M133 109v2M145 109v2" stroke="${TINTA}" stroke-width="3" stroke-linecap="round"/>
 ${BOCAS[r.boca || 'seria']}<g class="rg-ojos">${OJOS[r.ojos || 'normal'](108, 1)}${OJOS[r.ojos || 'normal'](170, -1)}</g>
-${gafas}<g class="rg-cejas">${CEJAS[r.cejas || 'serias']}</g>
+${gafas(r.punta)}<g class="rg-cejas">${CEJAS[r.cejas || 'serias']}</g>
 ${r.pijama ? `<g class="rg-gorro"><path d="M82 48Q100 -4 160 6q50 8 66 58q-22 -22 -34 -20Q140 16 82 48z" fill="#6E7FB8" ${borde}/><path d="M78 50Q136 14 200 46l-3 12Q138 28 82 62z" fill="#F7C6D9"/><circle cx="224" cy="68" r="10" fill="#FBF7F2"/><g fill="#FBF7F2"><circle cx="130" cy="16" r="3"/><circle cx="166" cy="22" r="3"/><circle cx="192" cy="32" r="3"/></g></g>` : ''}
 ${r.telaranas ? `<g stroke="#F4F2EA" stroke-width="2.6" fill="none"><path d="M70 74L120 22M70 74L98 24M70 74L84 40M112 30q-8 -4 -14 -2t-12 14q-8 6 -10 16M98 44q-6 -4 -10 0t-8 12"/></g><g class="rg-arana"><path d="M196 30v66" stroke="#9AA0B5" stroke-width="2"/><circle cx="196" cy="100" r="6" fill="${TINTA}"/><path d="M188 95l-5 -4M188 101h-6M204 95l5 -4M204 101h6" stroke="${TINTA}" stroke-width="2"/></g>` : ''}</g>`;
 }
@@ -68,6 +68,17 @@ const MANOS_D = {
   te: `<g class="rg-brazo-d"><path d="M166 176q22 6 40 -4" fill="none" stroke="${PAPEL}" stroke-width="26" stroke-linecap="round"/><path d="M166 176q22 6 40 -4" fill="none" stroke="${PIEL}" stroke-width="18" stroke-linecap="round"/><path d="M194 146h34l-4 30q-13 6 -26 0z" fill="#7E9E8C" ${borde}/><ellipse cx="211" cy="147" rx="17" ry="5" fill="#C9D77E"/><g class="rg-humito">${linea('M204 136q-5 -7 0 -14t0 -12M217 136q-5 -7 0 -14t0 -12', 3, '#A9AEBF')}</g><circle cx="200" cy="170" r="10" fill="${PIEL}"/></g>`,
   chocolate: `<g class="rg-brazo-d"><path d="M166 176q22 6 40 -4" fill="none" stroke="${PAPEL}" stroke-width="26" stroke-linecap="round"/><path d="M166 176q22 6 40 -4" fill="none" stroke="${PIEL}" stroke-width="18" stroke-linecap="round"/><path d="M224 156q16 0 14 11t-17 9" fill="none" stroke="#F7C6D9" stroke-width="6"/><path d="M194 146h34v28q-17 8 -34 0z" fill="#F7C6D9" ${borde}/><ellipse cx="211" cy="147" rx="17" ry="5" fill="#5A3425"/><g class="rg-humito">${linea('M204 136q-5 -7 0 -14t0 -12M217 136q-5 -7 0 -14t0 -12', 3, '#A9AEBF')}</g><circle cx="200" cy="170" r="10" fill="${PIEL}"/></g>`,
 };
+const brazo = (d) => `<path d="${d}" fill="none" stroke="${PAPEL}" stroke-width="26" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${PIEL}" stroke-width="18" stroke-linecap="round"/>`;
+Object.assign(MANOS_D, {
+  nada: '',
+  tapa: `<g class="rg-brazo-d rg-tapa">${brazo('M172 182q22 -20 -14 -48')}<ellipse cx="142" cy="124" rx="24" ry="14" fill="${PIEL}" ${borde}/><path d="M130 118v11M142 116v13M154 118v11" stroke="${PIEL2}" stroke-width="3" stroke-linecap="round"/></g>`,
+  dorado: `<g class="rg-brazo-d">${brazo('M166 176q24 4 42 -8')}<path d="M186 146L191 176H235L240 146L232 140L224 146L216 140L208 146L200 140L192 146z" fill="#F7C6D9" ${borde}/><path d="M192 148a21 21 0 0 1 42 0q0 12 -21 12t-21 -12z" fill="#C9983A" stroke="#8F6A1F" stroke-width="2.5"/><path d="M200 142q5 -9 14 -9" stroke="#FFF1C9" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="206" cy="172" r="10" fill="${PIEL}"/></g>`,
+});
+// Van delante de todo el cuerpo, porque ocupan las dos manos.
+const FRENTE = {
+  carpeta: `<g class="rg-carpeta">${brazo('M100 172q-34 0 -52 12')}${brazo('M172 172q26 0 42 12')}<path d="M34 152l96 8l96 -8v70l-96 8l-96 -8z" fill="${MAG}" ${borde}/><path d="M42 146l88 10v66l-88 -9z" fill="#FBF7F2" stroke="${TINTA}" stroke-width="3" stroke-linejoin="round"/><path d="M218 146l-88 10v66l88 -9z" fill="#FBF7F2" stroke="${TINTA}" stroke-width="3" stroke-linejoin="round"/><path d="M54 162l62 7M54 175l62 7M54 188l44 5M206 162l-62 7M206 175l-62 7M206 188l-44 5" stroke="#9AA0B5" stroke-width="4" stroke-linecap="round"/><path class="rg-pagina" d="M130 156l84 -11v66l-84 11z" fill="#FFFDF8" stroke="${TINTA}" stroke-width="3" stroke-linejoin="round"/><circle cx="38" cy="188" r="11" fill="${PIEL}" ${borde}/><circle cx="222" cy="188" r="11" fill="${PIEL}" ${borde}/></g>`,
+  aplauso: `<g class="rg-palma-i">${brazo('M100 178q4 16 22 12')}<path d="M122 200q-10 -14 -1 -29q8 -8 14 1q5 18 -3 28q-6 4 -10 0z" fill="${PIEL}" ${borde}/></g><g class="rg-palma-d">${brazo('M172 178q-4 16 -20 12')}<path d="M150 200q10 -14 1 -29q-8 -8 -14 1q-5 18 3 28q6 4 10 0z" fill="${PIEL}" ${borde}/></g>`,
+};
 const brazoI = (extra = '') => `<g class="rg-brazo-i"><path d="M106 174q-20 4 -30 20" fill="none" stroke="${PAPEL}" stroke-width="26" stroke-linecap="round"/><path d="M106 174q-20 4 -30 20" fill="none" stroke="${PIEL}" stroke-width="18" stroke-linecap="round"/>${extra}</g>`;
 const MANOS_I = {
   nada: brazoI(),
@@ -75,6 +86,9 @@ const MANOS_I = {
   hoja: brazoI(`<g class="rg-hoja"><rect x="38" y="160" width="46" height="56" rx="4" fill="#FBF7F2" stroke="${TINTA}" stroke-width="3"/><path d="M46 174h28M46 184h22" stroke="#9AA0B5" stroke-width="4" stroke-linecap="round"/>${linea('M52 196l14 12M66 196l-14 12', 5, ROJO)}<circle cx="82" cy="198" r="9" fill="${PIEL}"/></g>`),
   reloj: `<g class="rg-brazo-i"><path d="M106 178q-26 -2 -36 -22" fill="none" stroke="${PAPEL}" stroke-width="26" stroke-linecap="round"/><path d="M106 178q-26 -2 -36 -22" fill="none" stroke="${PIEL}" stroke-width="18" stroke-linecap="round"/><circle cx="74" cy="160" r="13" fill="#FBF7F2" stroke="${TINTA}" stroke-width="4"/><path d="M74 152v8l6 3" stroke="${TINTA}" stroke-width="3" fill="none" stroke-linecap="round"/></g>`,
 };
+
+MANOS_I.vacia = '';
+MANOS_I.senala = `<g class="rg-brazo-i rg-senala">${brazo('M106 176q-34 4 -62 -14')}<path d="M44 162L18 152" stroke="${PAPEL}" stroke-width="17" stroke-linecap="round"/><path d="M44 162L18 152" stroke="${PIEL}" stroke-width="9" stroke-linecap="round"/><circle cx="46" cy="163" r="11" fill="${PIEL}"/></g>`;
 
 const impacto = (txt, color) => `<g class="rg-impacto"><g transform="rotate(-10 48 62)"><rect x="4" y="34" width="88" height="54" rx="8" fill="${PAPEL}" stroke="${color}" stroke-width="7"/><text x="48" y="75" text-anchor="middle" font-family="Kaisei Tokumin,Georgia,serif" font-weight="700" font-size="38" fill="${color}">${txt}</text></g></g>`;
 const nube = (x, y, s) => `<g class="rg-vapor" style="--s:${s}"><path d="M${x} ${y}q${12 * s} -14 ${26 * s} -4q${18 * s} -2 ${16 * s} 12q${-2 * s} 14 ${-20 * s} 10q${-18 * s} 6 ${-22 * s} -18z" fill="#fff" stroke="#A9AEBF" stroke-width="3"/></g>`;
@@ -111,6 +125,13 @@ export const REACCIONES = {
   entrega: { nombre: 'Entrega del simulacro', dur: 1500, ojos: 'abajo', cejas: 'serias', mi: 'libreta', fx: ['dramatico'] },
   pijama: { nombre: 'Pijama y chocolate', dur: 1500, ojos: 'normal', cejas: 'una', pijama: true, md: 'chocolate' },
   adormir: { nombre: 'Manda a dormir', dur: 1500, ojos: 'cerrados', cejas: 'serias', boca: 'bostezo', pijama: true, md: 'chocolate', fx: ['zzz'] },
+  revisa: { nombre: 'Final: revisa la carpeta', dur: 0, ojos: 'abajo', cejas: 'furia', punta: true, mi: 'vacia', md: 'nada', frente: 'carpeta' },
+  molesta: { nombre: 'Final: no encuentra nada', dur: 1600, ojos: 'furia', cejas: 'furia', boca: 'triste', punta: true, md: 'nada', mi: 'vacia', frente: 'carpeta', fx: ['suspiro'] },
+  escapa: { nombre: 'Final: esconde la sonrisa', dur: 2400, ojos: 'lado', cejas: 'una', boca: 'sonrisa', rubor: true, md: 'tapa' },
+  rendida: { nombre: 'Final: se rinde', dur: 2200, ojos: 'felices', cejas: 'altas', boca: 'risa', rubor: true, fx: ['lagrima', 'brillo'] },
+  despide: { nombre: 'Final: bombón y puerta', dur: 1500, ojos: 'normal', cejas: 'una', boca: 'sonrisa', rubor: true, mi: 'senala', md: 'dorado' },
+  aplaude: { nombre: 'Final: aplaude despacio', dur: 0, ojos: 'normal', cejas: 'una', boca: 'seria', mi: 'vacia', md: 'nada', frente: 'aplauso' },
+  ofrece: { nombre: 'Final: pasa un té', dur: 1400, ojos: 'normal', cejas: 'altas', boca: 'sonrisa', md: 'te' },
 };
 
 let serie = 0;
@@ -124,7 +145,7 @@ ${r.fx?.includes('dramatico') ? FX.dramatico : ''}
 ${r.cueva ? cueva : `<g class="rg-pies"><ellipse class="rg-pie-i" cx="106" cy="220" rx="21" ry="12" fill="${PIEL}" ${borde}/><ellipse class="rg-pie-d" cx="164" cy="220" rx="21" ry="12" fill="${PIEL}" ${borde}/></g>
 <path class="rg-panza" d="M98 176q0 -28 38 -28t38 28q2 42 -38 42t-38 -42z" fill="${CARA}" ${borde}/>${linea('M106 180h60M108 196h56', 3, '#BFC588')}
 ${r.pijama ? `<path d="M98 172q0 -20 38 -20t38 20v30q-38 12 -76 0z" fill="#6E7FB8"/><g fill="#FBF7F2"><circle cx="136" cy="168" r="3"/><circle cx="136" cy="182" r="3"/><circle cx="136" cy="196" r="3"/></g>` : ''}
-${MANOS_I[r.mi || 'nada']}${cabeza(r, id)}${MANOS_D[r.md || 'sello']}`}</g>
+${MANOS_I[r.mi || 'nada']}${cabeza(r, id)}${MANOS_D[r.md || 'sello']}${r.frente ? FRENTE[r.frente] : ''}`}</g>
 ${(r.fx || []).filter((f) => f !== 'dramatico').map((f) => FX[f]).join('')}</svg>`;
 }
 
@@ -149,3 +170,6 @@ export function reaccionPara({ ok, repetida, racha, adivinada, dificultad, seg, 
   if (dificultad === 3 || adivinada) return sinRepetir(['sorpresa', 'risa']);
   return sinRepetir(['risa', 'orgullo', 'sorpresa']);
 }
+
+// La misma tortuga como imagen fija, para la constancia: sin hojas de estilo, el párpado animado quedaría cerrado.
+export const comoImagen = (nombre, lado) => dibujar(nombre).replace('<svg ', `<svg xmlns="http://www.w3.org/2000/svg" width="${lado}" height="${Math.round((lado * 256) / 260)}" `).replace('>', '><style>.rg-parpadeo{display:none}</style>');

@@ -4,7 +4,7 @@ export const vacio = () => ({
   v: 1,
   ajustes: { intensidad: 2, serio: false, tema: 'auto', sonido: false, quieto: false, minutos: 60 },
   mem: {}, historial: [], enCurso: null, usados: {}, logros: {}, dominados: {},
-  ultimaVisita: 0, racha: 0, mejorVals: 0, petalos: 0, avisos: {},
+  ultimaVisita: 0, racha: 0, mejorVals: 0, petalos: 0, avisos: {}, nombre: '', rondas: [{ desde: 0 }],
 });
 const esObjeto = (x) => x && typeof x === 'object' && !Array.isArray(x);
 
@@ -22,6 +22,17 @@ export function validar(d) {
   limpio.ajustes = a;
   for (const h of limpio.historial) for (const k of ['puntaje', 'total', 'porcentaje', 'minutos', 'usado', 'fecha']) h[k] = Number(h[k]) || 0;
   for (const k of ['mejorVals', 'racha', 'petalos', 'ultimaVisita']) limpio[k] = Number(limpio[k]) || 0;
+  limpio.nombre = String(limpio.nombre || '').slice(0, 80);
+  const N = limpio.historial.length, ent = (x) => Number.isInteger(x) && x >= 0 && x <= N;
+  limpio.rondas = (Array.isArray(limpio.rondas) ? limpio.rondas : []).filter((r) => esObjeto(r) && ent(r.desde)).map((r) => {
+    const o = { desde: r.desde }, l = r.logro;
+    if (esObjeto(l) && ent(l.hasta) && l.hasta > r.desde && Number(l.fecha) > 0) o.logro = { fecha: Number(l.fecha), hasta: l.hasta, codigo: String(l.codigo || '').slice(0, 20) };
+    if (['A', 'B'].includes(r.visto)) o.visto = r.visto;
+    if (esObjeto(r.examen)) o.examen = { paso: r.examen.paso === true, fecha: Number(r.examen.fecha) || 0 };
+    o.version = Number(r.version) || 0;
+    return o;
+  });
+  if (!limpio.rondas.length) limpio.rondas = [{ desde: 0 }];
   return limpio;
 }
 export let E = vacio();
