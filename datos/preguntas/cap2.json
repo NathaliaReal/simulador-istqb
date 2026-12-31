@@ -1,0 +1,879 @@
+[
+{
+ "id": "C2-001",
+ "cap": 2,
+ "oa": "FL-2.1.2",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "2.1.2",
+ "enunciado": "¿Cuál es una buena práctica de prueba en cualquier ciclo de vida de desarrollo?",
+ "opciones": {
+  "a": "Que la prueba dinámica empiece junto con el proyecto",
+  "b": "Que a cada actividad de desarrollo le corresponda una actividad de prueba",
+  "c": "Que todos los niveles de prueba compartan los mismos objetivos",
+  "d": "Que las pruebas se diseñen cuando el código ya está terminado"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Es una de las buenas prácticas independientes del ciclo de vida: así, todas las actividades de desarrollo quedan sujetas a control de calidad.",
+ "distractores": {
+  "a": "En modelos secuenciales no es posible, porque el código ejecutable aparece más tarde.",
+  "c": "Cada nivel tiene objetivos específicos y diferentes, para evitar redundancia.",
+  "d": "El análisis y el diseño empiezan durante la fase de desarrollo correspondiente."
+ }
+},
+{
+ "id": "C2-002",
+ "cap": 2,
+ "oa": "FL-2.1.2",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "2.1.2",
+ "enunciado": "¿Cuándo deberían participar los probadores en la revisión de un producto de trabajo?",
+ "opciones": {
+  "a": "Cuando el autor lo haya dado por terminado",
+  "b": "Solo si el ciclo de vida es iterativo",
+  "c": "Tan pronto como haya un borrador disponible",
+  "d": "Al empezar la ejecución de las pruebas"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Revisar los productos de trabajo desde que existen borradores permite probar y detectar defectos antes, lo que apoya el desplazamiento a la izquierda.",
+ "distractores": {
+  "a": "Esperar a la versión final retrasa la detección de defectos.",
+  "b": "Esta práctica aplica a cualquier ciclo de vida.",
+  "d": "Para entonces, los defectos ya habrán pasado al diseño y al código."
+ }
+},
+{
+ "id": "C2-003",
+ "cap": 2,
+ "oa": "FL-2.1.2",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "2.1.2",
+ "enunciado": "¿Por qué conviene que cada nivel de prueba tenga objetivos específicos y diferentes?",
+ "opciones": {
+  "a": "Para probar de forma completa y evitar redundancias",
+  "b": "Para que cada nivel pueda omitirse si el anterior terminó bien",
+  "c": "Para que un solo equipo pueda ejecutar todos los niveles de prueba",
+  "d": "Para reducir la cantidad de documentación que exige el proyecto"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Objetivos distintos por nivel permiten que la prueba sea suficientemente completa sin repetir el mismo trabajo.",
+ "distractores": {
+  "b": "Un nivel no reemplaza a otro, porque busca cosas distintas.",
+  "c": "La asignación de equipos no es la razón de esta práctica.",
+  "d": "La cantidad de documentación depende del contexto y del ciclo de vida."
+ }
+},
+{
+ "id": "C2-004",
+ "cap": 2,
+ "oa": "FL-2.1.2",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "2.1.2",
+ "enunciado": "Según las buenas prácticas de prueba, ¿cuándo empieza el análisis y el diseño de la prueba de un nivel determinado?",
+ "opciones": {
+  "a": "Cuando el código de todos los componentes está integrado",
+  "b": "Cuando termina la ejecución de la prueba del nivel anterior",
+  "c": "Cuando el entorno de prueba de ese nivel queda disponible",
+  "d": "Durante la fase de desarrollo que corresponde a ese nivel"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "El análisis y el diseño de un nivel empiezan durante su fase de desarrollo correspondiente. Así se cumple el principio de prueba temprana.",
+ "distractores": {
+  "a": "El diseño no necesita código integrado; se basa en la base de prueba.",
+  "b": "Se perdería tiempo valioso: el diseño puede hacerse mucho antes.",
+  "c": "El entorno se requiere para ejecutar, no para analizar ni diseñar."
+ }
+},
+{
+ "id": "C2-005",
+ "cap": 2,
+ "oa": "FL-2.1.2",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "2.1.2",
+ "enunciado": "¿Cuáles DOS son buenas prácticas de prueba, sin importar el ciclo de vida elegido?",
+ "opciones": {
+  "a": "Automatizar todas las pruebas de regresión antes de la primera liberación",
+  "b": "Ejecutar todos los niveles de prueba en cada iteración",
+  "c": "Usar documentación ligera en todos los productos de trabajo",
+  "d": "Definir objetivos de prueba específicos para cada nivel",
+  "e": "Revisar los borradores de los productos de trabajo con participación de probadores"
+ },
+ "respuesta": [
+  "d",
+  "e"
+ ],
+ "explicacion": "Ambas aplican a cualquier ciclo de vida: las revisiones tempranas apoyan el desplazamiento a la izquierda y los objetivos por nivel evitan redundancias.",
+ "distractores": {
+  "a": "La automatización es útil, pero su alcance depende del contexto; no es una regla general.",
+  "b": "Solo aplica a algunos modelos iterativos e incrementales.",
+  "c": "Se favorece en proyectos ágiles, no en todos los ciclos de vida."
+ }
+},
+{
+ "id": "C2-006",
+ "cap": 2,
+ "oa": "FL-2.1.2",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "2.1.2",
+ "enunciado": "¿Qué se consigue cuando a cada actividad de desarrollo le corresponde una actividad de prueba?",
+ "opciones": {
+  "a": "Que cada requisito tenga exactamente un caso de prueba",
+  "b": "Que todas las actividades de desarrollo tengan control de calidad",
+  "c": "Que desarrollo y prueba terminen el mismo día",
+  "d": "Que la prueba dinámica pueda reemplazar a las revisiones"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "La correspondencia entre actividades de desarrollo y de prueba busca que ninguna actividad de desarrollo quede sin control de calidad.",
+ "distractores": {
+  "a": "La práctica no define cuántos casos necesita cada requisito.",
+  "c": "Las actividades se corresponden, pero no necesitan terminar a la vez.",
+  "d": "Las dos se complementan; ninguna reemplaza a la otra."
+ }
+},
+{
+ "id": "C2-007",
+ "cap": 2,
+ "oa": "FL-2.1.3",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "2.1.3",
+ "enunciado": "¿En cuál enfoque se escriben primero las pruebas, luego el código que las satisface y después se refactoriza?",
+ "opciones": {
+  "a": "Desarrollo guiado por prueba de aceptación (ATDD)",
+  "b": "Desarrollo guiado por el comportamiento (BDD)",
+  "c": "Desarrollo guiado por pruebas (TDD)",
+  "d": "Desarrollo guiado por prestaciones (FDD)"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "En TDD, los casos de prueba dirigen la codificación: se escribe la prueba, luego el código que la cumple y después se refactorizan pruebas y código.",
+ "distractores": {
+  "a": "ATDD deriva pruebas de los criterios de aceptación.",
+  "b": "BDD expresa el comportamiento deseado en lenguaje natural sencillo.",
+  "d": "FDD no es uno de los enfoques que empiezan por la prueba."
+ }
+},
+{
+ "id": "C2-008",
+ "cap": 2,
+ "oa": "FL-2.1.3",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "2.1.3",
+ "enunciado": "¿Qué formato se usa habitualmente para escribir los casos de prueba en el desarrollo guiado por el comportamiento (BDD)?",
+ "opciones": {
+  "a": "Condición / Acción / Regla",
+  "b": "Como / Quiero / Para",
+  "c": "Estado / Evento / Transición",
+  "d": "Dado / Cuando / Entonces"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "BDD expresa el comportamiento con un lenguaje natural sencillo que entienden las partes interesadas, por lo general con el formato Dado/Cuando/Entonces (Given/When/Then).",
+ "distractores": {
+  "a": "Son los elementos de una tabla de decisión.",
+  "b": "Es el formato habitual de una historia de usuario.",
+  "c": "Son los elementos de un diagrama de estados."
+ }
+},
+{
+ "id": "C2-009",
+ "cap": 2,
+ "oa": "FL-2.1.3",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "2.1.3",
+ "enunciado": "¿De dónde se derivan las pruebas en el desarrollo guiado por prueba de aceptación (ATDD)?",
+ "opciones": {
+  "a": "De los criterios de aceptación",
+  "b": "De la estructura interna del código",
+  "c": "De las pruebas unitarias existentes",
+  "d": "De los defectos de versiones previas"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "En ATDD las pruebas se derivan de los criterios de aceptación como parte del diseño del sistema, antes de desarrollar esa parte de la aplicación.",
+ "distractores": {
+  "b": "Sería prueba de caja blanca, que necesita que el código exista.",
+  "c": "Las unitarias guían la codificación en TDD.",
+  "d": "Esa información apoya la predicción de errores."
+ }
+},
+{
+ "id": "C2-010",
+ "cap": 2,
+ "oa": "FL-2.1.3",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "2.1.3",
+ "enunciado": "¿Qué tienen en común TDD, ATDD y BDD?",
+ "opciones": {
+  "a": "Las pruebas se definen antes de escribir el código",
+  "b": "Las pruebas las escribe siempre el representante del negocio",
+  "c": "Las pruebas se redactan siempre en lenguaje natural sencillo",
+  "d": "Las pruebas se descartan cuando el código queda terminado"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Los tres enfoques definen las pruebas antes del código. Así aplican el principio de prueba temprana y siguen el desplazamiento a la izquierda.",
+ "distractores": {
+  "b": "En TDD, por ejemplo, las escribe normalmente desarrollo.",
+  "c": "Esa característica es propia de BDD.",
+  "d": "Pueden conservarse como pruebas automatizadas para cambios futuros."
+ }
+},
+{
+ "id": "C2-011",
+ "cap": 2,
+ "oa": "FL-2.1.3",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "2.1.3",
+ "enunciado": "¿Con qué tipo de modelo de desarrollo son compatibles TDD, ATDD y BDD, porque ayudan a llevarlo a cabo?",
+ "opciones": {
+  "a": "Con un modelo en cascada",
+  "b": "Con ninguno, porque reemplazan al ciclo de vida",
+  "c": "Solo con el modelo en V",
+  "d": "Con un modelo iterativo"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Los tres enfoques apoyan un modelo de desarrollo iterativo: se define la prueba, se desarrolla lo necesario y se repite.",
+ "distractores": {
+  "a": "Es secuencial; estos enfoques trabajan en ciclos cortos.",
+  "b": "Son enfoques de desarrollo que se usan dentro de un ciclo de vida.",
+  "c": "Tampoco es iterativo, y ningún enfoque se limita a un único modelo."
+ }
+},
+{
+ "id": "C2-012",
+ "cap": 2,
+ "oa": "FL-2.1.3",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "2.1.3",
+ "enunciado": "¿Cuáles DOS afirmaciones sobre los enfoques que empiezan por la prueba son correctas?",
+ "opciones": {
+  "a": "En ATDD, las pruebas se crean cuando la función ya está desarrollada",
+  "b": "En TDD, primero se hace un diseño detallado del software y luego las pruebas",
+  "c": "Estos enfoques aplazan la prueba hasta tener una versión integrada",
+  "d": "Las pruebas pueden conservarse como pruebas automatizadas para proteger cambios futuros",
+  "e": "En BDD, los casos de prueba se traducen después a pruebas ejecutables"
+ },
+ "respuesta": [
+  "d",
+  "e"
+ ],
+ "explicacion": "En los tres enfoques las pruebas pueden mantenerse para asegurar la calidad en adaptaciones futuras. En BDD, los casos en lenguaje natural se convierten en pruebas ejecutables, idealmente de forma automática.",
+ "distractores": {
+  "a": "Se escriben antes de desarrollar esa parte de la aplicación.",
+  "b": "En TDD los casos de prueba dirigen la codificación, en lugar de un diseño extenso.",
+  "c": "Hacen lo contrario: adelantan la prueba."
+ }
+},
+{
+ "id": "C2-013",
+ "cap": 2,
+ "oa": "FL-2.2.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.2.1",
+ "enunciado": "Un equipo comprueba que el módulo de liquidación y el módulo de comisiones, ambos de la misma aplicación, intercambian bien los datos.\n¿En cuál nivel de prueba está?",
+ "opciones": {
+  "a": "Prueba de sistema",
+  "b": "Prueba de integración de sistemas",
+  "c": "Prueba de integración de componentes",
+  "d": "Prueba de componente"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Este nivel se centra en las interfaces y las interacciones entre componentes de un mismo sistema.",
+ "distractores": {
+  "a": "Evalúa el comportamiento y las capacidades del sistema completo.",
+  "b": "Se centra en interfaces con otros sistemas o servicios externos.",
+  "d": "Prueba cada componente de forma aislada."
+ }
+},
+{
+ "id": "C2-014",
+ "cap": 2,
+ "oa": "FL-2.2.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.2.1",
+ "diario": true,
+ "enunciado": "Una aplicación de recargas consulta el saldo en un servicio externo de otra compañía. El equipo comprueba esa comunicación en un entorno similar al de producción.\n¿En cuál nivel de prueba está?",
+ "opciones": {
+  "a": "Prueba de aceptación operativa",
+  "b": "Prueba de integración de sistemas",
+  "c": "Prueba de sistema",
+  "d": "Prueba de integración de componentes"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Este nivel examina las interfaces del sistema con otros sistemas y servicios externos, y requiere entornos adecuados, preferiblemente similares al de operación.",
+ "distractores": {
+  "a": "Valida que el sistema está listo para operar, no la interfaz con un servicio concreto.",
+  "c": "Se centra en el comportamiento global del sistema propio.",
+  "d": "Trata interfaces entre partes del mismo sistema, no con otra compañía."
+ }
+},
+{
+ "id": "C2-015",
+ "cap": 2,
+ "oa": "FL-2.2.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.2.1",
+ "trampa": "verval",
+ "enunciado": "¿Cuál nivel de prueba se centra en la validación y en demostrar que el sistema está listo para el despliegue?",
+ "opciones": {
+  "a": "Prueba de integración de sistemas",
+  "b": "Prueba de aceptación",
+  "c": "Prueba de componente",
+  "d": "Prueba de sistema"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "La prueba de aceptación se centra en validar que el sistema satisface las necesidades de negocio de los usuarios, y en demostrar que está listo para desplegarse. Idealmente la hacen los usuarios previstos.",
+ "distractores": {
+  "a": "Se centra en las interfaces con otros sistemas y servicios externos.",
+  "c": "Se centra en componentes aislados y normalmente la hace desarrollo.",
+  "d": "Se centra en el comportamiento global del sistema, en relación con sus especificaciones."
+ }
+},
+{
+ "id": "C2-016",
+ "cap": 2,
+ "oa": "FL-2.2.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.2.2",
+ "enunciado": "Un equipo comprueba que la consulta de movimientos responde en menos de dos segundos con 500 usuarios conectados.\n¿Qué tipo de prueba es?",
+ "opciones": {
+  "a": "De confirmación, porque comprueba que se cumple un valor esperado",
+  "b": "Funcional, porque la consulta de movimientos es una función del sistema",
+  "c": "No funcional, porque evalúa qué tan bien se comporta el sistema",
+  "d": "De caja blanca, porque el tiempo de respuesta depende de la estructura interna"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La prueba no funcional evalúa atributos como la eficiencia de desempeño, la usabilidad o la seguridad: \"qué tan bien se comporta el sistema\".",
+ "distractores": {
+  "a": "La confirmación comprueba que se corrigió un defecto.",
+  "b": "Usa una función, pero no comprueba qué hace, sino con qué rapidez responde.",
+  "d": "La prueba no se deriva de la estructura interna del sistema."
+ }
+},
+{
+ "id": "C2-017",
+ "cap": 2,
+ "oa": "FL-2.2.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.2.2",
+ "enunciado": "¿Cuál afirmación sobre los tipos de prueba y los niveles de prueba es correcta?",
+ "opciones": {
+  "a": "Las no funcionales solo pueden hacerse en la prueba de sistema",
+  "b": "Las de caja blanca solo pueden hacerse en la prueba de componente",
+  "c": "Las funcionales solo pueden hacerse en la prueba de aceptación",
+  "d": "Los cuatro tipos de prueba pueden aplicarse en todos los niveles"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Las pruebas funcionales, no funcionales, de caja negra y de caja blanca pueden aplicarse en todos los niveles, aunque el foco cambie en cada uno.",
+ "distractores": {
+  "a": "A veces conviene empezarlas antes, por ejemplo en revisiones o en la prueba de componente.",
+  "b": "También pueden aplicarse en otros niveles, por ejemplo sobre flujos de trabajo.",
+  "c": "Las funciones se prueban en cualquier nivel."
+ }
+},
+{
+ "id": "C2-018",
+ "cap": 2,
+ "oa": "FL-2.2.2",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "2.2.2",
+ "enunciado": "Un probador diseña pruebas a partir del diagrama de arquitectura, para asegurarse de que se recorren todas las llamadas entre los servicios internos.\n¿Qué tipo de prueba es?",
+ "opciones": {
+  "a": "De caja blanca, porque se deriva de la estructura interna",
+  "b": "De caja negra, porque el probador no lee el código fuente",
+  "c": "No funcional, porque la arquitectura no es una función del sistema",
+  "d": "Funcional, porque los servicios internos ofrecen funciones"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "La prueba de caja blanca se basa en la implementación o la estructura interna: código, arquitectura, flujos de trabajo o flujos de datos. Busca cubrir esa estructura hasta un nivel aceptable.",
+ "distractores": {
+  "b": "La arquitectura también es estructura interna; no hace falta leer código.",
+  "c": "La prueba no evalúa un atributo de calidad, sino la cobertura de la estructura.",
+  "d": "La prueba se deriva de la estructura y no de las funciones especificadas."
+ }
+},
+{
+ "id": "C2-019",
+ "cap": 2,
+ "oa": "FL-2.2.3",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "2.2.3",
+ "trampa": "confreg",
+ "diario": true,
+ "enunciado": "Se corrigió el defecto que duplicaba recibos. El equipo ejecuta otra vez los casos que habían fallado por ese defecto y luego comprueba que las consultas y los reversos sigan funcionando.\n¿Qué pruebas hizo, en ese orden?",
+ "opciones": {
+  "a": "Regresión y confirmación",
+  "b": "Regresión y aceptación",
+  "c": "Confirmación y mantenimiento",
+  "d": "Confirmación y regresión"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Repetir los casos que fallaron por el defecto confirma que se corrigió. Comprobar que el cambio no afectó otras partes es regresión.",
+ "distractores": {
+  "a": "Están invertidas: la primera mira la corrección y la segunda los efectos adversos.",
+  "b": "Volver a ejecutar lo que falló es confirmación, y nadie valida necesidades del negocio.",
+  "c": "La segunda busca efectos adversos del cambio, que es regresión."
+ }
+},
+{
+ "id": "C2-020",
+ "cap": 2,
+ "oa": "FL-2.2.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.2.3",
+ "trampa": "confreg",
+ "enunciado": "¿Cuál afirmación diferencia correctamente la prueba de confirmación de la prueba de regresión?",
+ "opciones": {
+  "a": "La de confirmación la hace desarrollo; la de regresión, un equipo independiente",
+  "b": "La de confirmación siempre es manual; la de regresión siempre debe automatizarse",
+  "c": "La de confirmación mira si el defecto se corrigió; la de regresión, si el cambio causó efectos adversos",
+  "d": "La de confirmación se hace en la prueba de sistema; la de regresión, en la de aceptación"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La confirmación comprueba que el defecto original se corrigió. La regresión comprueba que un cambio, incluida una corrección ya confirmada, no trajo consecuencias adversas.",
+ "distractores": {
+  "a": "Lo que las diferencia es su objetivo, no quién las hace.",
+  "b": "La regresión es buena candidata a automatizar, pero ninguna queda definida por eso.",
+  "d": "Ambas pueden necesitarse en todos los niveles de prueba."
+ }
+},
+{
+ "id": "C2-021",
+ "cap": 2,
+ "oa": "FL-2.2.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.2.3",
+ "trampa": "confreg",
+ "enunciado": "Antes de una prueba de regresión, el equipo quiere definir hasta dónde debe llegar.\n¿Qué es aconsejable hacer primero?",
+ "opciones": {
+  "a": "Un análisis de impacto",
+  "b": "Una retrospectiva",
+  "c": "Una prueba de confirmación",
+  "d": "Una prueba de humo"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El análisis de impacto muestra qué partes del software podrían verse afectadas por el cambio y ayuda a decidir la extensión de la regresión.",
+ "distractores": {
+  "b": "Busca mejorar el proceso, no delimitar una prueba.",
+  "c": "Comprueba la corrección; no indica qué otras partes podrían afectarse.",
+  "d": "Da una idea de la estabilidad básica, pero no analiza el alcance de un cambio."
+ }
+},
+{
+ "id": "C2-022",
+ "cap": 2,
+ "oa": "FL-2.2.3",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "2.2.3",
+ "trampa": "confreg",
+ "enunciado": "Hay muy poco tiempo para probar la corrección de un defecto.\n¿A qué puede limitarse la prueba de confirmación en este caso?",
+ "opciones": {
+  "a": "A revisar en el código que la corrección esté hecha, sin ejecutar la prueba",
+  "b": "A ejecutar los pasos que reproducían el fallo y comprobar que ya no ocurre",
+  "c": "A comprobar que las funciones que no cambiaron siguen respondiendo bien",
+  "d": "A preguntar a desarrollo si la corrección quedó instalada en el entorno"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Con poco tiempo o dinero, la confirmación puede limitarse a ejecutar los pasos que deberían reproducir el fallo y comprobar que no se presenta.",
+ "distractores": {
+  "a": "Una revisión de código no confirma que el fallo dejó de ocurrir.",
+  "c": "Eso es prueba de regresión.",
+  "d": "Saber que está instalada no comprueba que resolvió el defecto."
+ }
+},
+{
+ "id": "C2-023",
+ "cap": 2,
+ "oa": "FL-2.3.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.3.1",
+ "enunciado": "Una compañía migra su sistema de recaudo a una nueva plataforma y convierte los datos históricos de otra aplicación.\n¿Cuál es el desencadenante de esta prueba de mantenimiento?",
+ "opciones": {
+  "a": "Una actualización o migración del entorno",
+  "b": "Una modificación planificada del producto",
+  "c": "La retirada del sistema",
+  "d": "Un arreglo urgente"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Los desencadenantes son modificaciones, actualizaciones o migraciones, y retirada. En una migración se prueban el nuevo entorno, el software modificado y la conversión de datos.",
+ "distractores": {
+  "b": "Se refiere a mejoras, correcciones o arreglos urgentes, no al cambio de plataforma.",
+  "c": "El sistema sigue en uso; no ha llegado al final de su vida.",
+  "d": "No se atiende un fallo urgente en producción; la migración es planificada."
+ }
+},
+{
+ "id": "C2-024",
+ "cap": 2,
+ "oa": "FL-2.3.1",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "2.3.1",
+ "enunciado": "Un sistema de afiliaciones llega al final de su vida útil, pero la ley exige conservar los datos durante diez años.\n¿Qué prueba de mantenimiento es la más relevante?",
+ "opciones": {
+  "a": "La de compatibilidad con las plataformas más recientes",
+  "b": "La del archivado de datos y su posterior recuperación",
+  "c": "La de rendimiento con el volumen de usuarios actual",
+  "d": "La de las mejoras previstas para la versión siguiente"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Al retirar un sistema puede necesitarse probar el archivado de datos si deben conservarse mucho tiempo, además de los procedimientos para restaurarlos y recuperarlos.",
+ "distractores": {
+  "a": "Tiene sentido en una migración, no en una retirada.",
+  "c": "El sistema dejará de recibir usuarios, así que aporta poco.",
+  "d": "No habrá versión siguiente: el sistema se retira."
+ }
+},
+{
+ "id": "C2-025",
+ "cap": 2,
+ "oa": "FL-2.1.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.1.1",
+ "enunciado": "En un proyecto con modelo en cascada, ¿en qué suelen participar los probadores durante las fases iniciales?",
+ "opciones": {
+  "a": "En ninguna actividad, hasta que exista código",
+  "b": "En la prueba dinámica de los primeros componentes",
+  "c": "En la automatización de la regresión entre iteraciones",
+  "d": "En revisiones de requisitos, análisis y diseño de pruebas"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "En los modelos secuenciales el código ejecutable aparece en fases posteriores. Al inicio, quienes prueban participan en revisiones de requisitos, análisis y diseño de la prueba.",
+ "distractores": {
+  "a": "La prueba empieza antes: la prueba estática y el diseño no necesitan código.",
+  "b": "Normalmente aún no hay código que ejecutar.",
+  "c": "Un modelo secuencial no trabaja con entregas por iteración."
+ }
+},
+{
+ "id": "C2-026",
+ "cap": 2,
+ "oa": "FL-2.1.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.1.1",
+ "enunciado": "¿Por qué los proyectos ágiles favorecen una automatización amplia de las pruebas?",
+ "opciones": {
+  "a": "Porque elimina la necesidad de hacer pruebas manuales",
+  "b": "Porque reemplaza la documentación de los requisitos",
+  "c": "Porque facilita la regresión ante cambios frecuentes",
+  "d": "Porque permite dejar toda la prueba para la última iteración"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El desarrollo ágil asume que habrá cambios durante todo el proyecto. La automatización amplia facilita la prueba de regresión que exigen las entregas frecuentes.",
+ "distractores": {
+  "a": "Se siguen haciendo pruebas manuales, sobre todo basadas en la experiencia.",
+  "b": "Se prefiere documentación ligera, pero la automatización no la reemplaza.",
+  "d": "En ágil se prueba en cada iteración."
+ }
+},
+{
+ "id": "C2-027",
+ "cap": 2,
+ "oa": "FL-2.1.1",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "2.1.1",
+ "enunciado": "Un producto se desarrolla de manera incremental, con una entrega cada dos semanas.\n¿Cuál consecuencia tiene esto sobre la prueba?",
+ "opciones": {
+  "a": "La prueba de regresión puede aplazarse hasta la última entrega del producto",
+  "b": "La prueba dinámica solo puede empezar cuando estén todos los incrementos",
+  "c": "El análisis de la prueba debe terminar por completo antes de la primera iteración",
+  "d": "En cada iteración puede haber prueba estática y dinámica en todos los niveles"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Cada iteración entrega un prototipo funcional o un incremento, por lo que en cada una puede haber prueba estática y dinámica en todos los niveles, con retroalimentación rápida y bastante regresión.",
+ "distractores": {
+  "a": "Las entregas frecuentes exigen una regresión amplia y continua.",
+  "b": "Cada incremento es ejecutable y se puede probar.",
+  "c": "El análisis se hace a lo largo de las iteraciones."
+ }
+},
+{
+ "id": "C2-028",
+ "cap": 2,
+ "oa": "FL-2.1.6",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "2.1.6",
+ "enunciado": "¿Cuál es el propósito principal de una retrospectiva?",
+ "opciones": {
+  "a": "Decidir qué defectos se corrigen en la próxima versión",
+  "b": "Evaluar el desempeño individual de cada integrante",
+  "c": "Identificar qué conservar, qué mejorar y cómo hacerlo",
+  "d": "Demostrar el incremento a las partes interesadas"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "En una retrospectiva se conversa sobre qué salió bien, qué puede mejorar y cómo incorporar las mejoras y conservar los aciertos.",
+ "distractores": {
+  "a": "Esa decisión pertenece a la gestión de defectos o a la planificación.",
+  "b": "Mira el proceso y el trabajo en conjunto, no califica personas.",
+  "d": "Mostrar el producto no es el objetivo de una retrospectiva."
+ }
+},
+{
+ "id": "C2-029",
+ "cap": 2,
+ "oa": "FL-2.1.6",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.1.6",
+ "enunciado": "Un equipo hace retrospectivas cada mes y siempre surgen las mismas quejas, porque nadie retoma los acuerdos anteriores.\n¿Qué falta para que contribuyan a la mejora continua?",
+ "opciones": {
+  "a": "Hacer seguimiento a las mejoras recomendadas",
+  "b": "Dejar de registrar los resultados para agilizarlas",
+  "c": "Limitar la participación a quienes prueban",
+  "d": "Hacerlas solo al terminar el proyecto"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Las retrospectivas son esenciales para la mejora continua, y es importante hacer seguimiento a las mejoras que se recomiendan.",
+ "distractores": {
+  "b": "Los resultados deben registrarse; sin registro es más difícil hacer seguimiento.",
+  "c": "Deben participar también desarrollo, arquitectura, producto y análisis de negocio.",
+  "d": "Pueden hacerse por iteración, por hito o cuando se necesiten; espaciarlas no resuelve el seguimiento."
+ }
+},
+{
+ "id": "C2-030",
+ "cap": 2,
+ "oa": "FL-2.1.6",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.1.6",
+ "enunciado": "¿Cuáles DOS beneficios para la prueba son típicos de las retrospectivas?",
+ "opciones": {
+  "a": "Mejor cooperación entre desarrollo y prueba",
+  "b": "Aprobación formal del producto por los usuarios",
+  "c": "Eliminación de la prueba de regresión",
+  "d": "Mejor calidad de la base de prueba",
+  "e": "Detección directa de defectos en el código fuente"
+ },
+ "respuesta": [
+  "a",
+  "d"
+ ],
+ "explicacion": "Entre los beneficios están una prueba más eficaz y eficiente, mejores productos de prueba, aprendizaje y unión del equipo, mejor base de prueba y mejor cooperación entre desarrollo y prueba.",
+ "distractores": {
+  "b": "Eso corresponde a la prueba de aceptación.",
+  "c": "Una retrospectiva no elimina la necesidad de regresión.",
+  "e": "Los defectos del código se buscan con revisiones, análisis estático o prueba dinámica."
+ }
+},
+{
+ "id": "C2-031",
+ "cap": 2,
+ "oa": "FL-2.1.4",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.1.4",
+ "enunciado": "¿Cuál es un beneficio de DevOps desde el punto de vista de la prueba?",
+ "opciones": {
+  "a": "Hace innecesaria la prueba manual desde la mirada del usuario",
+  "b": "Da retroalimentación rápida sobre la calidad del código",
+  "c": "Elimina el esfuerzo de mantener las herramientas de CI/CD",
+  "d": "Separa las responsabilidades de desarrollo y de operaciones"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "DevOps ofrece retroalimentación rápida sobre la calidad del código y sobre si los cambios afectan lo existente. También favorece entornos estables y reduce el riesgo de regresión.",
+ "distractores": {
+  "a": "Aunque haya mucha automatización, la prueba manual sigue siendo necesaria.",
+  "c": "Introducir y mantener esas herramientas es uno de sus retos.",
+  "d": "Busca lo contrario: que trabajen juntos con objetivos comunes."
+ }
+},
+{
+ "id": "C2-032",
+ "cap": 2,
+ "oa": "FL-2.1.4",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.1.4",
+ "enunciado": "Una empresa adopta DevOps y espera eliminar toda la prueba manual en tres meses.\n¿Qué respuesta es la más adecuada?",
+ "opciones": {
+  "a": "La prueba manual seguirá haciendo falta, sobre todo desde la perspectiva del usuario",
+  "b": "La prueba manual desaparecerá solo si también se elimina la prueba no funcional",
+  "c": "El plazo es razonable, porque la cadena de entrega incluye la automatización de las pruebas",
+  "d": "El objetivo es viable si operaciones se hace cargo de ejecutar todas las pruebas"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "DevOps trae un alto nivel de automatización, pero la prueba manual, especialmente desde la perspectiva del usuario, sigue siendo necesaria.",
+ "distractores": {
+  "b": "DevOps da más visibilidad a las características no funcionales; no propone eliminarlas.",
+  "c": "La automatización exige recursos adicionales y puede ser difícil de establecer y mantener.",
+  "d": "Cambiar quién ejecuta no elimina la necesidad de prueba manual."
+ }
+},
+{
+ "id": "C2-033",
+ "cap": 2,
+ "oa": "FL-2.1.4",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "2.1.4",
+ "enunciado": "¿Cómo favorece la integración continua (CI) el desplazamiento a la izquierda de la prueba?",
+ "opciones": {
+  "a": "Traslada la prueba de aceptación del usuario al entorno de producción",
+  "b": "Asigna la responsabilidad de probar el código al equipo de operaciones",
+  "c": "Permite aplazar las pruebas hasta que todos los componentes estén integrados",
+  "d": "Anima a entregar código acompañado de pruebas de componente y análisis estático"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La CI favorece el desplazamiento a la izquierda porque anima a desarrollo a entregar código de alta calidad acompañado de pruebas de componente y análisis estático.",
+ "distractores": {
+  "a": "Eso llevaría la prueba más tarde, no más temprano.",
+  "b": "Quien entrega el código lo acompaña de pruebas; no se traslada a operaciones.",
+  "c": "La CI integra con frecuencia y prueba en cada integración."
+ }
+},
+{
+ "id": "C2-034",
+ "cap": 2,
+ "oa": "FL-2.1.5",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "2.1.5",
+ "enunciado": "¿Cuál práctica es un ejemplo de desplazamiento a la izquierda (shift left)?",
+ "opciones": {
+  "a": "Hacer el análisis estático después de la prueba dinámica",
+  "b": "Recoger los fallos que reportan los usuarios en producción",
+  "c": "Revisar la especificación desde la mirada de prueba antes de codificar",
+  "d": "Hacer la prueba de rendimiento solo con el sistema completo"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Revisar especificaciones desde la perspectiva de prueba encuentra ambigüedades, omisiones e inconsistencias muy temprano. Es una de las prácticas típicas de este enfoque.",
+ "distractores": {
+  "a": "Se recomienda hacerlo antes de la prueba dinámica o como parte de un proceso automatizado.",
+  "b": "Es útil, pero ocurre al final del ciclo de vida.",
+  "d": "El enfoque propone empezar la prueba no funcional desde el nivel de componente, si es posible."
+ }
+},
+{
+ "id": "C2-035",
+ "cap": 2,
+ "oa": "FL-2.1.5",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.1.5",
+ "enunciado": "Al proponer el desplazamiento a la izquierda, una gerente pregunta si eso significa dejar de probar al final.\n¿Qué se le debe responder?",
+ "opciones": {
+  "a": "Sí: solo queda la prueba de aceptación del usuario",
+  "b": "No: se prueba antes, sin descuidar la prueba posterior",
+  "c": "No: la prueba se mantiene igual y solo cambia de nombre",
+  "d": "Sí: lo probado al inicio no se vuelve a probar"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "El desplazamiento a la izquierda sugiere probar antes, pero no implica descuidar la prueba en etapas posteriores del ciclo de vida.",
+ "distractores": {
+  "a": "Los demás niveles de prueba siguen siendo necesarios.",
+  "c": "Sí cambia algo: las actividades de prueba se adelantan.",
+  "d": "Probar antes no reemplaza las pruebas posteriores."
+ }
+},
+{
+ "id": "C2-036",
+ "cap": 2,
+ "oa": "FL-2.1.5",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "2.1.5",
+ "enunciado": "¿Qué se puede esperar del costo cuando un equipo adopta el desplazamiento a la izquierda?",
+ "opciones": {
+  "a": "Más esfuerzo durante todo el ciclo de vida, a cambio de más calidad",
+  "b": "El mismo esfuerzo en cada fase, repartido entre más personas",
+  "c": "Más esfuerzo al comienzo, con un ahorro esperado más adelante",
+  "d": "Menos esfuerzo desde el primer día, sin necesidad de formación"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El enfoque puede exigir formación, esfuerzo o costos adicionales al inicio, pero se espera que ahorre esfuerzo o costos más adelante. Por eso importa que las partes interesadas estén convencidas.",
+ "distractores": {
+  "a": "Se espera un ahorro en las etapas posteriores.",
+  "b": "El esfuerzo cambia de momento: aumenta al inicio y se espera que baje después.",
+  "d": "Puede necesitarse formación adicional al comienzo."
+ }
+}
+]
