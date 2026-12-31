@@ -1,0 +1,583 @@
+[
+{
+ "id": "C3-001",
+ "cap": 3,
+ "oa": "FL-3.1.1",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "3.1.1",
+ "enunciado": "¿Cuál condición necesita un producto de trabajo para poder someterlo a una revisión?",
+ "opciones": {
+  "a": "Que tenga una sintaxis formal definida",
+  "b": "Que las personas puedan leerlo y entenderlo",
+  "c": "Que se pueda ejecutar en un entorno de prueba",
+  "d": "Que lo haya aprobado antes su autor"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Cualquier producto de trabajo que se pueda leer y entender puede revisarse. El análisis estático, en cambio, exige una estructura contra la cual comprobarlo.",
+ "distractores": {
+  "a": "Esa condición aplica al análisis estático, no a la revisión.",
+  "c": "La prueba estática no necesita ejecutar nada.",
+  "d": "No hace falta aprobación previa; se pueden revisar borradores."
+ }
+},
+{
+ "id": "C3-002",
+ "cap": 3,
+ "oa": "FL-3.1.1",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "3.1.1",
+ "enunciado": "¿Cuál producto de trabajo NO es apropiado para la prueba estática?",
+ "opciones": {
+  "a": "Un contrato de prueba para una sesión exploratoria que todavía no se ha ejecutado",
+  "b": "Un contrato con un proveedor, redactado en lenguaje jurídico para el área legal",
+  "c": "Código ejecutable de un tercero, cuyo análisis está restringido por razones legales",
+  "d": "Un modelo del proceso de recaudo, hecho en una notación gráfica"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "No son apropiados los productos difíciles de interpretar por las personas y que no deben analizarse con herramientas, como el código ejecutable de terceros, por razones legales.",
+ "distractores": {
+  "a": "Los contratos de prueba también son productos de trabajo revisables.",
+  "b": "Los contratos pueden revisarse: se leen y se entienden.",
+  "d": "Los modelos admiten revisión e incluso análisis estático."
+ }
+},
+{
+ "id": "C3-003",
+ "cap": 3,
+ "oa": "FL-3.1.1",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "3.1.1",
+ "enunciado": "¿Qué necesita un producto de trabajo para aplicarle análisis estático con una herramienta?",
+ "opciones": {
+  "a": "Una estructura contra la cual comprobarlo",
+  "b": "Un conjunto de casos de prueba diseñados",
+  "c": "Un entorno similar al de producción",
+  "d": "Un moderador que dirija la sesión"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El análisis estático requiere productos con una estructura verificable, como modelos, código o textos con sintaxis formal.",
+ "distractores": {
+  "b": "El análisis estático no requiere casos de prueba; esa es una de sus ventajas.",
+  "c": "No se ejecuta el software, así que no hace falta ese entorno.",
+  "d": "El moderador es un rol de las revisiones."
+ }
+},
+{
+ "id": "C3-004",
+ "cap": 3,
+ "oa": "FL-3.2.1",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "3.2.1",
+ "enunciado": "¿Cuál es un beneficio de la retroalimentación temprana y frecuente de las partes interesadas?",
+ "opciones": {
+  "a": "Elimina la necesidad de la prueba de aceptación",
+  "b": "Traslada la responsabilidad de la calidad al negocio",
+  "c": "Asegura que los requisitos ya no cambien",
+  "d": "Evita malentendidos sobre los requisitos"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La retroalimentación frecuente evita malentendidos sobre los requisitos y ayuda a que los cambios se entiendan e implementen antes.",
+ "distractores": {
+  "a": "La retroalimentación complementa la aceptación, no la reemplaza.",
+  "b": "La responsabilidad sigue siendo compartida.",
+  "c": "Los requisitos pueden cambiar; lo que mejora es la comprensión de esos cambios."
+ }
+},
+{
+ "id": "C3-005",
+ "cap": 3,
+ "oa": "FL-3.2.1",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "3.2.1",
+ "enunciado": "¿Qué puede ocurrir si las partes interesadas participan poco durante el desarrollo?",
+ "opciones": {
+  "a": "Que aumente la cobertura de código de las pruebas",
+  "b": "Que el equipo termine antes porque tiene menos cambios",
+  "c": "Que sea imposible realizar análisis estático",
+  "d": "Que el producto no responda a su visión original o actual"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Con poca participación, el producto puede no ajustarse a la visión de las partes interesadas. Eso lleva a retrabajo costoso, plazos incumplidos y, en casos extremos, al fracaso del proyecto.",
+ "distractores": {
+  "a": "La cobertura de código no depende de la participación de las partes interesadas.",
+  "b": "Lo más probable es que aparezca retrabajo y se incumplan plazos.",
+  "c": "El análisis estático puede hacerse sin participación del negocio."
+ }
+},
+{
+ "id": "C3-006",
+ "cap": 3,
+ "oa": "FL-3.2.1",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "3.2.1",
+ "enunciado": "¿Cómo ayuda al equipo de desarrollo la retroalimentación temprana y frecuente?",
+ "opciones": {
+  "a": "Le permite centrarse en lo que aporta más valor y más reduce los riesgos",
+  "b": "Le permite sustituir las pruebas de componente por reuniones con usuarios",
+  "c": "Le permite congelar los requisitos desde la primera reunión",
+  "d": "Le permite dejar la detección de problemas de calidad para el final"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "La retroalimentación ayuda a entender mejor lo que se construye y a centrarse en las características que más valor dan y que mejor impacto tienen sobre los riesgos identificados.",
+ "distractores": {
+  "b": "Son actividades distintas; una no sustituye a la otra.",
+  "c": "No busca congelarlos, sino entender y atender sus cambios.",
+  "d": "Sirve para comunicar pronto los posibles problemas de calidad."
+ }
+},
+{
+ "id": "C3-007",
+ "cap": 3,
+ "oa": "FL-3.2.3",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "3.2.3",
+ "enunciado": "En una revisión, ¿quién decide qué se va a revisar y proporciona recursos, como personal y tiempo?",
+ "opciones": {
+  "a": "El moderador",
+  "b": "El autor",
+  "c": "La gerencia",
+  "d": "El líder de la revisión"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El rol de gerente (manager) decide qué se revisa y proporciona los recursos necesarios.",
+ "distractores": {
+  "a": "Asegura que las reuniones de revisión funcionen bien.",
+  "b": "Crea y corrige el producto de trabajo revisado.",
+  "d": "Tiene la responsabilidad general de la revisión y organiza quién participa, cuándo y dónde."
+ }
+},
+{
+ "id": "C3-008",
+ "cap": 3,
+ "oa": "FL-3.2.3",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "3.2.3",
+ "enunciado": "¿Cuál es la responsabilidad del moderador en una revisión?",
+ "opciones": {
+  "a": "Decidir quién participa y organizar cuándo y dónde será la revisión",
+  "b": "Asegurar que la reunión sea eficaz y que todos puedan hablar con libertad",
+  "c": "Corregir los defectos encontrados en el producto de trabajo revisado",
+  "d": "Reunir las anomalías de los revisores y registrar las decisiones tomadas"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "El moderador o facilitador se encarga de que las reuniones funcionen: media, administra el tiempo y mantiene un ambiente seguro para opinar.",
+ "distractores": {
+  "a": "Es la responsabilidad del líder de la revisión.",
+  "c": "Es la responsabilidad del autor.",
+  "d": "Es la responsabilidad del escriba."
+ }
+},
+{
+ "id": "C3-009",
+ "cap": 3,
+ "oa": "FL-3.2.3",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "3.2.3",
+ "enunciado": "¿Cuáles DOS responsabilidades corresponden al escriba en una revisión?",
+ "opciones": {
+  "a": "Asignar el tiempo y el personal para la revisión",
+  "b": "Registrar las decisiones tomadas en la reunión",
+  "c": "Asumir la responsabilidad general de la revisión",
+  "d": "Reunir las anomalías que encontraron los revisores",
+  "e": "Mediar cuando hay desacuerdos en la reunión"
+ },
+ "respuesta": [
+  "b",
+  "d"
+ ],
+ "explicacion": "El escriba (scribe) recopila las anomalías de los revisores y registra la información de la revisión, como decisiones y anomalías nuevas halladas en la reunión.",
+ "distractores": {
+  "a": "Lo hace la gerencia.",
+  "c": "La asume el líder de la revisión.",
+  "e": "Lo hace el moderador."
+ }
+},
+{
+ "id": "C3-010",
+ "cap": 3,
+ "oa": "FL-3.2.5",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "3.2.5",
+ "enunciado": "¿Cuál es un factor de éxito de las revisiones?",
+ "opciones": {
+  "a": "Revisar en partes pequeñas para no perder la concentración",
+  "b": "Usar siempre el tipo de revisión más formal disponible",
+  "c": "Entregar el material al empezar la reunión",
+  "d": "Usar los hallazgos para evaluar a los participantes"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Dividir el producto en partes pequeñas evita que los revisores pierdan la concentración durante la revisión individual o la reunión.",
+ "distractores": {
+  "b": "El tipo se elige según los objetivos, el producto, los participantes y el contexto.",
+  "c": "Los participantes necesitan tiempo suficiente para prepararse.",
+  "d": "Evaluar a los participantes nunca debe ser un objetivo."
+ }
+},
+{
+ "id": "C3-011",
+ "cap": 3,
+ "oa": "FL-3.2.5",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "3.2.5",
+ "enunciado": "¿Cuál de estos objetivos NUNCA debería tener una revisión?",
+ "opciones": {
+  "a": "Lograr consenso",
+  "b": "Evaluar a los participantes",
+  "c": "Detectar anomalías",
+  "d": "Generar ideas nuevas"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Evaluar a los participantes nunca debe ser un objetivo de la revisión: perjudica la confianza y la apertura.",
+ "distractores": {
+  "a": "Es un objetivo válido, por ejemplo en la revisión guiada y en la técnica.",
+  "c": "Es uno de los objetivos principales de las revisiones.",
+  "d": "También es un objetivo posible en varios tipos de revisión."
+ }
+},
+{
+ "id": "C3-012",
+ "cap": 3,
+ "oa": "FL-3.2.5",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "3.2.5",
+ "enunciado": "¿Cuáles DOS factores contribuyen al éxito de las revisiones?",
+ "opciones": {
+  "a": "Definir objetivos claros y criterios de salida medibles",
+  "b": "Pedir que el autor defienda su trabajo frente a cada hallazgo",
+  "c": "Revisar cada documento completo en una única sesión larga",
+  "d": "Contar con el apoyo de la gerencia",
+  "e": "Reservar las revisiones para proyectos con problemas de calidad"
+ },
+ "respuesta": [
+  "a",
+  "d"
+ ],
+ "explicacion": "Entre los factores de éxito están los objetivos claros con criterios de salida medibles, el tipo de revisión adecuado, el tiempo de preparación, la formación y el apoyo de la gerencia.",
+ "distractores": {
+  "b": "Se busca un ambiente seguro y constructivo, no una defensa.",
+  "c": "Es mejor revisar en partes pequeñas.",
+  "e": "Conviene que sean parte de la cultura de la organización."
+ }
+},
+{
+ "id": "C3-013",
+ "cap": 3,
+ "oa": "FL-3.1.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "3.1.2",
+ "enunciado": "¿Qué puede detectar la prueba estática que NO puede detectar la prueba dinámica?",
+ "opciones": {
+  "a": "Fallos en un cálculo",
+  "b": "Tiempos de respuesta lentos",
+  "c": "Consumo excesivo de memoria",
+  "d": "Código inalcanzable"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Hay defectos que la prueba dinámica no puede encontrar, como el código inalcanzable, los patrones de diseño mal aplicados o los defectos en productos no ejecutables.",
+ "distractores": {
+  "a": "Un fallo se observa al ejecutar, por lo que la prueba dinámica puede detectarlo.",
+  "b": "Requieren ejecutar el software, así que son propios de la prueba dinámica.",
+  "c": "Se observa al ejecutar el software."
+ }
+},
+{
+ "id": "C3-014",
+ "cap": 3,
+ "oa": "FL-3.1.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "3.1.2",
+ "enunciado": "Una directora duda en aprobar revisiones de requisitos porque \"cuestan tiempo de gente cara\".\n¿Cuál es el mejor argumento a favor?",
+ "opciones": {
+  "a": "El costo de las revisiones es casi nulo, porque no requieren preparación de los participantes",
+  "b": "El costo se compensa, porque después de una revisión ya no hace falta la prueba dinámica",
+  "c": "El costo total del proyecto suele ser menor, porque corregir después toma más esfuerzo",
+  "d": "El costo lo asume el equipo de prueba, porque los demás roles no necesitan participar"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Aunque las revisiones cuestan, el costo total suele ser mucho menor que sin ellas, porque se dedica menos tiempo y esfuerzo a corregir defectos más adelante.",
+ "distractores": {
+  "a": "Las revisiones sí cuestan, y la preparación es un factor de éxito.",
+  "b": "Las dos se complementan; hay defectos que solo encuentra la dinámica.",
+  "d": "Se recomienda involucrar a una amplia variedad de partes interesadas."
+ }
+},
+{
+ "id": "C3-015",
+ "cap": 3,
+ "oa": "FL-3.1.2",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "3.1.2",
+ "trampa": "verval",
+ "enunciado": "Un grupo de personas del negocio revisa los requisitos escritos de un módulo de subsidios.\n¿Qué logra, además de encontrar defectos?",
+ "opciones": {
+  "a": "Obtener la cobertura de ramas de los casos de prueba",
+  "b": "Asegurarse de que los requisitos describen sus necesidades reales",
+  "c": "Confirmar que los defectos corregidos ya no producen fallos",
+  "d": "Medir la eficiencia de desempeño que tendrá el módulo"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Al verificar los requisitos documentados, las partes interesadas también pueden asegurarse de que describen sus necesidades reales. La prueba estática sirve tanto para verificar como para validar.",
+ "distractores": {
+  "a": "La cobertura de ramas se mide sobre código, no sobre requisitos revisados.",
+  "c": "Es prueba de confirmación, que es dinámica.",
+  "d": "Esa característica depende de ejecutar el código."
+ }
+},
+{
+ "id": "C3-016",
+ "cap": 3,
+ "oa": "FL-3.1.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "3.1.3",
+ "enunciado": "¿Cuál afirmación diferencia correctamente la prueba estática de la dinámica?",
+ "opciones": {
+  "a": "La estática encuentra defectos directamente; la dinámica provoca fallos que luego se analizan",
+  "b": "La estática provoca fallos en el código; la dinámica encuentra defectos en los documentos",
+  "c": "La estática solo la hacen personas; la dinámica solo se hace con herramientas",
+  "d": "La estática sirve para validar; la dinámica sirve únicamente para verificar"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "La prueba estática halla defectos de forma directa. La dinámica causa fallos, y los defectos asociados se determinan mediante un análisis posterior.",
+ "distractores": {
+  "b": "Está invertido: la estática no ejecuta y por eso no provoca fallos.",
+  "c": "El análisis estático usa herramientas y la prueba dinámica puede ser manual.",
+  "d": "Ambas pueden apoyar la verificación y la validación."
+ }
+},
+{
+ "id": "C3-017",
+ "cap": 3,
+ "oa": "FL-3.1.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "3.1.3",
+ "enunciado": "¿Cuál defecto es más fácil o barato de encontrar con prueba estática?",
+ "opciones": {
+  "a": "Una respuesta tardía de un servicio externo",
+  "b": "Una pantalla que se bloquea al perder la conexión",
+  "c": "Una consulta que tarda demasiado con muchos usuarios",
+  "d": "Una variable que se usa sin haberle asignado un valor"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Las variables con valores indefinidos, las no declaradas, el código duplicado o inalcanzable y la complejidad excesiva son defectos típicos que se encuentran con prueba estática.",
+ "distractores": {
+  "a": "También depende de la ejecución.",
+  "b": "Es un fallo que se observa en ejecución.",
+  "c": "La eficiencia de desempeño se mide ejecutando el software."
+ }
+},
+{
+ "id": "C3-018",
+ "cap": 3,
+ "oa": "FL-3.1.3",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "3.1.3",
+ "enunciado": "Un equipo quiere medir la mantenibilidad del código y, por separado, su eficiencia de desempeño.\n¿Qué combinación es la adecuada?",
+ "opciones": {
+  "a": "Prueba dinámica para las dos, porque ambas se miden en el código",
+  "b": "Prueba dinámica para la mantenibilidad y estática para el desempeño",
+  "c": "Prueba estática para la mantenibilidad y dinámica para el desempeño",
+  "d": "Prueba estática para las dos, porque ambas son no funcionales"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La prueba estática mide características que no dependen de ejecutar código, como la mantenibilidad. La dinámica mide las que sí dependen, como la eficiencia de desempeño.",
+ "distractores": {
+  "a": "La mantenibilidad se evalúa sin ejecutar, por ejemplo con análisis estático.",
+  "b": "Está invertido: la mantenibilidad no depende de la ejecución y el desempeño sí.",
+  "d": "Ser no funcional no basta: el desempeño necesita ejecutar el código."
+ }
+},
+{
+ "id": "C3-019",
+ "cap": 3,
+ "oa": "FL-3.2.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "3.2.2",
+ "enunciado": "¿En qué actividad del proceso de revisión se definen el alcance, las características por evaluar y los criterios de salida?",
+ "opciones": {
+  "a": "Revisión individual",
+  "b": "Inicio de la revisión",
+  "c": "Planificación",
+  "d": "Comunicación y análisis"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "En la planificación se define el alcance: propósito, producto por revisar, características de calidad, áreas de atención, criterios de salida, información de apoyo, esfuerzo y plazos.",
+ "distractores": {
+  "a": "Cada revisor examina el producto y registra anomalías, recomendaciones y preguntas.",
+  "b": "Asegura que todos tengan acceso al producto, conozcan su rol y estén preparados.",
+  "d": "Se analizan las anomalías y se decide su estado, responsable y acciones."
+ }
+},
+{
+ "id": "C3-020",
+ "cap": 3,
+ "oa": "FL-3.2.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "3.2.2",
+ "enunciado": "En una reunión de revisión se discuten 14 anomalías reportadas. Para cada una, se decide si es un defecto, quién responde por ella y qué acción requiere.\n¿En qué actividad del proceso de revisión están?",
+ "opciones": {
+  "a": "Corrección e informe",
+  "b": "Comunicación y análisis",
+  "c": "Revisión individual",
+  "d": "Inicio de la revisión"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Las anomalías no son necesariamente defectos. En esta actividad se analizan y se decide su estado, su responsable y las acciones, normalmente en una reunión.",
+ "distractores": {
+  "a": "Es posterior: se crean los informes de defecto, se corrige y se informan los resultados.",
+  "c": "Allí cada revisor identifica y registra anomalías por su cuenta, antes de discutirlas.",
+  "d": "Sirve para preparar a los participantes, antes de encontrar anomalías."
+ }
+},
+{
+ "id": "C3-021",
+ "cap": 3,
+ "oa": "FL-3.2.4",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "3.2.4",
+ "enunciado": "Una revisión sigue el proceso genérico completo, busca el máximo número de anomalías y recoge métricas para mejorar el ciclo de vida.\n¿Qué tipo de revisión es?",
+ "opciones": {
+  "a": "Inspección",
+  "b": "Revisión técnica",
+  "c": "Revisión guiada",
+  "d": "Revisión informal"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "La inspección es el tipo más formal: sigue el proceso genérico completo, busca la mayor cantidad de anomalías y recoge métricas para mejorar el proceso.",
+ "distractores": {
+  "b": "La hacen personas técnicamente calificadas para lograr consenso y decidir sobre un problema técnico.",
+  "c": "La dirige el autor y no exige recoger métricas.",
+  "d": "No sigue un proceso definido ni exige un resultado documentado."
+ }
+},
+{
+ "id": "C3-022",
+ "cap": 3,
+ "oa": "FL-3.2.4",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "3.2.4",
+ "enunciado": "La autora de un diseño reúne a sus colegas, les explica el documento paso a paso y aprovecha para que las personas nuevas conozcan el sistema.\n¿Qué tipo de revisión es?",
+ "opciones": {
+  "a": "Análisis estático",
+  "b": "Inspección",
+  "c": "Revisión técnica",
+  "d": "Revisión guiada"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La revisión guiada (walkthrough) la dirige el autor. Puede servir para evaluar la calidad, formar a los revisores, lograr consenso, generar ideas y detectar anomalías.",
+ "distractores": {
+  "a": "Es una evaluación con herramientas, no un tipo de revisión.",
+  "b": "En una inspección el autor no puede ser líder de la revisión ni escriba.",
+  "c": "La dirige un moderador y busca consenso o decisiones sobre un problema técnico."
+ }
+},
+{
+ "id": "C3-023",
+ "cap": 3,
+ "oa": "FL-3.2.4",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "3.2.4",
+ "enunciado": "En una inspección participan Ana, autora del documento, Luis y Marta. Falta asignar el rol de escriba y el de líder de la revisión.\n¿Cuál asignación es válida?",
+ "opciones": {
+  "a": "Ana como escriba y Marta como líder de la revisión",
+  "b": "Luis como escriba y Ana como líder de la revisión",
+  "c": "Ana como escriba y como líder de la revisión",
+  "d": "Luis como escriba y Marta como líder de la revisión"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "En una inspección, el autor no puede actuar como líder de la revisión ni como escriba. La única opción válida deja a Ana por fuera de ambos roles.",
+ "distractores": {
+  "a": "Ana es la autora y no puede ser escriba en una inspección.",
+  "b": "Ana es la autora y no puede liderar la inspección.",
+  "c": "Ninguno de los dos roles lo puede asumir la autora."
+ }
+},
+{
+ "id": "C3-024",
+ "cap": 3,
+ "oa": "FL-3.2.4",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "3.2.4",
+ "enunciado": "Un equipo quiere resolver un desacuerdo sobre cómo cifrar los datos de las tarjetas. Convoca a especialistas y nombra un moderador para llegar a una decisión.\n¿Qué tipo de revisión se ajusta mejor?",
+ "opciones": {
+  "a": "Inspección",
+  "b": "Revisión técnica",
+  "c": "Revisión informal",
+  "d": "Revisión guiada"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "La revisión técnica la hacen revisores técnicamente calificados y la dirige un moderador. Busca consenso y decisiones sobre un problema técnico, además de detectar anomalías.",
+ "distractores": {
+  "a": "Su objetivo principal es encontrar el máximo de anomalías, no decidir sobre un problema técnico.",
+  "c": "No sigue un proceso definido y su objetivo principal es detectar anomalías.",
+  "d": "La dirige el autor, no un moderador."
+ }
+}
+]
