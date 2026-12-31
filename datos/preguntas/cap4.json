@@ -1,0 +1,2024 @@
+[
+{
+ "id": "C4-001",
+ "cap": 4,
+ "oa": "FL-4.2.1",
+ "k": "K3",
+ "dificultad": 1,
+ "seccion": "4.2.1",
+ "diario": true,
+ "enunciado": "Una aplicación acepta recargas por valores enteros de 1 000 a 50 000. Rechaza los valores menores y los mayores.\n¿Cuál es el conjunto mínimo de valores que logra el 100 % de cobertura de particiones de equivalencia?",
+ "opciones": {
+  "a": "500, 1 000, 50 000 y 60 000",
+  "b": "500, 20 000 y 60 000",
+  "c": "20 000 y 60 000",
+  "d": "1 000, 20 000 y 50 000"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Hay tres particiones: menos de 1 000 (inválida), de 1 000 a 50 000 (válida) y más de 50 000 (inválida). Basta un valor de cada una: 500, 20 000 y 60 000.",
+ "distractores": {
+  "a": "Cubre las tres particiones, pero sobra un valor: 1 000 y 50 000 están en la misma.",
+  "c": "Falta la partición de valores menores a 1 000.",
+  "d": "Los tres valores están en la partición válida; faltan las dos inválidas."
+ }
+},
+{
+ "id": "C4-002",
+ "cap": 4,
+ "oa": "FL-4.2.1",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.1",
+ "ordenFijo": true,
+ "enunciado": "La tarifa de un parque depende de la edad en años cumplidos: de 0 a 11 entra gratis, de 12 a 17 paga la mitad, de 18 a 59 paga completo y desde 60 paga el 70 %. Una edad negativa se rechaza. Ya se probó con 8, 15, 17 y 35.\n¿Qué cobertura de particiones de equivalencia se alcanzó?",
+ "opciones": {
+  "a": "40 %",
+  "b": "60 %",
+  "c": "75 %",
+  "d": "80 %"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Hay 5 particiones: negativa, 0 a 11, 12 a 17, 18 a 59 y desde 60. Los valores 8, 15 y 17, y 35 cubren tres: 3 / 5 = 60 %. Los valores 15 y 17 están en la misma partición.",
+ "distractores": {
+  "a": "Se cubrieron tres particiones, no dos: 0 a 11, 12 a 17 y 18 a 59.",
+  "c": "Ese resultado olvida la partición inválida de edades negativas (3 de 4).",
+  "d": "Cuenta 15 y 17 como si cubrieran particiones distintas (4 de 5)."
+ }
+},
+{
+ "id": "C4-003",
+ "cap": 4,
+ "oa": "FL-4.2.1",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.1",
+ "ordenFijo": true,
+ "enunciado": "Un formulario de afiliación tiene dos campos con valores discretos:\nCanal: aplicación, web, oficina o corresponsal.\nDocumento: cédula, cédula de extranjería o pasaporte.\n¿Cuántos casos de prueba se necesitan, como mínimo, para lograr el 100 % de cobertura Each Choice (cada elección al menos una vez)?",
+ "opciones": {
+  "a": "3",
+  "b": "4",
+  "c": "7",
+  "d": "12"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Each Choice exige probar cada partición de cada conjunto al menos una vez, sin combinarlas. El mínimo es el tamaño del conjunto más grande: 4 canales. Los 3 documentos se reparten en esos casos.",
+ "distractores": {
+  "a": "Con tres casos se cubren los documentos, pero queda un canal sin probar.",
+  "c": "Suma las particiones (4 + 3), pero un mismo caso cubre un canal y un documento.",
+  "d": "Es el número de combinaciones (4 × 3), que Each Choice no exige."
+ }
+},
+{
+ "id": "C4-004",
+ "cap": 4,
+ "oa": "FL-4.2.1",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.1",
+ "enunciado": "Una transferencia cobra comisión según el monto, en valores enteros: de 1 a 100, sin comisión; de 101 a 500, el 1 %; de 501 a 1 000, el 2 %. Los demás montos se rechazan. Ya se probó con 50, 250 y 900.\n¿Cuáles DOS valores hacen falta para llegar al 100 % de cobertura de particiones de equivalencia?",
+ "opciones": {
+  "a": "−5",
+  "b": "100",
+  "c": "1 500",
+  "d": "1 000",
+  "e": "500"
+ },
+ "respuesta": [
+  "a",
+  "c"
+ ],
+ "explicacion": "Las particiones son cinco: menores a 1, 1 a 100, 101 a 500, 501 a 1 000 y mayores a 1 000. Las tres válidas ya están cubiertas; faltan las dos inválidas.",
+ "distractores": {
+  "b": "Está en la partición de 1 a 100, que ya se cubrió con 50.",
+  "d": "Está en la partición de 501 a 1 000, que ya se cubrió con 900.",
+  "e": "Está en la partición de 101 a 500, que ya se cubrió con 250."
+ }
+},
+{
+ "id": "C4-005",
+ "cap": 4,
+ "oa": "FL-4.2.1",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.1",
+ "enunciado": "Una tienda vende entre 1 y 99 unidades enteras por pedido. De 1 a 9 no hay descuento, de 10 a 49 aplica el 5 % y de 50 a 99, el 10 %. El campo permite escribir cualquier número entero.\n¿Cuántas particiones de equivalencia hay para la cantidad?",
+ "opciones": {
+  "a": "3 válidas y 1 inválida",
+  "b": "2 válidas y 2 inválidas",
+  "c": "1 válida y 2 inválidas",
+  "d": "3 válidas y 2 inválidas"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Válidas: 1 a 9, 10 a 49 y 50 a 99, porque cada una se procesa de manera distinta. Inválidas: menores a 1 y mayores a 99.",
+ "distractores": {
+  "a": "Los valores por debajo de 1 y por encima de 99 son particiones diferentes.",
+  "b": "Omite la partición sin descuento, de 1 a 9, que también es válida.",
+  "c": "Trata de 1 a 99 como un solo grupo, aunque el descuento cambia dentro del rango."
+ }
+},
+{
+ "id": "C4-006",
+ "cap": 4,
+ "oa": "FL-4.2.1",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "4.2.1",
+ "enunciado": "Una compra combina tres datos:\nPago: efectivo, tarjeta o transferencia.\nEntrega: domicilio o tienda.\nCliente: nuevo o frecuente.\nYa se ejecutaron estos dos casos:",
+ "tabla": [
+  [
+   "Caso",
+   "Pago",
+   "Entrega",
+   "Cliente"
+  ],
+  [
+   "1",
+   "Efectivo",
+   "Domicilio",
+   "Nuevo"
+  ],
+  [
+   "2",
+   "Tarjeta",
+   "Domicilio",
+   "Nuevo"
+  ]
+ ],
+ "pregunta": "¿Cuál caso adicional completa el 100 % de cobertura Each Choice?",
+ "opciones": {
+  "a": "Transferencia, domicilio, cliente frecuente",
+  "b": "Efectivo, tienda, cliente frecuente",
+  "c": "Transferencia, tienda, cliente frecuente",
+  "d": "Transferencia, tienda, cliente nuevo"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Los casos 1 y 2 dejan sin cubrir transferencia, tienda y cliente frecuente. Un solo caso con esos tres valores completa la cobertura.",
+ "distractores": {
+  "a": "Queda sin cubrir la entrega en tienda.",
+  "b": "Queda sin cubrir el pago por transferencia.",
+  "d": "Queda sin cubrir el cliente frecuente."
+ }
+},
+{
+ "id": "C4-007",
+ "cap": 4,
+ "oa": "FL-4.2.2",
+ "k": "K3",
+ "dificultad": 1,
+ "seccion": "4.2.2",
+ "diario": true,
+ "enunciado": "Un crédito se puede pagar en un plazo de 1 a 30 meses, en números enteros. El campo permite escribir otros enteros, que el sistema rechaza.\n¿Qué valores se prueban con el análisis del valor frontera de 2 valores?",
+ "opciones": {
+  "a": "0, 1, 30 y 31",
+  "b": "1, 15 y 30",
+  "c": "1, 2, 29 y 30",
+  "d": "0, 1, 2, 29, 30 y 31"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Con 2 valores se prueba cada valor frontera y su vecino más cercano de la partición adyacente: 1 con 0, y 30 con 31.",
+ "distractores": {
+  "b": "Incluye un valor central, que no es frontera, y omite los vecinos 0 y 31.",
+  "c": "Los vecinos usados están dentro de la misma partición; faltan 0 y 31.",
+  "d": "Es el conjunto del análisis de 3 valores para los límites 1 y 30."
+ }
+},
+{
+ "id": "C4-008",
+ "cap": 4,
+ "oa": "FL-4.2.2",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.2",
+ "enunciado": "Un ascensor permite cargas de 10 a 50 kilos, en números enteros.\n¿Qué valores exige el análisis del valor frontera de 3 valores para los límites 10 y 50 de la partición válida?",
+ "opciones": {
+  "a": "9, 10, 11, 30, 49, 50 y 51",
+  "b": "10, 11, 49 y 50",
+  "c": "9, 10, 50 y 51",
+  "d": "9, 10, 11, 49, 50 y 51"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Con 3 valores se prueba cada valor frontera y sus dos vecinos: 9, 10 y 11 para el límite inferior, y 49, 50 y 51 para el superior.",
+ "distractores": {
+  "a": "Sobra el 30, que no es un valor frontera ni vecino de uno.",
+  "b": "Faltan los vecinos que están fuera de la partición válida: 9 y 51.",
+  "c": "Es el conjunto del análisis de 2 valores."
+ }
+},
+{
+ "id": "C4-009",
+ "cap": 4,
+ "oa": "FL-4.2.2",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "4.2.2",
+ "ordenFijo": true,
+ "enunciado": "El costo de envío depende del peso en gramos enteros: de 1 a 100, tarifa A; de 101 a 500, tarifa B; de 501 a 1 000, tarifa C. La balanza no puede entregar valores fuera de 1 a 1 000. Se probó con 1, 100, 250, 501 y 1 000.\n¿Qué cobertura de valores frontera de 2 valores se alcanzó?",
+ "opciones": {
+  "a": "50 %",
+  "b": "67 %",
+  "c": "80 %",
+  "d": "83 %"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Los valores frontera son 1, 100, 101, 500, 501 y 1 000. Se probaron cuatro: 1, 100, 501 y 1 000. El 250 no es un valor frontera. 4 / 6 ≈ 67 %.",
+ "distractores": {
+  "a": "Se cubrieron cuatro valores frontera, no tres: 1, 100, 501 y 1 000.",
+  "c": "Divide por los valores probados (4 de 5) y no por los valores frontera identificados.",
+  "d": "Cuenta el 250 como si fuera un valor frontera (5 de 6)."
+ }
+},
+{
+ "id": "C4-010",
+ "cap": 4,
+ "oa": "FL-4.2.2",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "4.2.2",
+ "enunciado": "La regla dice: \"Hay descuento si se compran 5 unidades o más\". Por un defecto, el código da el descuento solo si la cantidad es igual a 5.\n¿Qué valor, incluido en el análisis de 3 valores para el límite 5 pero no en el de 2 valores, detecta el defecto?",
+ "opciones": {
+  "a": "4",
+  "b": "6",
+  "c": "5",
+  "d": "7"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Con 2 valores se prueban 4 y 5, y ambos dan el resultado esperado aunque exista el defecto. Con 3 valores se agrega el 6: debería tener descuento y no lo tiene.",
+ "distractores": {
+  "a": "Está en el conjunto de 2 valores y no revela nada: no hay descuento, como se espera.",
+  "c": "Está en el conjunto de 2 valores y da el resultado correcto.",
+  "d": "Revelaría el defecto, pero no es vecino del límite 5, así que la técnica no lo incluye."
+ }
+},
+{
+ "id": "C4-011",
+ "cap": 4,
+ "oa": "FL-4.2.2",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.2",
+ "enunciado": "Una transferencia debe estar entre 10,00 y 2 000,00, ambos incluidos. El monto se maneja con dos decimales y los valores fuera del rango se rechazan.\n¿Qué valores corresponden al análisis del valor frontera de 2 valores?",
+ "opciones": {
+  "a": "9,99; 10,00; 2 000,00 y 2 000,01",
+  "b": "9,99; 10,01; 1 999,99 y 2 000,01",
+  "c": "9,00; 10,00; 2 000,00 y 2 001,00",
+  "d": "10,00; 10,01; 1 999,99 y 2 000,00"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Con dos decimales, el vecino más cercano está a 0,01. Los vecinos en las particiones adyacentes son 9,99 y 2 000,01.",
+ "distractores": {
+  "b": "Omite los propios valores frontera, 10,00 y 2 000,00.",
+  "c": "Usa un paso de 1, pero la precisión es de 0,01; esos no son los vecinos más cercanos.",
+  "d": "Los vecinos están dentro de la partición válida y no en las adyacentes."
+ }
+},
+{
+ "id": "C4-012",
+ "cap": 4,
+ "oa": "FL-4.2.2",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.2",
+ "enunciado": "Un subsidio aplica desde los 65 años cumplidos: hasta los 64 no aplica. La edad se registra en años enteros.\n¿Qué valores se prueban, con el análisis de 3 valores, para los valores frontera 64 y 65?",
+ "opciones": {
+  "a": "64 y 65",
+  "b": "62, 63, 64, 65, 66 y 67",
+  "c": "63, 64, 65 y 66",
+  "d": "64, 65 y 66"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Para 64 se prueban 63, 64 y 65. Para 65, los valores 64, 65 y 66. Sin repetir, quedan 63, 64, 65 y 66.",
+ "distractores": {
+  "a": "Es el análisis de 2 valores para esa frontera.",
+  "b": "El 62 y el 67 no son vecinos inmediatos de los valores frontera.",
+  "d": "Cubre los vecinos de 65, pero falta el 63, vecino de 64."
+ }
+},
+{
+ "id": "C4-013",
+ "cap": 4,
+ "oa": "FL-4.2.3",
+ "k": "K3",
+ "dificultad": 1,
+ "seccion": "4.2.3",
+ "enunciado": "Un sistema decide sobre una solicitud de crédito con esta tabla de decisión:",
+ "tabla": [
+  [
+   "Condición o acción",
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  [
+   "Ingresos verificados",
+   "V",
+   "V",
+   "V",
+   "F"
+  ],
+  [
+   "Historial limpio",
+   "V",
+   "F",
+   "F",
+   "–"
+  ],
+  [
+   "Tiene codeudor",
+   "–",
+   "V",
+   "F",
+   "–"
+  ],
+  [
+   "Aprobar",
+   "X",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Enviar a revisión manual",
+   "",
+   "X",
+   "",
+   ""
+  ],
+  [
+   "Rechazar",
+   "",
+   "",
+   "X",
+   "X"
+  ]
+ ],
+ "pregunta": "Una persona con ingresos verificados y un reporte negativo en su historial presenta un codeudor. ¿Qué resultado se espera?",
+ "opciones": {
+  "a": "Rechazar",
+  "b": "Aprobar",
+  "c": "Enviar a revisión manual",
+  "d": "La tabla no define un resultado"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Ingresos verificados = V, historial limpio = F y codeudor = V corresponden a la regla R2: enviar a revisión manual.",
+ "distractores": {
+  "a": "Se rechaza sin codeudor (R3) o sin ingresos verificados (R4); no es el caso.",
+  "b": "Requiere historial limpio (R1), y esta persona tiene un reporte negativo.",
+  "d": "La combinación sí está definida: es la regla R2."
+ }
+},
+{
+ "id": "C4-014",
+ "cap": 4,
+ "oa": "FL-4.2.3",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.3",
+ "diario": true,
+ "ordenFijo": true,
+ "enunciado": "Un cajero decide si entrega dinero con esta tabla de decisión:",
+ "tabla": [
+  [
+   "Condición o acción",
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  [
+   "Tarjeta vigente",
+   "F",
+   "V",
+   "V",
+   "V"
+  ],
+  [
+   "Clave correcta",
+   "–",
+   "F",
+   "V",
+   "V"
+  ],
+  [
+   "Saldo suficiente",
+   "–",
+   "–",
+   "F",
+   "V"
+  ],
+  [
+   "Entregar dinero",
+   "",
+   "",
+   "",
+   "X"
+  ],
+  [
+   "Mostrar rechazo",
+   "X",
+   "X",
+   "X",
+   ""
+  ]
+ ],
+ "pregunta": "Se ejecutaron tres casos, todos con tarjeta vigente:\n1. Clave correcta y saldo suficiente.\n2. Clave incorrecta y saldo suficiente.\n3. Clave incorrecta y saldo insuficiente.\n¿Qué cobertura de la tabla de decisión se logró?",
+ "opciones": {
+  "a": "25 %",
+  "b": "50 %",
+  "c": "75 %",
+  "d": "100 %"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "El caso 1 ejercita R4. Los casos 2 y 3 ejercitan la misma columna, R2, porque el saldo es irrelevante si la clave es incorrecta. 2 / 4 = 50 %.",
+ "distractores": {
+  "a": "Se ejercitaron dos columnas, R4 y R2, no una.",
+  "c": "Cuenta los casos y no las columnas: los casos 2 y 3 corresponden a la misma regla.",
+  "d": "Faltan las reglas R1 y R3."
+ }
+},
+{
+ "id": "C4-015",
+ "cap": 4,
+ "oa": "FL-4.2.3",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.3",
+ "ordenFijo": true,
+ "enunciado": "El valor de una póliza depende de tres condiciones: si la persona fuma (sí o no), si tiene vehículo (sí o no) y su grupo de edad (joven, adulto o mayor).\n¿Cuántas columnas tiene la tabla de decisión completa, antes de simplificarla?",
+ "opciones": {
+  "a": "6",
+  "b": "7",
+  "c": "8",
+  "d": "12"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La tabla completa cubre todas las combinaciones de las condiciones: 2 × 2 × 3 = 12 columnas.",
+ "distractores": {
+  "a": "Le falta una condición de dos valores: 2 × 3 = 6.",
+  "b": "Suma los valores (2 + 2 + 3) en lugar de multiplicarlos.",
+  "c": "Supone tres condiciones de dos valores (2 × 2 × 2), pero el grupo de edad tiene tres."
+ }
+},
+{
+ "id": "C4-016",
+ "cap": 4,
+ "oa": "FL-4.2.3",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "4.2.3",
+ "ordenFijo": true,
+ "enunciado": "Una tabla de decisión completa usa tres condiciones de verdadero o falso:\nC1: la persona tiene menos de 18 años.\nC2: la persona tiene más de 65 años.\nC3: la persona está afiliada.\n¿Cuántas columnas con combinaciones factibles hay que ejercitar para lograr el 100 % de cobertura?",
+ "opciones": {
+  "a": "4",
+  "b": "6",
+  "c": "7",
+  "d": "8"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "La tabla completa tiene 2 × 2 × 2 = 8 columnas. C1 y C2 no pueden ser verdaderas a la vez, lo que elimina 2 columnas, una por cada valor de C3. Quedan 6 factibles.",
+ "distractores": {
+  "a": "Elimina de más: solo es imposible que C1 y C2 sean verdaderas a la vez.",
+  "c": "La combinación imposible aparece en dos columnas, con C3 verdadera y con C3 falsa.",
+  "d": "Es la tabla completa, que incluye combinaciones que no pueden ocurrir."
+ }
+},
+{
+ "id": "C4-017",
+ "cap": 4,
+ "oa": "FL-4.2.3",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.3",
+ "enunciado": "Una tienda calcula el envío con esta tabla de decisión:",
+ "tabla": [
+  [
+   "Condición o acción",
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  [
+   "Compra mayor a 200",
+   "V",
+   "V",
+   "F",
+   "F"
+  ],
+  [
+   "Destino nacional",
+   "V",
+   "F",
+   "V",
+   "F"
+  ],
+  [
+   "Envío gratis",
+   "X",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Tarifa básica",
+   "",
+   "X",
+   "X",
+   ""
+  ],
+  [
+   "Tarifa internacional",
+   "",
+   "",
+   "",
+   "X"
+  ]
+ ],
+ "pregunta": "Ya se probó una compra de 300 con destino nacional, una de 50 con destino nacional y una de 80 al exterior. ¿Qué caso de prueba falta para el 100 % de cobertura?",
+ "opciones": {
+  "a": "Compra de 250 al exterior; se espera tarifa básica",
+  "b": "Compra de 150 al exterior; se espera tarifa internacional",
+  "c": "Compra de 250 con destino nacional; se espera envío gratis",
+  "d": "Compra de 250 al exterior; se espera tarifa internacional"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Los casos ejecutados cubren R1, R3 y R4. Falta R2: compra mayor a 200 (V) y destino no nacional (F), cuyo resultado es tarifa básica.",
+ "distractores": {
+  "b": "Es R4, que ya se cubrió con la compra de 80 al exterior.",
+  "c": "Es R1, que ya se cubrió con la compra de 300.",
+  "d": "Los datos son de R2, pero el resultado esperado de esa regla es tarifa básica."
+ }
+},
+{
+ "id": "C4-018",
+ "cap": 4,
+ "oa": "FL-4.2.3",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "4.2.3",
+ "enunciado": "Un analista propone esta tabla de decisión para los descuentos. Las reglas se aplican de forma independiente y solo puede darse un descuento por compra:",
+ "tabla": [
+  [
+   "Condición o acción",
+   "R1",
+   "R2",
+   "R3"
+  ],
+  [
+   "Cliente frecuente",
+   "V",
+   "–",
+   "F"
+  ],
+  [
+   "Compra mayor a 100",
+   "–",
+   "V",
+   "F"
+  ],
+  [
+   "Descuento del 10 %",
+   "X",
+   "",
+   ""
+  ],
+  [
+   "Descuento del 5 %",
+   "",
+   "X",
+   ""
+  ],
+  [
+   "Sin descuento",
+   "",
+   "",
+   "X"
+  ]
+ ],
+ "pregunta": "¿Con cuál caso queda en evidencia una contradicción en la tabla?",
+ "opciones": {
+  "a": "Cliente no frecuente con una compra de 150",
+  "b": "Cliente frecuente con una compra de 80",
+  "c": "Cliente no frecuente con una compra de 80",
+  "d": "Cliente frecuente con una compra de 150"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Cliente frecuente = V y compra mayor a 100 = V cumplen R1 y R2 a la vez, y cada regla da un descuento distinto. Las tablas de decisión ayudan a encontrar vacíos y contradicciones como esta.",
+ "distractores": {
+  "a": "Solo cumple R2, así que el resultado es claro: 5 %.",
+  "b": "Solo cumple R1, así que el resultado es claro: 10 %.",
+  "c": "Solo cumple R3, así que no hay descuento ni contradicción."
+ }
+},
+{
+ "id": "C4-019",
+ "cap": 4,
+ "oa": "FL-4.2.4",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.4",
+ "ordenFijo": true,
+ "enunciado": "Una tarjeta pasa por los estados de esta tabla. Una celda con guion es una transición inválida:",
+ "tabla": [
+  [
+   "Estado",
+   "activar",
+   "bloquear",
+   "desbloquear",
+   "cancelar"
+  ],
+  [
+   "Inactiva",
+   "Activa",
+   "–",
+   "–",
+   "–"
+  ],
+  [
+   "Activa",
+   "–",
+   "Bloqueada",
+   "–",
+   "Cancelada"
+  ],
+  [
+   "Bloqueada",
+   "–",
+   "–",
+   "Activa",
+   "Cancelada"
+  ],
+  [
+   "Cancelada",
+   "–",
+   "–",
+   "–",
+   "–"
+  ]
+ ],
+ "pregunta": "Un caso de prueba parte de Inactiva y ejecuta: activar, bloquear, desbloquear, cancelar. ¿Qué cobertura de transiciones válidas logra?",
+ "opciones": {
+  "a": "60 %",
+  "b": "80 %",
+  "c": "100 %",
+  "d": "25 %"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Hay 5 transiciones válidas. El caso ejercita cuatro: Inactiva→Activa, Activa→Bloqueada, Bloqueada→Activa y Activa→Cancelada. Falta Bloqueada→Cancelada. 4 / 5 = 80 %.",
+ "distractores": {
+  "a": "El caso recorre cuatro transiciones válidas distintas, no tres.",
+  "c": "Es la cobertura de estados; falta la transición Bloqueada→Cancelada.",
+  "d": "Divide por las 16 celdas de la tabla, que es la base de la cobertura de todas las transiciones."
+ }
+},
+{
+ "id": "C4-020",
+ "cap": 4,
+ "oa": "FL-4.2.4",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.4",
+ "ordenFijo": true,
+ "enunciado": "Un pedido se comporta según esta tabla de estados. Una celda con guion es una transición inválida:",
+ "tabla": [
+  [
+   "Estado",
+   "pagar",
+   "enviar",
+   "anular"
+  ],
+  [
+   "Creado",
+   "Pagado",
+   "–",
+   "Anulado"
+  ],
+  [
+   "Pagado",
+   "–",
+   "Enviado",
+   "Anulado"
+  ],
+  [
+   "Enviado",
+   "–",
+   "–",
+   "–"
+  ],
+  [
+   "Anulado",
+   "–",
+   "–",
+   "–"
+  ]
+ ],
+ "pregunta": "¿Cuántas transiciones inválidas hay que intentar para lograr el 100 % de cobertura de todas las transiciones?",
+ "opciones": {
+  "a": "4",
+  "b": "6",
+  "c": "8",
+  "d": "12"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La tabla tiene 4 estados × 3 eventos = 12 celdas. Cuatro son transiciones válidas, así que quedan 8 inválidas por intentar.",
+ "distractores": {
+  "a": "Es el número de transiciones válidas.",
+  "b": "Son las celdas vacías de Enviado y Anulado; faltan las de Creado y Pagado.",
+  "d": "Es el total de transiciones, válidas e inválidas."
+ }
+},
+{
+ "id": "C4-021",
+ "cap": 4,
+ "oa": "FL-4.2.4",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "4.2.4",
+ "ordenFijo": true,
+ "enunciado": "Una solicitud empieza siempre en Borrador y termina en Aprobada o Rechazada. Estas son todas sus transiciones válidas:",
+ "tabla": [
+  [
+   "Desde",
+   "Evento",
+   "Hasta"
+  ],
+  [
+   "Borrador",
+   "enviar",
+   "En estudio"
+  ],
+  [
+   "En estudio",
+   "devolver",
+   "Borrador"
+  ],
+  [
+   "En estudio",
+   "aprobar",
+   "Aprobada"
+  ],
+  [
+   "En estudio",
+   "rechazar",
+   "Rechazada"
+  ]
+ ],
+ "pregunta": "Si cada caso de prueba empieza en Borrador y termina en un estado final, ¿cuántos casos se necesitan como mínimo para el 100 % de cobertura de transiciones válidas?",
+ "opciones": {
+  "a": "1",
+  "b": "2",
+  "c": "3",
+  "d": "4"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Se necesita un caso por cada estado final. Por ejemplo: enviar, devolver, enviar, aprobar; y luego enviar, rechazar. Juntos cubren las cuatro transiciones.",
+ "distractores": {
+  "a": "Un caso solo puede terminar en uno de los dos estados finales, así que falta aprobar o rechazar.",
+  "c": "La transición devolver puede incluirse en uno de los dos casos anteriores.",
+  "d": "Supone un caso por transición, pero un mismo caso puede cubrir varias."
+ }
+},
+{
+ "id": "C4-022",
+ "cap": 4,
+ "oa": "FL-4.2.4",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "4.2.4",
+ "enunciado": "Una cuenta espera la clave de acceso y lleva un contador de fallos, que empieza en 0:",
+ "tabla": [
+  [
+   "Desde",
+   "Evento [condición] / acción",
+   "Hasta"
+  ],
+  [
+   "Esperando clave",
+   "clave errada [fallos < 2] / sumar 1 a fallos",
+   "Esperando clave"
+  ],
+  [
+   "Esperando clave",
+   "clave errada [fallos = 2]",
+   "Bloqueada"
+  ],
+  [
+   "Esperando clave",
+   "clave correcta / poner fallos en 0",
+   "En sesión"
+  ],
+  [
+   "En sesión",
+   "cerrar",
+   "Esperando clave"
+  ]
+ ],
+ "pregunta": "La secuencia es: clave errada, clave errada, clave correcta, cerrar, clave errada, clave errada. ¿Cuál es el estado final?",
+ "opciones": {
+  "a": "En sesión, con 0 fallos",
+  "b": "Esperando clave, con 2 fallos",
+  "c": "Esperando clave, con 4 fallos",
+  "d": "Bloqueada, con 2 fallos"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Dos claves erradas dejan el contador en 2. La clave correcta lo pone en 0. Después de cerrar, dos claves erradas lo llevan otra vez a 2, sin cumplir aún la condición de bloqueo en un nuevo intento.",
+ "distractores": {
+  "a": "La sesión se cerró y después hubo dos claves erradas.",
+  "c": "La clave correcta puso el contador en 0, así que no se acumulan cuatro.",
+  "d": "Se bloquea cuando llega una clave errada y el contador ya está en 2; aquí no hubo un tercer intento."
+ }
+},
+{
+ "id": "C4-023",
+ "cap": 4,
+ "oa": "FL-4.2.4",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.4",
+ "enunciado": "Un torniquete arranca en el estado Cerrado y tiene estas transiciones válidas:",
+ "tabla": [
+  [
+   "Desde",
+   "Evento",
+   "Hasta"
+  ],
+  [
+   "Cerrado",
+   "leer tarjeta",
+   "Abierto"
+  ],
+  [
+   "Abierto",
+   "pasar",
+   "Cerrado"
+  ],
+  [
+   "Abierto",
+   "forzar",
+   "En alarma"
+  ],
+  [
+   "En alarma",
+   "reiniciar",
+   "Cerrado"
+  ]
+ ],
+ "pregunta": "¿Cuál secuencia de eventos incluye una transición inválida?",
+ "opciones": {
+  "a": "Leer tarjeta, forzar, reiniciar",
+  "b": "Leer tarjeta, pasar, leer tarjeta, forzar",
+  "c": "Leer tarjeta, pasar, reiniciar",
+  "d": "Leer tarjeta, forzar, reiniciar, leer tarjeta"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Después de leer tarjeta y pasar, el torniquete queda en Cerrado. Desde Cerrado no existe el evento reiniciar: es una transición inválida.",
+ "distractores": {
+  "a": "Recorre Cerrado, Abierto, En alarma y Cerrado; todas son válidas.",
+  "b": "Termina en En alarma con transiciones válidas.",
+  "d": "Tras reiniciar vuelve a Cerrado, donde leer tarjeta es válido."
+ }
+},
+{
+ "id": "C4-024",
+ "cap": 4,
+ "oa": "FL-4.2.4",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.2.4",
+ "enunciado": "Una suscripción empieza en Prueba y tiene estas transiciones válidas:",
+ "tabla": [
+  [
+   "Desde",
+   "Evento",
+   "Hasta"
+  ],
+  [
+   "Prueba",
+   "pagar",
+   "Activa"
+  ],
+  [
+   "Prueba",
+   "vencer",
+   "Vencida"
+  ],
+  [
+   "Activa",
+   "vencer",
+   "Vencida"
+  ],
+  [
+   "Vencida",
+   "pagar",
+   "Activa"
+  ]
+ ],
+ "pregunta": "Un único caso de prueba ejecuta: pagar, vencer. ¿Qué coberturas logra?",
+ "opciones": {
+  "a": "100 % de estados y 50 % de transiciones válidas",
+  "b": "67 % de estados y 50 % de transiciones válidas",
+  "c": "100 % de estados y 100 % de transiciones válidas",
+  "d": "67 % de estados y 100 % de transiciones válidas"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El caso pasa por Prueba, Activa y Vencida: 3 de 3 estados. Ejercita Prueba→Activa y Activa→Vencida: 2 de 4 transiciones válidas. Cubrir todos los estados no asegura cubrir todas las transiciones.",
+ "distractores": {
+  "b": "El estado inicial también cuenta como visitado, así que son 3 de 3.",
+  "c": "Faltan Prueba→Vencida y Vencida→Activa.",
+  "d": "Es imposible: cubrir todas las transiciones válidas asegura cubrir todos los estados."
+ }
+},
+{
+ "id": "C4-025",
+ "cap": 4,
+ "oa": "FL-4.5.3",
+ "k": "K3",
+ "dificultad": 1,
+ "seccion": "4.5.3",
+ "enunciado": "Un equipo aplica ATDD a esta historia: \"Como cliente, quiero programar un pago para no olvidarlo\". Criterio de aceptación: la fecha debe ser posterior a hoy.\n¿Qué caso de prueba debería escribirse primero?",
+ "opciones": {
+  "a": "Programar un pago con una fecha vacía y comprobar el mensaje de error",
+  "b": "Programar un pago para mañana y comprobar que queda programado",
+  "c": "Programar mil pagos a la vez y comprobar el tiempo de respuesta",
+  "d": "Programar un pago para ayer y comprobar que se rechaza"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "En ATDD, los primeros casos suelen ser positivos: confirman el comportamiento correcto sin excepciones ni errores. Después vienen los negativos y las características no funcionales.",
+ "distractores": {
+  "a": "También es un caso negativo.",
+  "c": "Es una prueba no funcional; suele abordarse al final.",
+  "d": "Es un caso negativo; se escribe después de los positivos."
+ }
+},
+{
+ "id": "C4-026",
+ "cap": 4,
+ "oa": "FL-4.5.3",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.5.3",
+ "enunciado": "Historia: \"Como cliente, quiero descargar el recibo de un pago para tener un soporte\".\nCriterios de aceptación:\n1. Se descarga en PDF.\n2. Solo se pueden descargar recibos de pagos aprobados.\n¿Qué caso de prueba va más allá de la historia?",
+ "opciones": {
+  "a": "Descargar el recibo de un pago aprobado y comprobar que es un PDF",
+  "b": "Intentar descargar el recibo de un pago rechazado",
+  "c": "Intentar descargar el recibo de un pago pendiente",
+  "d": "Enviar el recibo por correo a otra persona desde la aplicación"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Los casos de prueba deben cubrir la historia sin ir más allá. Enviar por correo es una función que la historia y sus criterios no mencionan.",
+ "distractores": {
+  "a": "Cubre el criterio 1 y el caso positivo del criterio 2.",
+  "b": "Es el caso negativo del criterio 2.",
+  "c": "También comprueba que solo se descargan recibos de pagos aprobados."
+ }
+},
+{
+ "id": "C4-027",
+ "cap": 4,
+ "oa": "FL-4.5.3",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.5.3",
+ "diario": true,
+ "enunciado": "Historia: \"Como cajera, quiero anular una venta para corregir equivocaciones\".\nCriterios de aceptación:\n1. Solo se anulan ventas del mismo día.\n2. La anulación exige la clave de supervisión.\n3. El inventario se restablece.\nYa hay casos para: anular una venta de hoy con la clave correcta y comprobar el inventario, y anular una venta de hoy con la clave errada. ¿Qué caso falta para cubrir los criterios?",
+ "opciones": {
+  "a": "Anular otra venta de hoy con la clave correcta",
+  "b": "Intentar anular una venta de ayer con la clave correcta",
+  "c": "Intentar anular una venta de ayer con la clave errada",
+  "d": "Anular una venta de hoy y comprobar que se imprime la factura"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "El caso 1 cubre lo positivo de los tres criterios y el caso 2, lo negativo del criterio 2. Falta lo negativo del criterio 1: una venta de otro día, con la clave correcta para que el rechazo se deba solo a la fecha.",
+ "distractores": {
+  "a": "Repite el caso positivo que ya existe.",
+  "c": "Mezcla dos causas de rechazo y no permite saber cuál actuó.",
+  "d": "La impresión no está en los criterios de la historia."
+ }
+},
+{
+ "id": "C4-028",
+ "cap": 4,
+ "oa": "FL-4.5.3",
+ "k": "K3",
+ "dificultad": 3,
+ "seccion": "4.5.3",
+ "enunciado": "Criterio de aceptación: \"La comisión por giro es del 2 % del monto, con un mínimo de 3 000\".\n¿Qué caso de prueba lo ilustra correctamente?",
+ "opciones": {
+  "a": "Dado un giro de 100 000, cuando se liquida, entonces la comisión es de 3 000",
+  "b": "Dado un giro de 200 000, cuando se liquida, entonces la comisión es de 3 000",
+  "c": "Dado un giro de 300 000, cuando se liquida, entonces la comisión es de 9 000",
+  "d": "Dado un giro de 100 000, cuando se liquida, entonces la comisión es de 2 000"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El 2 % de 100 000 es 2 000, menor que el mínimo. Por eso la comisión es de 3 000.",
+ "distractores": {
+  "b": "El 2 % de 200 000 es 4 000, que supera el mínimo; debe cobrarse 4 000.",
+  "c": "El 2 % de 300 000 es 6 000; el mínimo no se suma al porcentaje.",
+  "d": "Aplica el porcentaje, pero ignora el mínimo de 3 000."
+ }
+},
+{
+ "id": "C4-029",
+ "cap": 4,
+ "oa": "FL-4.5.3",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.5.3",
+ "enunciado": "Historia: \"Como usuaria, quiero cambiar mi clave para proteger mi cuenta\". Criterio: la clave nueva tiene entre 8 y 12 caracteres.\nEl equipo propone estos casos, todos con la clave actual correcta:",
+ "tabla": [
+  [
+   "Caso",
+   "Clave nueva",
+   "Resultado esperado"
+  ],
+  [
+   "1",
+   "10 caracteres",
+   "Se acepta"
+  ],
+  [
+   "2",
+   "5 caracteres",
+   "Se rechaza"
+  ],
+  [
+   "3",
+   "9 caracteres",
+   "Se acepta"
+  ],
+  [
+   "4",
+   "15 caracteres",
+   "Se rechaza"
+  ]
+ ],
+ "pregunta": "Según las recomendaciones de ATDD, ¿qué debería ajustarse?",
+ "opciones": {
+  "a": "Agregar un caso sobre recuperar una clave olvidada",
+  "b": "Quitar los casos 2 y 4, porque describen la misma característica",
+  "c": "Quitar el caso 1 o el 3, porque describen la misma característica",
+  "d": "Quitar los casos 2 y 4, porque la historia solo pide aceptar claves válidas"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Dos casos de prueba no deberían describir la misma característica de la historia. Los casos 1 y 3 comprueban lo mismo: se acepta una longitud válida.",
+ "distractores": {
+  "a": "Recuperar la clave va más allá de esta historia.",
+  "b": "Uno comprueba el mínimo y el otro el máximo; son características distintas.",
+  "d": "Después de los casos positivos, el equipo debe incluir pruebas negativas."
+ }
+},
+{
+ "id": "C4-030",
+ "cap": 4,
+ "oa": "FL-4.5.3",
+ "k": "K3",
+ "dificultad": 2,
+ "seccion": "4.5.3",
+ "enunciado": "Un equipo usa ATDD con una historia sobre retiros sin tarjeta. En el taller de especificación notan que el criterio \"el código vence pronto\" no dice cuánto dura el código.\n¿Qué deberían hacer?",
+ "opciones": {
+  "a": "Implementar la historia y tomar como correcta la duración que resulte",
+  "b": "Reportar un fallo del sistema para que desarrollo elija la duración",
+  "c": "Crear los casos con una duración supuesta y corregirlos si alguien reclama",
+  "d": "Aclarar la duración y ajustar el criterio antes de crear los casos de prueba"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "El primer paso de ATDD es el taller de especificación, donde se analizan la historia y sus criterios, y se resuelven ambigüedades, omisiones y defectos. Los casos se crean después, a partir de los criterios.",
+ "distractores": {
+  "a": "En ATDD los casos se crean antes de implementar; el código no define lo esperado.",
+  "b": "Aún no hay sistema en ejecución; es una ambigüedad que se resuelve en el taller.",
+  "c": "Los casos se basan en los criterios; suponer un valor traslada la ambigüedad al desarrollo."
+ }
+},
+{
+ "id": "C4-031",
+ "cap": 4,
+ "oa": "FL-4.1.1",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "4.1.1",
+ "enunciado": "¿Qué caracteriza a las técnicas de prueba de caja negra?",
+ "opciones": {
+  "a": "Se basan en ejecutar el software sin haber diseñado antes las pruebas",
+  "b": "Se basan en el comportamiento especificado, sin mirar la estructura interna",
+  "c": "Se basan en la estructura interna y el procesamiento del objeto de prueba",
+  "d": "Se basan en el conocimiento y la experiencia de quienes prueban"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Las técnicas de caja negra, o basadas en la especificación, analizan el comportamiento especificado del objeto de prueba sin referencia a su estructura interna.",
+ "distractores": {
+  "a": "Las técnicas de caja negra sirven precisamente para diseñar pruebas de forma sistemática.",
+  "c": "Esa es la definición de las técnicas de caja blanca.",
+  "d": "Esa es la definición de las técnicas basadas en la experiencia."
+ }
+},
+{
+ "id": "C4-032",
+ "cap": 4,
+ "oa": "FL-4.1.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.1.1",
+ "enunciado": "Se reescribe por completo el código de un módulo de liquidación, sin cambiar el comportamiento requerido.\n¿Qué pasa con los casos de prueba diseñados con técnicas de caja negra?",
+ "opciones": {
+  "a": "Pierden validez, porque la experiencia adquirida ya no aplica",
+  "b": "Solo sirven si se conserva la misma cobertura de sentencias",
+  "c": "Siguen siendo útiles, porque no dependen de la implementación",
+  "d": "Hay que rediseñarlos todos, porque cambió la estructura interna"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Los casos de caja negra son independientes de cómo está implementado el software. Si el comportamiento requerido no cambia, siguen sirviendo.",
+ "distractores": {
+  "a": "La experiencia es la base de otra categoría de técnicas.",
+  "b": "La cobertura de sentencias es de caja blanca; no determina su utilidad.",
+  "d": "Eso afecta a los casos de caja blanca, que dependen de la estructura."
+ }
+},
+{
+ "id": "C4-033",
+ "cap": 4,
+ "oa": "FL-4.1.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.1.1",
+ "enunciado": "¿Cuándo se pueden crear los casos de prueba con técnicas de caja blanca?",
+ "opciones": {
+  "a": "Apenas se aprueban los criterios de aceptación",
+  "b": "Solo cuando el sistema ya está en producción",
+  "c": "Antes de que existan los requisitos del sistema",
+  "d": "Después de diseñar o implementar el objeto de prueba"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Los casos de caja blanca dependen de cómo está diseñado el software, así que solo pueden crearse después de su diseño o implementación.",
+ "distractores": {
+  "a": "Con los criterios se pueden diseñar pruebas de caja negra, no de caja blanca.",
+  "b": "No hace falta esperar tanto: basta con el diseño o el código.",
+  "c": "Sin diseño ni implementación no hay estructura que analizar."
+ }
+},
+{
+ "id": "C4-034",
+ "cap": 4,
+ "oa": "FL-4.1.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.1.1",
+ "enunciado": "¿Por qué se dice que las técnicas basadas en la experiencia complementan a las de caja negra y caja blanca?",
+ "opciones": {
+  "a": "Porque pueden detectar defectos que las otras pasan por alto",
+  "b": "Porque miden la cobertura del código que las otras técnicas no alcanzan",
+  "c": "Porque dan el mismo resultado sin importar quién ejecute las pruebas",
+  "d": "Porque reemplazan a las otras cuando el equipo tiene suficiente trayectoria"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Las técnicas basadas en la experiencia pueden encontrar defectos que se escapan con las de caja negra y caja blanca. Su eficacia depende mucho de la habilidad de quien prueba.",
+ "distractores": {
+  "b": "La cobertura de código la miden las técnicas de caja blanca.",
+  "c": "Es lo contrario: dependen mucho de la habilidad de cada persona.",
+  "d": "Complementan, no reemplazan."
+ }
+},
+{
+ "id": "C4-035",
+ "cap": 4,
+ "oa": "FL-4.1.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.1.1",
+ "enunciado": "Clasifica estas técnicas:\n1. Prueba de transición de estado\n2. Prueba de rama\n3. Predicción de errores",
+ "opciones": {
+  "a": "1: caja negra; 2: caja blanca; 3: basada en la experiencia",
+  "b": "1: caja negra; 2: basada en la experiencia; 3: caja blanca",
+  "c": "1: caja blanca; 2: caja blanca; 3: basada en la experiencia",
+  "d": "1: basada en la experiencia; 2: caja blanca; 3: caja negra"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "La transición de estado modela el comportamiento especificado (caja negra). La prueba de rama usa la estructura del código (caja blanca). La predicción de errores usa el conocimiento de quien prueba (experiencia).",
+ "distractores": {
+  "b": "La prueba de rama se basa en el código y la predicción de errores, en la experiencia.",
+  "c": "Los estados modelan el comportamiento especificado, no la estructura del código.",
+  "d": "La transición de estado parte de un modelo del comportamiento y la predicción de errores, de la experiencia."
+ }
+},
+{
+ "id": "C4-036",
+ "cap": 4,
+ "oa": "FL-4.1.1",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "4.1.1",
+ "enunciado": "¿Cuáles DOS son técnicas de prueba de caja negra?",
+ "opciones": {
+  "a": "Prueba exploratoria",
+  "b": "Prueba de sentencia",
+  "c": "Prueba basada en listas de comprobación",
+  "d": "Partición de equivalencia",
+  "e": "Prueba de tabla de decisión"
+ },
+ "respuesta": [
+  "d",
+  "e"
+ ],
+ "explicacion": "Las técnicas de caja negra del syllabus son partición de equivalencia, análisis del valor frontera, prueba de tabla de decisión y prueba de transición de estado.",
+ "distractores": {
+  "a": "Es una técnica basada en la experiencia.",
+  "b": "Es de caja blanca: se basa en las sentencias ejecutables del código.",
+  "c": "Es una técnica basada en la experiencia."
+ }
+},
+{
+ "id": "C4-037",
+ "cap": 4,
+ "oa": "FL-4.3.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.3.1",
+ "enunciado": "Un fragmento de código tiene 40 sentencias ejecutables. Los casos de prueba ejecutan 34.\n¿Qué significa este resultado?",
+ "opciones": {
+  "a": "La cobertura de rama es del 85 % y quedan 6 ramas sin ejecutar",
+  "b": "El 85 % del código no tiene defectos y falta revisar el 15 %",
+  "c": "El 85 % de los requisitos está probado y faltan 6 por probar",
+  "d": "La cobertura de sentencia es del 85 % y quedan 6 sentencias sin ejecutar"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La cobertura de sentencia es el número de sentencias ejercitadas dividido por el total de sentencias ejecutables: 34 / 40 = 85 %.",
+ "distractores": {
+  "a": "Se midieron sentencias, no ramas; con estos datos no se conoce la cobertura de rama.",
+  "b": "Ejecutar una sentencia no demuestra que esté libre de defectos.",
+  "c": "La cobertura de sentencia no mide la cobertura de requisitos."
+ }
+},
+{
+ "id": "C4-038",
+ "cap": 4,
+ "oa": "FL-4.3.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.3.1",
+ "enunciado": "Las pruebas alcanzaron el 100 % de cobertura de sentencia y todas pasaron. En producción, un cálculo falla cuando el número de cuotas es cero, por una división por cero.\n¿Cómo se explica?",
+ "opciones": {
+  "a": "El defecto apareció después de la prueba, porque el código se desgasta",
+  "b": "Ejecutar una sentencia no revela los defectos que dependen de los datos",
+  "c": "La cobertura se midió mal, porque el 100 % habría revelado ese defecto",
+  "d": "La división no es una sentencia ejecutable y por eso no se incluyó"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "El 100 % de cobertura de sentencia asegura que cada sentencia se ejecutó al menos una vez, pero no con todos los datos. Una división por cero solo falla si el denominador es cero.",
+ "distractores": {
+  "a": "El código no se desgasta; el defecto ya estaba y no se provocó el fallo.",
+  "c": "La medida puede ser correcta: la cobertura total no detecta todos los defectos.",
+  "d": "Un cálculo sí es una sentencia ejecutable."
+ }
+},
+{
+ "id": "C4-039",
+ "cap": 4,
+ "oa": "FL-4.3.1",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "4.3.1",
+ "enunciado": "¿Cuáles son los elementos de cobertura en la prueba de sentencia?",
+ "opciones": {
+  "a": "Las columnas con combinaciones factibles",
+  "b": "Las transferencias de control entre nodos",
+  "c": "Las sentencias ejecutables del código",
+  "d": "Todas las líneas, incluidos los comentarios"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "En la prueba de sentencia se busca ejercitar las sentencias ejecutables hasta lograr un nivel de cobertura aceptable.",
+ "distractores": {
+  "a": "Son los elementos de cobertura de la prueba de tabla de decisión.",
+  "b": "Son las ramas, elementos de cobertura de la prueba de rama.",
+  "d": "Los comentarios no se ejecutan, así que no se cuentan."
+ }
+},
+{
+ "id": "C4-040",
+ "cap": 4,
+ "oa": "FL-4.3.1",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "4.3.1",
+ "ordenFijo": true,
+ "enunciado": "Observa este pseudocódigo:\n1. leer monto\n2. comisión = 0\n3. si monto > 100 entonces\n4.    comisión = 5\n5. fin si\n6. mostrar comisión\n¿Cuál es el número mínimo de casos de prueba para lograr el 100 % de cobertura de sentencia?",
+ "opciones": {
+  "a": "1",
+  "b": "2",
+  "c": "3",
+  "d": "6"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Un caso con monto mayor a 100, por ejemplo 150, ejecuta todas las sentencias. Eso no cubre la rama en la que la condición es falsa.",
+ "distractores": {
+  "b": "Son los que se necesitan para el 100 % de cobertura de rama: uno con la condición verdadera y otro con la condición falsa.",
+  "c": "No hay tantas decisiones: el código tiene una sola condición.",
+  "d": "Supone un caso por línea, pero un mismo caso ejecuta varias sentencias."
+ }
+},
+{
+ "id": "C4-041",
+ "cap": 4,
+ "oa": "FL-4.3.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.3.2",
+ "enunciado": "¿Qué relación hay entre la cobertura de rama y la cobertura de sentencia?",
+ "opciones": {
+  "a": "El 100 % de cobertura de rama asegura el 100 % de cobertura de sentencia",
+  "b": "El 100 % de cobertura de sentencia asegura el 100 % de cobertura de rama",
+  "c": "Las dos coberturas son siempre iguales para un mismo conjunto de casos",
+  "d": "Las dos coberturas son independientes y ninguna dice nada sobre la otra"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "La cobertura de rama incluye a la de sentencia: todo conjunto de casos que logra el 100 % de rama logra también el 100 % de sentencia, pero no al contrario.",
+ "distractores": {
+  "b": "Se pueden ejecutar todas las sentencias sin recorrer, por ejemplo, la salida falsa de una condición.",
+  "c": "Pueden diferir cuando hay decisiones con salidas sin sentencias.",
+  "d": "Sí están relacionadas: la de rama incluye a la de sentencia."
+ }
+},
+{
+ "id": "C4-042",
+ "cap": 4,
+ "oa": "FL-4.3.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.3.2",
+ "enunciado": "¿Qué es una rama en la prueba de rama?",
+ "opciones": {
+  "a": "Una versión paralela del código en la herramienta de control de versiones",
+  "b": "Una secuencia completa de sentencias desde el inicio hasta el fin del programa",
+  "c": "Una transferencia de control entre dos nodos del grafo de flujo de control",
+  "d": "Una condición simple dentro de una decisión compuesta por varias condiciones"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Una rama es una transferencia de control entre dos nodos del grafo de flujo de control. Puede ser incondicional (código en línea recta) o condicional (la salida de una decisión).",
+ "distractores": {
+  "a": "Es otro uso de la palabra, propio de la gestión de versiones.",
+  "b": "Eso es un camino, que puede incluir muchas ramas.",
+  "d": "Una condición no es una transferencia de control."
+ }
+},
+{
+ "id": "C4-043",
+ "cap": 4,
+ "oa": "FL-4.3.2",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "4.3.2",
+ "ordenFijo": true,
+ "enunciado": "Un componente tiene 8 ramas condicionales y 4 incondicionales. Los casos de prueba ejercitan 6 condicionales y las 4 incondicionales.\n¿Cuál es la cobertura de rama?",
+ "opciones": {
+  "a": "60 %",
+  "b": "75 %",
+  "c": "83 %",
+  "d": "100 %"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La cobertura de rama cuenta todas las ramas, condicionales e incondicionales: (6 + 4) / (8 + 4) = 10 / 12 ≈ 83 %.",
+ "distractores": {
+  "a": "Divide las 6 condicionales ejercitadas por 10, el total de ramas ejercitadas.",
+  "b": "Solo tiene en cuenta las ramas condicionales (6 de 8).",
+  "d": "Quedan dos ramas condicionales sin ejercitar."
+ }
+},
+{
+ "id": "C4-044",
+ "cap": 4,
+ "oa": "FL-4.3.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.3.2",
+ "enunciado": "Un equipo logró el 100 % de cobertura de rama.\n¿Qué puede concluir con seguridad?",
+ "opciones": {
+  "a": "Que ya no quedan defectos en las decisiones del código",
+  "b": "Que el código implementa todos los requisitos especificados",
+  "c": "Que se ejercitaron todos los caminos posibles del código",
+  "d": "Que se ejercitaron todas las salidas de las decisiones del código"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "El 100 % de cobertura de rama significa que se ejercitaron todas las ramas, condicionales e incondicionales. No asegura que se detecten todos los defectos.",
+ "distractores": {
+  "a": "Ejercitar una rama no garantiza detectar los defectos que contiene.",
+  "b": "La cobertura de código no revela requisitos que no se implementaron.",
+  "c": "Un defecto que exige recorrer un camino específico puede pasar inadvertido."
+ }
+},
+{
+ "id": "C4-045",
+ "cap": 4,
+ "oa": "FL-4.3.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.3.3",
+ "enunciado": "¿Cuál es una debilidad de la prueba de caja blanca?",
+ "opciones": {
+  "a": "No puede aplicarse a código que todavía no se puede ejecutar",
+  "b": "Puede no detectar requisitos que no se implementaron",
+  "c": "No permite obtener una medida objetiva de la cobertura del código",
+  "d": "No puede usarse si la especificación está desactualizada o es vaga"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Si el software no implementa un requisito, la prueba de caja blanca puede no detectar ese defecto de omisión, porque analiza lo que el código contiene.",
+ "distractores": {
+  "a": "Puede usarse en prueba estática, por ejemplo en ensayos en papel del código.",
+  "c": "Es una fortaleza suya: da una medida objetiva de cobertura.",
+  "d": "Es otra fortaleza: ayuda a detectar defectos aunque la especificación sea vaga o esté desactualizada."
+ }
+},
+{
+ "id": "C4-046",
+ "cap": 4,
+ "oa": "FL-4.3.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.3.3",
+ "enunciado": "Un equipo solo hace prueba de caja negra y quiere saber qué tanto de su código se ejercita.\n¿Qué aporta la prueba de caja blanca en este caso?",
+ "opciones": {
+  "a": "Un reemplazo de las pruebas basadas en la especificación, porque es más estricta",
+  "b": "Una medida objetiva de cobertura, útil para diseñar pruebas adicionales",
+  "c": "Una validación de que el producto satisface las necesidades de sus usuarios",
+  "d": "Una garantía de que todos los requisitos están implementados en el código"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "La prueba de caja negra por sí sola no mide la cobertura real del código. Las medidas de caja blanca la dan de forma objetiva y permiten agregar pruebas para aumentarla.",
+ "distractores": {
+  "a": "Las dos se complementan; ninguna reemplaza a la otra.",
+  "c": "La validación mira las necesidades de los usuarios, no la cobertura del código.",
+  "d": "La caja blanca puede pasar por alto requisitos no implementados."
+ }
+},
+{
+ "id": "C4-047",
+ "cap": 4,
+ "oa": "FL-4.3.3",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "4.3.3",
+ "enunciado": "¿Cuál es una fortaleza que comparten todas las técnicas de caja blanca?",
+ "opciones": {
+  "a": "Permiten diseñar los casos antes de tener el diseño del software que se va a probar",
+  "b": "Conservan sus casos sin cambios aunque la estructura interna se reescriba",
+  "c": "Consideran toda la implementación, aunque la especificación sea vaga o esté incompleta",
+  "d": "Encuentran con facilidad los requisitos que se dejaron de implementar"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Como tienen en cuenta toda la implementación del software, facilitan la detección de defectos incluso cuando la especificación es vaga, está desactualizada o incompleta.",
+ "distractores": {
+  "a": "Dependen del diseño o de la implementación, así que no pueden diseñarse antes.",
+  "b": "Eso caracteriza a la caja negra; los casos de caja blanca dependen de la estructura.",
+  "d": "Esa es justamente su debilidad: los defectos de omisión."
+ }
+},
+{
+ "id": "C4-048",
+ "cap": 4,
+ "oa": "FL-4.3.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.3.3",
+ "enunciado": "¿Cómo pueden aprovecharse las técnicas de caja blanca en la prueba estática?",
+ "opciones": {
+  "a": "Revisando pseudocódigo o código que aún no está listo para ejecutarse",
+  "b": "Comprobando con usuarios si las historias describen lo que necesitan",
+  "c": "Ejecutando los casos de prueba con una herramienta que registra las ramas",
+  "d": "Midiendo el tiempo de respuesta del código en un entorno representativo"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Las técnicas de caja blanca pueden usarse en la prueba estática, por ejemplo en ensayos en papel, sobre código no ejecutable todavía, pseudocódigo o lógica que pueda modelarse con un grafo de flujo de control.",
+ "distractores": {
+  "b": "Es una revisión de requisitos y no usa la estructura del código.",
+  "c": "Al ejecutar casos deja de ser prueba estática.",
+  "d": "Medir tiempos exige ejecutar, así que es prueba dinámica."
+ }
+},
+{
+ "id": "C4-049",
+ "cap": 4,
+ "oa": "FL-4.4.1",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "4.4.1",
+ "diario": true,
+ "enunciado": "Una probadora sabe que en versiones anteriores fallaban los campos con tildes y los montos en cero. Diseña pruebas específicas para esas situaciones.\n¿Qué técnica usa?",
+ "opciones": {
+  "a": "Prueba de transición de estado",
+  "b": "Partición de equivalencia",
+  "c": "Prueba de sentencia",
+  "d": "Predicción de errores"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La predicción de errores anticipa errores, defectos y fallos a partir del conocimiento de quien prueba: cómo ha funcionado la aplicación, qué errores suelen cometerse y qué ha fallado en aplicaciones similares.",
+ "distractores": {
+  "a": "Modela estados y eventos del sistema.",
+  "b": "Divide los datos en particiones a partir de la especificación, no de fallos anteriores.",
+  "c": "Se basa en la estructura del código."
+ }
+},
+{
+ "id": "C4-050",
+ "cap": 4,
+ "oa": "FL-4.4.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.4.1",
+ "enunciado": "¿En qué consiste un ataque de defecto (fault attack)?",
+ "opciones": {
+  "a": "En intentar entrar al sistema sin autorización para evaluar sus controles de seguridad",
+  "b": "En introducir defectos en el código a propósito para medir cuántos encuentra el equipo",
+  "c": "En ejecutar todas las combinaciones de entradas hasta que el sistema deje de responder",
+  "d": "En partir de una lista de posibles errores, defectos y fallos, y diseñar pruebas para provocarlos"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Los ataques de defecto son una manera metódica de aplicar la predicción de errores: se crea o consigue una lista de posibles errores, defectos y fallos, y se diseñan pruebas que los identifiquen o provoquen.",
+ "distractores": {
+  "a": "Eso describe una prueba de penetración, no esta forma de predicción de errores.",
+  "b": "No consiste en sembrar defectos, sino en buscar los que ya existen.",
+  "c": "Sería prueba exhaustiva, que no es viable salvo en casos triviales."
+ }
+},
+{
+ "id": "C4-051",
+ "cap": 4,
+ "oa": "FL-4.4.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.4.1",
+ "enunciado": "¿Cuáles DOS fuentes sirven para construir la lista de posibles defectos en la predicción de errores?",
+ "opciones": {
+  "a": "Los datos sobre defectos y fallos de versiones anteriores",
+  "b": "El conocimiento general sobre por qué falla el software",
+  "c": "El presupuesto asignado al equipo de prueba",
+  "d": "El calendario de ejecución de las pruebas",
+  "e": "El porcentaje de cobertura de rama de la versión actual"
+ },
+ "respuesta": [
+  "a",
+  "b"
+ ],
+ "explicacion": "Las listas se construyen a partir de la experiencia, los datos sobre defectos y fallos, y el conocimiento común sobre por qué falla el software.",
+ "distractores": {
+  "c": "Es una restricción del proyecto, no una fuente de posibles defectos.",
+  "d": "Ordena las pruebas en el tiempo; no señala posibles defectos.",
+  "e": "Es una medida de caja blanca; no describe errores probables."
+ }
+},
+{
+ "id": "C4-052",
+ "cap": 4,
+ "oa": "FL-4.4.1",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "4.4.1",
+ "enunciado": "Un grupo sin experiencia en el dominio aplica predicción de errores en un sistema de pensiones y encuentra muy pocos defectos. Otro grupo, con años en el tema, encuentra muchos más con la misma técnica.\n¿Qué explica mejor la diferencia?",
+ "opciones": {
+  "a": "El primer grupo debió medir la cobertura de sentencia antes de empezar",
+  "b": "El segundo grupo ejecutó las pruebas en el orden de prioridad correcto",
+  "c": "La técnica depende del conocimiento y la experiencia de quien prueba",
+  "d": "La técnica exige conocer la estructura interna del código que se prueba"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La predicción de errores se apoya en el conocimiento de quien prueba. Como en toda técnica basada en la experiencia, su eficacia depende mucho de la habilidad de la persona.",
+ "distractores": {
+  "a": "La cobertura de sentencia pertenece a la caja blanca.",
+  "b": "El orden no explica la capacidad de anticipar defectos.",
+  "d": "Conocerla puede ayudar, pero no es un requisito de la técnica."
+ }
+},
+{
+ "id": "C4-053",
+ "cap": 4,
+ "oa": "FL-4.4.2",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "4.4.2",
+ "enunciado": "¿Qué caracteriza a la prueba exploratoria?",
+ "opciones": {
+  "a": "Diseñar, ejecutar y evaluar las pruebas al mismo tiempo, mientras se aprende",
+  "b": "Ejecutar un conjunto fijo de casos en el mismo orden en cada versión",
+  "c": "Marcar uno a uno los puntos de una lista preparada con anticipación",
+  "d": "Ejecutar al azar funciones del sistema, sin objetivos ni registro alguno"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "En la prueba exploratoria, las pruebas se diseñan, ejecutan y evalúan de forma simultánea mientras se aprende sobre el objeto de prueba.",
+ "distractores": {
+  "b": "Eso se parece a una regresión con guion.",
+  "c": "Eso es prueba basada en listas de comprobación.",
+  "d": "Tiene objetivos y puede estructurarse con contratos de prueba y sesiones."
+ }
+},
+{
+ "id": "C4-054",
+ "cap": 4,
+ "oa": "FL-4.4.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.4.2",
+ "enunciado": "En la prueba basada en sesiones, ¿para qué sirve el contrato de prueba (test charter)?",
+ "opciones": {
+  "a": "Para formalizar el acuerdo comercial con el cliente",
+  "b": "Para guiar la sesión con sus objetivos de prueba",
+  "c": "Para listar los pasos exactos que deben repetirse",
+  "d": "Para registrar los defectos encontrados en la sesión"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "En la prueba basada en sesiones se explora durante un tiempo definido, con un contrato de prueba que contiene los objetivos y guía el trabajo. Al final suele haber una conversación con las partes interesadas.",
+ "distractores": {
+  "a": "A pesar de su nombre, no es un documento comercial.",
+  "c": "Definiría una prueba con guion; el contrato orienta, no dicta pasos.",
+  "d": "Lo hecho y lo encontrado se anota en las hojas de sesión."
+ }
+},
+{
+ "id": "C4-055",
+ "cap": 4,
+ "oa": "FL-4.4.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.4.2",
+ "enunciado": "¿En cuál situación es más útil la prueba exploratoria?",
+ "opciones": {
+  "a": "Cuando hay pocas especificaciones y mucha presión de tiempo",
+  "b": "Cuando una norma exige demostrar el 100 % de cobertura de rama",
+  "c": "Cuando se exige repetir las pruebas exactamente igual en cada versión",
+  "d": "Cuando el equipo no conoce el dominio y acaba de empezar a probar"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "La prueba exploratoria es útil cuando las especificaciones son escasas o inadecuadas, o cuando hay mucha presión de tiempo. También complementa técnicas más formales.",
+ "distractores": {
+  "b": "Eso requiere prueba de caja blanca con medición de cobertura.",
+  "c": "Para eso convienen casos detallados o automatizados.",
+  "d": "Es más eficaz con experiencia, conocimiento del dominio y habilidades como la curiosidad."
+ }
+},
+{
+ "id": "C4-056",
+ "cap": 4,
+ "oa": "FL-4.4.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.4.2",
+ "enunciado": "Una líder dice que en la prueba exploratoria no se pueden usar técnicas como la partición de equivalencia, porque \"explorar es improvisar\".\n¿Qué afirmación es correcta?",
+ "opciones": {
+  "a": "Tiene razón, porque al combinar técnicas deja de ser una prueba basada en la experiencia",
+  "b": "Puede incorporar otras técnicas, entre ellas la partición de equivalencia",
+  "c": "Tiene razón, porque las técnicas de caja negra exigen casos escritos con anticipación",
+  "d": "Solo puede combinarse con técnicas de caja blanca, porque se explora el código"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "La prueba exploratoria puede incorporar otras técnicas de prueba, por ejemplo la partición de equivalencia.",
+ "distractores": {
+  "a": "Combinar técnicas no cambia su naturaleza.",
+  "c": "Las técnicas de caja negra pueden aplicarse sobre la marcha, durante la sesión.",
+  "d": "No está limitada a la caja blanca ni exige explorar el código."
+ }
+},
+{
+ "id": "C4-057",
+ "cap": 4,
+ "oa": "FL-4.4.3",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "4.4.3",
+ "enunciado": "¿Cuál es el mejor elemento para una lista de comprobación de prueba?",
+ "opciones": {
+  "a": "¿Están disponibles el entorno y los datos de prueba?",
+  "b": "¿La aplicación funciona bien y es fácil de usar?",
+  "c": "¿El código cumple la guía de nombres de variables?",
+  "d": "¿El mensaje de error indica cómo corregir el dato?"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Los elementos suelen redactarse como preguntas y deben poder comprobarse por separado y de forma directa. Este cumple las dos condiciones.",
+ "distractores": {
+  "a": "Es más adecuado como criterio de entrada.",
+  "b": "Es demasiado general y mezcla dos aspectos.",
+  "c": "Puede comprobarse automáticamente con análisis estático, así que no debe estar en la lista."
+ }
+},
+{
+ "id": "C4-058",
+ "cap": 4,
+ "oa": "FL-4.4.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.4.3",
+ "enunciado": "Un equipo usa la misma lista de comprobación desde hace dos años y cada vez encuentra menos defectos con ella.\n¿Qué debería hacer?",
+ "opciones": {
+  "a": "Agregar todos los elementos posibles, sin quitar ninguno",
+  "b": "Conservarla igual para poder comparar los resultados",
+  "c": "Actualizarla con base en el análisis de defectos",
+  "d": "Reemplazarla por los criterios de salida del plan de prueba"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Algunos elementos pierden eficacia porque desarrollo aprende a evitar esos errores. Las listas deben actualizarse con regularidad según el análisis de defectos, sin dejar que crezcan demasiado.",
+ "distractores": {
+  "a": "Hay que evitar que la lista se vuelva demasiado larga.",
+  "b": "Mantenerla sin cambios explica la pérdida de eficacia.",
+  "d": "Los criterios de salida no deben usarse como lista de comprobación."
+ }
+},
+{
+ "id": "C4-059",
+ "cap": 4,
+ "oa": "FL-4.4.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.4.3",
+ "enunciado": "¿Qué efecto tiene usar listas de comprobación de alto nivel, en lugar de casos detallados?",
+ "opciones": {
+  "a": "Más cobertura potencial y también más repetibilidad",
+  "b": "Menos cobertura potencial y también menos repetibilidad",
+  "c": "Más cobertura potencial, pero menos repetibilidad",
+  "d": "Más repetibilidad, pero menos cobertura potencial"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Con listas de alto nivel es probable que haya variación en la ejecución. Eso puede aumentar la cobertura, pero reduce la repetibilidad.",
+ "distractores": {
+  "a": "Gana variedad, pero pierde repetibilidad.",
+  "b": "La variación puede aumentar la cobertura, no reducirla.",
+  "d": "Es al revés: la variación entre personas reduce la repetibilidad."
+ }
+},
+{
+ "id": "C4-060",
+ "cap": 4,
+ "oa": "FL-4.4.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.4.3",
+ "enunciado": "¿Cuál afirmación sobre la prueba basada en listas de comprobación es correcta?",
+ "opciones": {
+  "a": "Debe incluir las comprobaciones que ya hace una herramienta",
+  "b": "Solo es aplicable si existen casos de prueba detallados",
+  "c": "Se deriva de la estructura interna del código fuente",
+  "d": "Puede apoyar pruebas funcionales y no funcionales"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Las listas pueden crearse para distintos tipos de prueba, incluidas las funcionales y las no funcionales, como las heurísticas de usabilidad.",
+ "distractores": {
+  "a": "No debe contener elementos que puedan comprobarse de forma automática.",
+  "b": "Sirve precisamente de guía cuando no hay casos detallados.",
+  "c": "Es una técnica basada en la experiencia, no de caja blanca."
+ }
+},
+{
+ "id": "C4-061",
+ "cap": 4,
+ "oa": "FL-4.5.1",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "4.5.1",
+ "enunciado": "¿Qué representan las \"3 C\" de una historia de usuario?",
+ "opciones": {
+  "a": "Tarjeta, conversación y confirmación",
+  "b": "Cliente, código y calidad",
+  "c": "Contexto, criterio y cobertura",
+  "d": "Colaboración, comunicación y cambio"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Las 3 C son tarjeta (card), el medio que describe la historia; conversación (conversation), que explica cómo se usará el software; y confirmación (confirmation), los criterios de aceptación.",
+ "distractores": {
+  "b": "No corresponden a los tres aspectos de una historia de usuario.",
+  "c": "Son términos conocidos en pruebas, pero no forman las 3 C.",
+  "d": "Describen valores del trabajo en equipo, no los aspectos de una historia."
+ }
+},
+{
+ "id": "C4-062",
+ "cap": 4,
+ "oa": "FL-4.5.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.5.1",
+ "diario": true,
+ "enunciado": "Una historia dice: \"Como cliente, quiero que la aplicación sea agradable\". En la sesión, nadie logra explicar cómo se probaría.\n¿Qué indica esto, según la redacción colaborativa de historias?",
+ "opciones": {
+  "a": "Que es demasiado pequeña y debe unirse con otras historias",
+  "b": "Que puede no ser lo bastante clara o no reflejar algo valioso",
+  "c": "Que solo puede comprobarse con prueba de caja blanca",
+  "d": "Que debe pasar a desarrollo para aclararla cuando exista el código"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Si alguien no sabe cómo probar una historia, puede que no sea lo bastante clara, que no refleje algo valioso para esa persona o que necesite ayuda con la prueba. Una buena historia es comprobable (la T de INVEST).",
+ "distractores": {
+  "a": "Nada indica que el problema sea el tamaño.",
+  "c": "El problema es la falta de claridad, no la técnica.",
+  "d": "La ambigüedad se resuelve antes, en la conversación."
+ }
+},
+{
+ "id": "C4-063",
+ "cap": 4,
+ "oa": "FL-4.5.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.5.1",
+ "enunciado": "¿Qué perspectivas se combinan al redactar historias de usuario de forma colaborativa?",
+ "opciones": {
+  "a": "Gerencia, proveedores y usuarios",
+  "b": "Negocio, desarrollo y prueba",
+  "c": "Desarrollo, arquitectura y seguridad",
+  "d": "Negocio, operaciones y auditoría"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "La colaboración permite al equipo lograr una visión compartida de lo que debe entregarse, teniendo en cuenta tres perspectivas: negocio, desarrollo y prueba.",
+ "distractores": {
+  "a": "No corresponde a las tres perspectivas que se combinan.",
+  "c": "Son miradas técnicas; faltan las de negocio y prueba.",
+  "d": "Pueden participar, pero no son las tres perspectivas de este enfoque."
+ }
+},
+{
+ "id": "C4-064",
+ "cap": 4,
+ "oa": "FL-4.5.2",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "4.5.2",
+ "enunciado": "Un criterio de aceptación dice: \"Dado que tengo una factura vencida, cuando la pago, entonces se cobra el interés por mora\".\n¿Qué formato tiene?",
+ "opciones": {
+  "a": "Formato libre del equipo",
+  "b": "Orientado a reglas",
+  "c": "Orientado a estados",
+  "d": "Orientado a escenarios"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "El formato orientado a escenarios usa Dado/Cuando/Entonces. El orientado a reglas usa, por ejemplo, listas de verificación o tablas de entradas y salidas.",
+ "distractores": {
+  "a": "Es posible usar un formato propio, pero este es el habitual de escenarios.",
+  "b": "Ese formato usa listas de puntos o tablas de entradas y salidas.",
+  "c": "No es uno de los formatos habituales de criterios de aceptación."
+ }
+},
+{
+ "id": "C4-065",
+ "cap": 4,
+ "oa": "FL-4.5.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.5.2",
+ "enunciado": "Un equipo documenta los criterios de aceptación de una historia de envíos con una tabla que relaciona rangos de peso (entrada) con tarifas (salida).\n¿Cómo se clasifica este formato?",
+ "opciones": {
+  "a": "No es un criterio de aceptación, porque no está redactado en texto",
+  "b": "Orientado a escenarios, porque describe qué pasa en cada peso",
+  "c": "Orientado a reglas, porque relaciona entradas con salidas",
+  "d": "Es una tabla de estados, porque pasa de un rango de peso a otro"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El formato orientado a reglas incluye listas de verificación con viñetas y tablas que relacionan entradas con salidas.",
+ "distractores": {
+  "a": "Una tabla es un formato válido, si queda bien definida y sin ambigüedad.",
+  "b": "El formato de escenarios narra situaciones, por ejemplo con Dado/Cuando/Entonces.",
+  "d": "No hay estados ni eventos: son entradas y salidas."
+ }
+},
+{
+ "id": "C4-066",
+ "cap": 4,
+ "oa": "FL-4.5.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "4.5.2",
+ "enunciado": "¿Cuáles DOS usos tienen los criterios de aceptación?",
+ "opciones": {
+  "a": "Asignar las tareas a cada integrante del equipo",
+  "b": "Lograr consenso entre las partes interesadas",
+  "c": "Definir el alcance de la historia de usuario",
+  "d": "Documentar los defectos encontrados al probar",
+  "e": "Medir la cobertura de sentencia del código"
+ },
+ "respuesta": [
+  "b",
+  "c"
+ ],
+ "explicacion": "Los criterios de aceptación definen el alcance, logran consenso, describen escenarios positivos y negativos, sirven de base para la prueba de aceptación y permiten planificar y estimar con precisión.",
+ "distractores": {
+  "a": "La asignación de tareas ocurre en la planificación de la iteración.",
+  "d": "Para eso están los informes de defecto.",
+  "e": "La cobertura de sentencia se mide al ejecutar el código."
+ }
+}
+]
