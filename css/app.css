@@ -103,7 +103,7 @@ select{font:400 1.02rem var(--texto);padding:.65rem;border:1px solid var(--tenue
 .enunciado{font-size:1.12rem;line-height:1.55;overflow-wrap:break-word}.cuantas{color:var(--tenue);margin:.3rem 0 .7rem}.cuantas strong{color:var(--tinta)}
 .opciones{display:grid;gap:.55rem}
 .opcion{display:flex;gap:.7rem;align-items:flex-start;padding:.75rem .8rem;border:1.5px solid var(--linea);border-radius:4px;cursor:pointer;min-height:50px;overflow-wrap:anywhere}
-.opcion:hover{border-color:var(--tenue)}.opcion input{position:absolute;opacity:0;width:1px;height:1px}
+@media(hover:hover){.opcion:hover{border-color:var(--tenue)}}.opcion input{position:absolute;opacity:0;width:1px;height:1px}
 .opcion:has(:focus-visible){outline:3px solid var(--accion-txt);outline-offset:2px}
 .letra{flex:0 0 1.75rem;height:1.75rem;border:1.5px solid var(--tenue);border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.92rem;line-height:1}
 .opcion:has([type=checkbox]) .letra{border-radius:4px}
@@ -154,3 +154,4 @@ dialog{border:0;border-radius:4px;background:var(--hoja);color:var(--tinta);padd
 
 .quieto *,.quieto *::before,.quieto *::after{animation:none!important;transition:none!important}.quieto .petalos,.quieto .facil::before{display:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.petalos,.facil::before{display:none}}
+.op-txt b{color:#FBF7F2;text-shadow:0 1px 0 #3A2A4A,0 2px 6px #3A2A4A99}.explica .enlace{margin-bottom:.6rem}.clave span{display:inline-block;vertical-align:-.1rem}.clave b{font-weight:400;white-space:nowrap;margin-right:.5rem}

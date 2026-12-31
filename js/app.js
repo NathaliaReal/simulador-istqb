@@ -93,6 +93,10 @@ function explicacion(p, orden, sel) {
 <p class="ficha">Syllabus, sección ${esc(p.seccion)} · ${esc(p.oa)}, ${esc(nombreOa(p.oa))} · ${p.k} · Dificultad ${p.dificultad} de 3</p>
 <button class="enlace" data-reportar="${p.id}">Reportar pregunta</button></div>`;
 }
+function resumen(s) {
+  const l = s.split('\n')[0];
+  return l.length <= 120 ? l : `${l.slice(0, 120).replace(/\s+\S*$/, '')}…`;
+}
 async function reportar(id) {
   try { await navigator.clipboard.writeText(id); avisar(`Copiado: ${id}. Pégalo en tu reporte.`); }
   catch { prompt('Copia el identificador de la pregunta:', id); }
@@ -175,7 +179,7 @@ function examen() {
 const mapa = (ex) => `<ol>${ex.ids.map((id, i) => {
   const c = contestada(ex, id), m = ex.marcadas[id];
   return `<li><button data-ir="q:${i}" class="${c ? 'hecha' : ''}${m ? ' ojo' : ''}" ${i === ex.i ? 'aria-current="true"' : ''} aria-label="Pregunta ${i + 1}, ${c ? 'respondida' : 'sin responder'}${m ? ', marcada para revisar' : ''}">${i + 1}</button></li>`;
-}).join('')}</ol><p class="clave"><span class="c1"></span> Respondida <span class="c2"></span> Para revisar <span class="c3"></span> Sin responder</p>`;
+}).join('')}</ol><p class="clave"><b><span class="c1"></span> Respondida</b> <b><span class="c2"></span> Para revisar</b> <b><span class="c3"></span> Sin responder</b></p>`;
 function tic() {
   const ex = E.enCurso;
   if (!ex) return clearInterval(reloj);
@@ -270,7 +274,7 @@ function revision(r, f) {
   const ids = r.ids.filter((id) => porId[id] && (f === 'todas' || (f === 'falladas' ? r.falladas.includes(id) : r.adivinadas[id])));
   $('#revision').innerHTML = ids.length ? ids.map((id) => {
     const p = porId[id], sel = r.resp[id] || [], ok = !r.falladas.includes(id), o = Object.keys(p.opciones);
-    return `<details class="rev"><summary><span class="${ok ? 'v-ok' : 'v-mal'}">${ok ? '✓' : '✕'}</span> ${r.ids.indexOf(id) + 1}. ${esc(p.enunciado.split('\n')[0].slice(0, 110))}${p.enunciado.length > 110 ? '…' : ''}</summary>${sel.length ? '' : '<p class="nota">Sin responder.</p>'}${r.cambios?.[id] ? '<p class="nota">Tenías marcada la correcta y la cambiaste.</p>' : ''}${cuerpo(p, o, sel, { revela: true }).replaceAll('name="op"', `name="op-${id}"`).replaceAll('"enun"', `"enun-${id}"`)}${explicacion(p, o, sel)}</details>`;
+    return `<details class="rev"><summary><span class="${ok ? 'v-ok' : 'v-mal'}">${ok ? '✓' : '✕'}</span> ${r.ids.indexOf(id) + 1}. ${esc(resumen(p.enunciado))}</summary>${sel.length ? '' : '<p class="nota">Sin responder.</p>'}${r.cambios?.[id] ? '<p class="nota">Tenías marcada la correcta y la cambiaste.</p>' : ''}${cuerpo(p, o, sel, { revela: true }).replaceAll('name="op"', `name="op-${id}"`).replaceAll('"enun"', `"enun-${id}"`)}${explicacion(p, o, sel)}</details>`;
   }).join('') : '<p class="nota">Ninguna en este grupo.</p>';
   $$('.filtros button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.ir === `filtro:${f}`));
 }
