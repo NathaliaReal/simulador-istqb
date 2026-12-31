@@ -125,6 +125,7 @@ select{font:400 1.02rem var(--texto);padding:.65rem;border:1px solid var(--tenue
 
 /* Simulacro: sobrio a propósito */
 .ex-n{font-weight:700}.ex-t{font:700 1.3rem var(--texto);font-variant-numeric:tabular-nums;margin-left:auto}.ex-t.poco{color:var(--laca-txt)}
+.examen>*{min-width:0}@media(max-width:480px){.tabla table{font-size:.88rem}.tabla th,.tabla td{padding:.35rem .4rem}}
 .examen{display:grid;gap:1.5rem;max-width:1040px;margin:0 auto}.examen .mapa{display:none}
 @media(min-width:900px){.examen{grid-template-columns:1fr 270px}.examen .mapa{display:block}[data-modo=examen] [data-ir=mapa]{display:none}}
 @media(max-width:480px){body:not([data-modo=examen]) #cabecera{position:static}html{scroll-padding-top:.6rem}.retro{scroll-margin-top:.6rem}[data-modo=examen] #cabecera{gap:.4rem .5rem;padding:.5rem .7rem}[data-modo=examen] #cabecera .btn{padding:.3rem .6rem}.ex-t{font-size:1.15rem}[data-modo=examen] .ex-n{font-size:.92rem;max-width:5.6em;line-height:1.2}[data-modo=normal] #cabecera nav,[data-modo=sesion] #cabecera nav{margin-left:0;width:100%;justify-content:space-between}}

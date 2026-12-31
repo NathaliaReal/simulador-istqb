@@ -108,7 +108,21 @@ test('Vals del minuto termina solo a los 60 segundos', async () => {
 test('ninguna pantalla se desborda a lo ancho en 360 px, en claro y oscuro', async () => {
   for (const colorScheme of ['light', 'dark']) {
     const p = await abrir('', { viewport: { width: 360, height: 740 }, colorScheme });
-    for (const h of ['#inicio', '#simulacro', '#practica', '#errores', '#vals', '#trampas', '#historial', '#ajustes']) { await p.goto(base + h); await p.waitForSelector('main h1'); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), h); }
-    await examen(p); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); await p.context().close();
+    for (const h of ['#inicio', '#simulacro', '#practica', '#errores', '#vals', '#trampas', '#historial', '#ajustes']) { await p.goto(base + h); await p.waitForSelector('main h1'); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= 360), h); }
+    await examen(p); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= 360)); await p.context().close();
   }
+});
+test('las preguntas con tabla caben en el teléfono y "Siguiente" recibe el toque, en simulacro, resultado y práctica', async () => {
+  const con = Object.values(porId).filter((q) => q.tabla).map((q) => q.id), ids = [...con, ...Object.keys(porId).filter((i) => !con.includes(i))].slice(0, 40);
+  const p = await abrir('', { viewport: { width: 360, height: 640 }, isMobile: true, hasTouch: true }); await examen(p);
+  const e = await datos(p); e.enCurso.ids = ids;
+  const q = await p.context().newPage(); await p.close();
+  await q.addInitScript(([k, v]) => { if (!sessionStorage.listo) { sessionStorage.listo = 1; localStorage.setItem(k, v); } }, [CLAVE, JSON.stringify(e)]);
+  await q.goto(`${base}#examen`); await q.waitForSelector('.examen');
+  const cabe = () => q.evaluate(() => document.documentElement.scrollWidth <= 360);
+  for (const id of con) { assert.ok(await cabe(), `simulacro ${id}`); await q.tap('[data-ir=sig]', { timeout: 3000 }); }
+  await q.tap('[data-ir=confirmar]'); await q.tap('[data-ir=entregar]'); await q.waitForSelector('.resultado');
+  await q.evaluate(() => document.querySelectorAll('.rev').forEach((d) => { d.open = true; })); assert.ok(await q.locator('.rev table').count() > 0); assert.ok(await cabe(), 'resultado');
+  await q.goto(`${base}#practica`); await q.selectOption('[name=que]', 'oa:FL-4.2.4'); await q.tap('#f-prac .btn'); await q.waitForSelector('.pregunta table'); assert.ok(await cabe(), 'práctica');
+  await q.context().close();
 });
