@@ -34,7 +34,7 @@ La distribución por capítulo coincide con la de referencia del encargo, así q
 
 ## Otros materiales
 
-- **Música.** Vals en la menor, B. 150, atribuido a Frédéric Chopin (dominio público). El navegador lo toca nota por nota: no hay ninguna grabación. Las notas se tomaron de una partitura de [Mutopia](https://www.mutopiaproject.org/) con dedicación al dominio público.
+- **Música.** Vals op. 64 n.º 1 de Frédéric Chopin (dominio público), compases 1 a 20. El navegador lo sintetiza nota por nota: no hay ninguna grabación. Las notas salen de la edición CC0 de [Mutopia Project](https://www.mutopiaproject.org/).
 - **Letras.** Kaisei Tokumin y Zen Kaku Gothic New, con licencia SIL Open Font License. Las licencias están en [`fuentes/`](fuentes/).
 - **Dibujos y animaciones.** Originales, hechos en SVG y CSS para este proyecto.
 
