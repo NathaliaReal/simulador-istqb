@@ -1,0 +1,441 @@
+{
+ "fuente": "ISTQB Exam Structures & Rules tables v1.21 (9 de noviembre de 2026), hoja CTFL v4.0",
+ "aprobacion": 26,
+ "minutos": [
+  60,
+  75
+ ],
+ "capitulos": [
+  {
+   "id": 1,
+   "nombre": "Fundamentos de la prueba",
+   "preguntas": 8
+  },
+  {
+   "id": 2,
+   "nombre": "Prueba a lo largo del ciclo de vida",
+   "preguntas": 6
+  },
+  {
+   "id": 3,
+   "nombre": "Prueba estática",
+   "preguntas": 4
+  },
+  {
+   "id": 4,
+   "nombre": "Análisis y diseño de prueba",
+   "preguntas": 11
+  },
+  {
+   "id": 5,
+   "nombre": "Gestión de las actividades de prueba",
+   "preguntas": 9
+  },
+  {
+   "id": 6,
+   "nombre": "Herramientas de prueba",
+   "preguntas": 2
+  }
+ ],
+ "grupos": [
+  {
+   "cap": 1,
+   "k": "K1",
+   "n": 1,
+   "oas": [
+    "FL-1.1.1",
+    "FL-1.2.2"
+   ]
+  },
+  {
+   "cap": 1,
+   "k": "K1",
+   "n": 1,
+   "oas": [
+    "FL-1.5.2"
+   ]
+  },
+  {
+   "cap": 1,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-1.1.2",
+    "FL-1.2.1",
+    "FL-1.2.3"
+   ]
+  },
+  {
+   "cap": 1,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-1.3.1"
+   ]
+  },
+  {
+   "cap": 1,
+   "k": "K2",
+   "n": 3,
+   "oas": [
+    "FL-1.4.1",
+    "FL-1.4.2",
+    "FL-1.4.3",
+    "FL-1.4.4",
+    "FL-1.4.5"
+   ]
+  },
+  {
+   "cap": 1,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-1.5.1",
+    "FL-1.5.3"
+   ]
+  },
+  {
+   "cap": 2,
+   "k": "K1",
+   "n": 1,
+   "oas": [
+    "FL-2.1.2"
+   ]
+  },
+  {
+   "cap": 2,
+   "k": "K1",
+   "n": 1,
+   "oas": [
+    "FL-2.1.3"
+   ]
+  },
+  {
+   "cap": 2,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-2.2.1",
+    "FL-2.2.2"
+   ]
+  },
+  {
+   "cap": 2,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-2.2.3",
+    "FL-2.3.1"
+   ]
+  },
+  {
+   "cap": 2,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-2.1.1",
+    "FL-2.1.6"
+   ]
+  },
+  {
+   "cap": 2,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-2.1.4",
+    "FL-2.1.5"
+   ]
+  },
+  {
+   "cap": 3,
+   "k": "K1",
+   "n": 2,
+   "oas": [
+    "FL-3.1.1",
+    "FL-3.2.1",
+    "FL-3.2.3",
+    "FL-3.2.5"
+   ]
+  },
+  {
+   "cap": 3,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-3.1.2",
+    "FL-3.1.3"
+   ]
+  },
+  {
+   "cap": 3,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-3.2.2",
+    "FL-3.2.4"
+   ]
+  },
+  {
+   "cap": 4,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-4.1.1"
+   ]
+  },
+  {
+   "cap": 4,
+   "k": "K2",
+   "n": 2,
+   "oas": [
+    "FL-4.3.1",
+    "FL-4.3.2",
+    "FL-4.3.3"
+   ]
+  },
+  {
+   "cap": 4,
+   "k": "K2",
+   "n": 2,
+   "oas": [
+    "FL-4.4.1",
+    "FL-4.4.2",
+    "FL-4.4.3"
+   ]
+  },
+  {
+   "cap": 4,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-4.5.1",
+    "FL-4.5.2"
+   ]
+  },
+  {
+   "cap": 4,
+   "k": "K3",
+   "n": 5,
+   "oas": [
+    "FL-4.2.1",
+    "FL-4.2.2",
+    "FL-4.2.3",
+    "FL-4.2.4",
+    "FL-4.5.3"
+   ]
+  },
+  {
+   "cap": 5,
+   "k": "K1",
+   "n": 1,
+   "oas": [
+    "FL-5.1.2",
+    "FL-5.1.6",
+    "FL-5.2.1",
+    "FL-5.3.1"
+   ]
+  },
+  {
+   "cap": 5,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-5.1.1",
+    "FL-5.1.3"
+   ]
+  },
+  {
+   "cap": 5,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-5.1.7"
+   ]
+  },
+  {
+   "cap": 5,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-5.2.2",
+    "FL-5.2.3",
+    "FL-5.2.4"
+   ]
+  },
+  {
+   "cap": 5,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-5.3.2",
+    "FL-5.3.3"
+   ]
+  },
+  {
+   "cap": 5,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-5.4.1"
+   ]
+  },
+  {
+   "cap": 5,
+   "k": "K3",
+   "n": 3,
+   "oas": [
+    "FL-5.1.4",
+    "FL-5.1.5",
+    "FL-5.5.1"
+   ]
+  },
+  {
+   "cap": 6,
+   "k": "K2",
+   "n": 1,
+   "oas": [
+    "FL-6.1.1"
+   ]
+  },
+  {
+   "cap": 6,
+   "k": "K1",
+   "n": 1,
+   "oas": [
+    "FL-6.2.1"
+   ]
+  }
+ ],
+ "objetivos": {
+  "FL-1.1.1": "Objetivos de la prueba",
+  "FL-1.1.2": "Prueba y depuración",
+  "FL-1.2.1": "Por qué es necesario probar",
+  "FL-1.2.2": "Prueba y aseguramiento de la calidad",
+  "FL-1.2.3": "Causa raíz, error, defecto y fallo",
+  "FL-1.3.1": "Los siete principios",
+  "FL-1.4.1": "Actividades y tareas de prueba",
+  "FL-1.4.2": "Impacto del contexto en el proceso de prueba",
+  "FL-1.4.3": "Productos de prueba (testware)",
+  "FL-1.4.4": "Valor de la trazabilidad",
+  "FL-1.4.5": "Roles en la prueba",
+  "FL-1.5.1": "Competencias genéricas para probar",
+  "FL-1.5.2": "Enfoque de equipo completo",
+  "FL-1.5.3": "Independencia de la prueba",
+  "FL-2.1.1": "Impacto del ciclo de vida elegido",
+  "FL-2.1.2": "Buenas prácticas en cualquier ciclo de vida",
+  "FL-2.1.3": "Enfoques que empiezan por la prueba",
+  "FL-2.1.4": "DevOps y su efecto en la prueba",
+  "FL-2.1.5": "Desplazamiento a la izquierda",
+  "FL-2.1.6": "Retrospectivas y mejora del proceso",
+  "FL-2.2.1": "Niveles de prueba",
+  "FL-2.2.2": "Tipos de prueba",
+  "FL-2.2.3": "Confirmación y regresión",
+  "FL-2.3.1": "Prueba de mantenimiento",
+  "FL-3.1.1": "Productos que admiten prueba estática",
+  "FL-3.1.2": "Valor de la prueba estática",
+  "FL-3.1.3": "Prueba estática frente a dinámica",
+  "FL-3.2.1": "Retroalimentación temprana y frecuente",
+  "FL-3.2.2": "Actividades del proceso de revisión",
+  "FL-3.2.3": "Roles en las revisiones",
+  "FL-3.2.4": "Tipos de revisión",
+  "FL-3.2.5": "Factores de éxito de las revisiones",
+  "FL-4.1.1": "Caja negra, caja blanca y experiencia",
+  "FL-4.2.1": "Partición de equivalencia",
+  "FL-4.2.2": "Análisis del valor frontera (valores límite)",
+  "FL-4.2.3": "Prueba de tabla de decisión",
+  "FL-4.2.4": "Prueba de transición de estado",
+  "FL-4.3.1": "Prueba y cobertura de sentencia",
+  "FL-4.3.2": "Prueba y cobertura de rama",
+  "FL-4.3.3": "Valor de la prueba de caja blanca",
+  "FL-4.4.1": "Predicción de errores",
+  "FL-4.4.2": "Prueba exploratoria",
+  "FL-4.4.3": "Prueba basada en lista de comprobación",
+  "FL-4.5.1": "Escritura colaborativa de historias de usuario",
+  "FL-4.5.2": "Criterios de aceptación",
+  "FL-4.5.3": "Desarrollo guiado por prueba de aceptación (ATDD)",
+  "FL-5.1.1": "Propósito y contenido del plan de prueba",
+  "FL-5.1.2": "Aporte del probador a la planificación",
+  "FL-5.1.3": "Criterios de entrada y de salida",
+  "FL-5.1.4": "Técnicas de estimación",
+  "FL-5.1.5": "Priorización de casos de prueba",
+  "FL-5.1.6": "Pirámide de prueba",
+  "FL-5.1.7": "Cuadrantes de prueba",
+  "FL-5.2.1": "Nivel de riesgo",
+  "FL-5.2.2": "Riesgo de proyecto y de producto",
+  "FL-5.2.3": "Análisis del riesgo de producto",
+  "FL-5.2.4": "Control del riesgo de producto",
+  "FL-5.3.1": "Métricas de prueba",
+  "FL-5.3.2": "Informes de prueba",
+  "FL-5.3.3": "Comunicación del estado de la prueba",
+  "FL-5.4.1": "Gestión de la configuración",
+  "FL-5.5.1": "Informe de defecto",
+  "FL-6.1.1": "Tipos de herramientas de prueba",
+  "FL-6.2.1": "Beneficios y riesgos de automatizar"
+ },
+ "niveles": {
+  "FL-1.1.1": "K1",
+  "FL-1.1.2": "K2",
+  "FL-1.2.1": "K2",
+  "FL-1.2.2": "K1",
+  "FL-1.2.3": "K2",
+  "FL-1.3.1": "K2",
+  "FL-1.4.1": "K2",
+  "FL-1.4.2": "K2",
+  "FL-1.4.3": "K2",
+  "FL-1.4.4": "K2",
+  "FL-1.4.5": "K2",
+  "FL-1.5.1": "K2",
+  "FL-1.5.2": "K1",
+  "FL-1.5.3": "K2",
+  "FL-2.1.1": "K2",
+  "FL-2.1.2": "K1",
+  "FL-2.1.3": "K1",
+  "FL-2.1.4": "K2",
+  "FL-2.1.5": "K2",
+  "FL-2.1.6": "K2",
+  "FL-2.2.1": "K2",
+  "FL-2.2.2": "K2",
+  "FL-2.2.3": "K2",
+  "FL-2.3.1": "K2",
+  "FL-3.1.1": "K1",
+  "FL-3.1.2": "K2",
+  "FL-3.1.3": "K2",
+  "FL-3.2.1": "K1",
+  "FL-3.2.2": "K2",
+  "FL-3.2.3": "K1",
+  "FL-3.2.4": "K2",
+  "FL-3.2.5": "K1",
+  "FL-4.1.1": "K2",
+  "FL-4.2.1": "K3",
+  "FL-4.2.2": "K3",
+  "FL-4.2.3": "K3",
+  "FL-4.2.4": "K3",
+  "FL-4.3.1": "K2",
+  "FL-4.3.2": "K2",
+  "FL-4.3.3": "K2",
+  "FL-4.4.1": "K2",
+  "FL-4.4.2": "K2",
+  "FL-4.4.3": "K2",
+  "FL-4.5.1": "K2",
+  "FL-4.5.2": "K2",
+  "FL-4.5.3": "K3",
+  "FL-5.1.1": "K2",
+  "FL-5.1.2": "K1",
+  "FL-5.1.3": "K2",
+  "FL-5.1.4": "K3",
+  "FL-5.1.5": "K3",
+  "FL-5.1.6": "K1",
+  "FL-5.1.7": "K2",
+  "FL-5.2.1": "K1",
+  "FL-5.2.2": "K2",
+  "FL-5.2.3": "K2",
+  "FL-5.2.4": "K2",
+  "FL-5.3.1": "K1",
+  "FL-5.3.2": "K2",
+  "FL-5.3.3": "K2",
+  "FL-5.4.1": "K2",
+  "FL-5.5.1": "K3",
+  "FL-6.1.1": "K2",
+  "FL-6.2.1": "K1"
+ }
+}
