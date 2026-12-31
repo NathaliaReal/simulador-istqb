@@ -1,0 +1,1173 @@
+[
+{
+ "id": "C1-001",
+ "cap": 1,
+ "oa": "FL-1.1.1",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "1.1.1",
+ "enunciado": "¿Cuál de los siguientes es un objetivo de prueba habitual?",
+ "opciones": {
+  "a": "Corregir en el código las causas de los fallos que se observaron",
+  "b": "Demostrar que el objeto de prueba quedó libre de defectos antes de liberarlo",
+  "c": "Dar información a las partes interesadas para que tomen decisiones fundamentadas",
+  "d": "Evaluar el desempeño individual de quienes escribieron el código"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Informar a las partes interesadas para que decidan con fundamento es uno de los objetivos habituales de la prueba, junto con provocar fallos, encontrar defectos y reducir el nivel de riesgo.",
+ "distractores": {
+  "a": "Encontrar la causa y corregirla es depuración, una actividad separada de la prueba.",
+  "b": "Probar muestra que hay defectos; no puede demostrar que no queda ninguno.",
+  "d": "La prueba evalúa productos de trabajo, no personas."
+ }
+},
+{
+ "id": "C1-002",
+ "cap": 1,
+ "oa": "FL-1.1.1",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "1.1.1",
+ "trampa": "verval",
+ "enunciado": "Una entidad de recaudo prueba su nuevo portal. Una parte del trabajo comprueba que el portal cumple los requisitos especificados. Otra parte comprueba que satisface las necesidades de sus usuarios en el entorno real de operación.\n¿Cómo se llaman, en ese orden, estas dos comprobaciones?",
+ "opciones": {
+  "a": "Confirmación y regresión",
+  "b": "Verificación y validación",
+  "c": "Validación y verificación",
+  "d": "Prueba estática y prueba dinámica"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Verificar es comprobar que el sistema cumple los requisitos especificados. Validar es comprobar que satisface las necesidades de usuarios y otras partes interesadas en su entorno de operación. La prueba incluye ambas.",
+ "distractores": {
+  "a": "Son pruebas relacionadas con cambios: una comprueba la corrección y la otra busca efectos adversos.",
+  "c": "Los términos están invertidos: la conformidad con lo especificado es verificación.",
+  "d": "Esa diferencia depende de si se ejecuta el software, no de contra qué se compara."
+ }
+},
+{
+ "id": "C1-003",
+ "cap": 1,
+ "oa": "FL-1.1.1",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "1.1.1",
+ "enunciado": "¿Cuáles DOS de los siguientes son objetivos de prueba habituales?",
+ "opciones": {
+  "a": "Eliminar los defectos que provocaron los fallos observados",
+  "b": "Asegurar que el proyecto termine dentro del presupuesto",
+  "c": "Comprobar que el objeto de prueba cumple requisitos legales",
+  "d": "Generar confianza en la calidad del objeto de prueba",
+  "e": "Garantizar que el producto tendrá éxito en el mercado"
+ },
+ "respuesta": [
+  "c",
+  "d"
+ ],
+ "explicacion": "Generar confianza en la calidad y verificar que se cumplen requisitos contractuales, legales y normativos están entre los objetivos de prueba habituales.",
+ "distractores": {
+  "a": "Eliminar defectos corresponde a la depuración.",
+  "b": "Es un objetivo de la gestión del proyecto, no de la prueba.",
+  "e": "Ninguna prueba garantiza el éxito comercial; creerlo se acerca a la falacia de la ausencia de defectos."
+ }
+},
+{
+ "id": "C1-004",
+ "cap": 1,
+ "oa": "FL-1.2.2",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "1.2.2",
+ "enunciado": "¿Cuál afirmación describe correctamente el aseguramiento de la calidad (QA)?",
+ "opciones": {
+  "a": "Es un enfoque preventivo, centrado en implementar y mejorar los procesos",
+  "b": "Es un enfoque correctivo, centrado en encontrar defectos en el producto",
+  "c": "Es una tarea exclusiva del equipo que ejecuta los casos de prueba",
+  "d": "Es otro nombre para la prueba, porque ambas buscan los mismos defectos"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El aseguramiento de la calidad se orienta al proceso y es preventivo: parte de que un buen proceso bien aplicado genera un buen producto.",
+ "distractores": {
+  "b": "Esa descripción corresponde a la prueba, que es una forma de control de calidad.",
+  "c": "El aseguramiento de la calidad es responsabilidad de todas las personas del proyecto.",
+  "d": "Aunque se usen como sinónimos en el día a día, no son lo mismo."
+ }
+},
+{
+ "id": "C1-005",
+ "cap": 1,
+ "oa": "FL-1.2.2",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "1.2.2",
+ "enunciado": "¿Cómo usa el aseguramiento de la calidad los resultados de las pruebas?",
+ "opciones": {
+  "a": "Como base para decidir quién responde por los defectos encontrados",
+  "b": "Como evidencia de que el producto cumple cada uno de sus requisitos",
+  "c": "Como lista de defectos que el equipo debe corregir antes de la liberación",
+  "d": "Como información sobre qué tan bien funcionan los procesos de desarrollo y prueba"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "En la prueba, los resultados sirven para corregir defectos. En el aseguramiento de la calidad, dan retroalimentación sobre el desempeño de los procesos de desarrollo y prueba.",
+ "distractores": {
+  "a": "Buscar culpables no es un uso de los resultados en ninguno de los dos casos.",
+  "b": "Comprobar requisitos es un fin de la prueba, orientada al producto.",
+  "c": "Ese es el uso que les da la prueba, no el aseguramiento de la calidad."
+ }
+},
+{
+ "id": "C1-006",
+ "cap": 1,
+ "oa": "FL-1.2.2",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "1.2.2",
+ "enunciado": "¿Cuál de las siguientes actividades es un ejemplo de control de calidad?",
+ "opciones": {
+  "a": "Probar un componente para detectar defectos",
+  "b": "Capacitar al equipo en el proceso de revisión",
+  "c": "Auditar si se sigue el proceso de desarrollo acordado",
+  "d": "Definir una guía de codificación para todos los equipos"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "La prueba es una de las formas principales de control de calidad: se orienta al producto y es correctiva. Otras formas son los métodos formales, la simulación y la creación de prototipos.",
+ "distractores": {
+  "b": "Fortalece el proceso, así que es una acción preventiva de aseguramiento.",
+  "c": "Evalúa el proceso y no el producto; es aseguramiento de la calidad.",
+  "d": "Mejora el proceso y previene; es aseguramiento de la calidad."
+ }
+},
+{
+ "id": "C1-007",
+ "cap": 1,
+ "oa": "FL-1.5.2",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "1.5.2",
+ "enunciado": "En el enfoque de equipo completo, ¿quién es responsable de la calidad?",
+ "opciones": {
+  "a": "Quienes escriben el código fuente",
+  "b": "Todas las personas del equipo",
+  "c": "Quien lidera la gestión de la prueba",
+  "d": "Quienes tienen el rol de prueba"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "En el enfoque de equipo completo (whole team), todas las personas son responsables de la calidad, sin importar su rol.",
+ "distractores": {
+  "a": "Desarrollo responde por la calidad junto con el resto del equipo, no en exclusiva.",
+  "c": "Gestionar la prueba no equivale a responder por la calidad de todo el producto.",
+  "d": "Los probadores aportan su conocimiento, pero la responsabilidad es compartida."
+ }
+},
+{
+ "id": "C1-008",
+ "cap": 1,
+ "oa": "FL-1.5.2",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "1.5.2",
+ "enunciado": "¿De qué método de desarrollo proviene el enfoque de equipo completo?",
+ "opciones": {
+  "a": "Del Proceso Unificado (UP)",
+  "b": "Del modelo en cascada",
+  "c": "De la programación extrema (XP)",
+  "d": "Del modelo en V"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El enfoque de equipo completo es una práctica que viene de la programación extrema.",
+ "distractores": {
+  "a": "Es un ejemplo de modelo incremental, no el origen del enfoque.",
+  "b": "Es un modelo secuencial; no es el origen de esta práctica.",
+  "d": "Relaciona fases de desarrollo con niveles de prueba, pero no dio origen a esta práctica."
+ }
+},
+{
+ "id": "C1-009",
+ "cap": 1,
+ "oa": "FL-1.5.2",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "1.5.2",
+ "enunciado": "¿Cuál característica corresponde al enfoque de equipo completo?",
+ "opciones": {
+  "a": "Cada integrante realiza solo las tareas propias de su cargo",
+  "b": "El equipo de prueba trabaja aislado para conservar su independencia",
+  "c": "Las pruebas de aceptación las define desarrollo sin participación del negocio",
+  "d": "Cualquier integrante con el conocimiento necesario puede realizar cualquier tarea"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "En este enfoque, cualquier integrante con las habilidades y el conocimiento necesarios puede hacer cualquier tarea, lo que aprovecha las distintas capacidades del equipo.",
+ "distractores": {
+  "a": "Es lo contrario: el enfoque aprovecha las habilidades más allá del cargo.",
+  "b": "El enfoque promueve trabajar juntos, no el aislamiento.",
+  "c": "Los probadores colaboran con el negocio para crear pruebas de aceptación adecuadas."
+ }
+},
+{
+ "id": "C1-010",
+ "cap": 1,
+ "oa": "FL-1.5.2",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "1.5.2",
+ "enunciado": "¿En cuál situación puede NO ser apropiado el enfoque de equipo completo?",
+ "opciones": {
+  "a": "En un sistema de seguridad crítica que exige un alto nivel de independencia de la prueba",
+  "b": "En un equipo cuyos integrantes tienen habilidades y experiencias muy distintas",
+  "c": "En un equipo que comparte un espacio de trabajo virtual en lugar de uno físico",
+  "d": "En un producto cuyas pruebas de aceptación se definen junto con personas del negocio"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Según el contexto, el enfoque puede no ser el adecuado. El ejemplo del syllabus son los sistemas de seguridad crítica, donde puede necesitarse un alto nivel de independencia.",
+ "distractores": {
+  "b": "Esa variedad favorece el enfoque, porque genera sinergia.",
+  "c": "El espacio compartido puede ser físico o virtual; ambos son compatibles con el enfoque.",
+  "d": "Esa colaboración es justamente parte del enfoque."
+ }
+},
+{
+ "id": "C1-011",
+ "cap": 1,
+ "oa": "FL-1.5.2",
+ "k": "K1",
+ "dificultad": 1,
+ "seccion": "1.5.2",
+ "enunciado": "¿Cuál es un beneficio del enfoque de equipo completo?",
+ "opciones": {
+  "a": "Reduce la participación del negocio durante el desarrollo",
+  "b": "Mejora la comunicación y la colaboración dentro del equipo",
+  "c": "Aumenta el grado de independencia de quienes prueban",
+  "d": "Elimina la necesidad de definir una estrategia de prueba"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "El enfoque mejora la dinámica del equipo, la comunicación y la colaboración, y crea sinergia al combinar habilidades.",
+ "distractores": {
+  "a": "Al contrario, se colabora con representantes del negocio.",
+  "c": "Trabajar integrados no aumenta la independencia; en algunos contextos incluso la limita.",
+  "d": "La estrategia sigue existiendo; se acuerda entre probadores y desarrollo."
+ }
+},
+{
+ "id": "C1-012",
+ "cap": 1,
+ "oa": "FL-1.5.2",
+ "k": "K1",
+ "dificultad": 2,
+ "seccion": "1.5.2",
+ "enunciado": "¿Cuáles DOS acciones realiza un probador en el enfoque de equipo completo?",
+ "opciones": {
+  "a": "Ayudar al negocio a crear pruebas de aceptación adecuadas",
+  "b": "Esperar a que el código esté terminado para empezar a participar",
+  "c": "Reservarse el conocimiento de prueba para mantener la objetividad",
+  "d": "Acordar con desarrollo la estrategia de prueba y el enfoque de automatización",
+  "e": "Asumir en solitario la decisión de liberar el producto"
+ },
+ "respuesta": [
+  "a",
+  "d"
+ ],
+ "explicacion": "Los probadores colaboran con el negocio en las pruebas de aceptación y acuerdan con desarrollo la estrategia y la automatización. Así transfieren conocimiento de prueba al equipo.",
+ "distractores": {
+  "b": "La colaboración es continua y empieza antes de que exista el código.",
+  "c": "El enfoque promueve transferir ese conocimiento a los demás.",
+  "e": "La calidad y las decisiones se comparten; no recaen en una sola persona."
+ }
+},
+{
+ "id": "C1-013",
+ "cap": 1,
+ "oa": "FL-1.1.2",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "1.1.2",
+ "diario": true,
+ "enunciado": "Al ejecutar una prueba, un pago por 80 000 queda registrado por 8 000. Alguien del equipo reproduce el fallo, encuentra la línea que descarta un dígito y la corrige.\n¿Cómo se llama lo que hizo esa persona después de recibir el fallo?",
+ "opciones": {
+  "a": "Análisis estático",
+  "b": "Prueba de confirmación",
+  "c": "Depuración",
+  "d": "Prueba de regresión"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La depuración consiste en reproducir el fallo, diagnosticarlo hasta encontrar el defecto y corregirlo. La prueba solo provocó el fallo.",
+ "distractores": {
+  "a": "Evalúa el código sin ejecutarlo; aquí se partió de un fallo en ejecución.",
+  "b": "Se hace después de la corrección, para comprobar que el defecto se resolvió.",
+  "d": "Busca efectos adversos de un cambio en otras partes; tampoco corrige nada."
+ }
+},
+{
+ "id": "C1-014",
+ "cap": 1,
+ "oa": "FL-1.1.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.1.2",
+ "enunciado": "Una revisión detecta que una regla de comisión contradice a otra en la especificación.\n¿Qué diferencia tiene la depuración de este defecto frente a la de un fallo observado en ejecución?",
+ "opciones": {
+  "a": "Necesita ejecutar la aplicación para reproducir la contradicción antes de corregirla",
+  "b": "La hace quien detectó el defecto, porque en la prueba estática no participa el autor",
+  "c": "No existe, porque la depuración solo se aplica a los defectos en el código",
+  "d": "No necesita reproducir ni diagnosticar, porque el defecto ya se encontró de forma directa"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La prueba estática encuentra defectos directamente y no provoca fallos. Por eso la depuración se limita a eliminar el defecto, sin reproducción ni diagnóstico.",
+ "distractores": {
+  "a": "No hay fallo que reproducir: el defecto está en el documento y ya se conoce.",
+  "b": "En las revisiones, el autor es quien corrige el producto de trabajo.",
+  "c": "La depuración también elimina defectos hallados con prueba estática."
+ }
+},
+{
+ "id": "C1-015",
+ "cap": 1,
+ "oa": "FL-1.2.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.2.1",
+ "enunciado": "¿Cómo contribuye la prueba al éxito de un proyecto?",
+ "opciones": {
+  "a": "Asegura que se cumplan los plazos porque reduce el alcance que el proyecto debe entregar",
+  "b": "Aporta una evaluación directa de la calidad que ayuda a decidir si se pasa a la fase siguiente",
+  "c": "Reemplaza la participación de los usuarios porque conoce mejor que ellos sus necesidades",
+  "d": "Mejora de forma directa la calidad del producto porque elimina los defectos que encuentra"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "La prueba permite evaluar de forma directa la calidad del objeto de prueba en distintas fases, y esas medidas ayudan a decidir, por ejemplo, si se libera.",
+ "distractores": {
+  "a": "La prueba no recorta el alcance ni asegura plazos.",
+  "c": "La prueba da una representación indirecta de los usuarios; no sabe más que ellos.",
+  "d": "La contribución es indirecta: los defectos los elimina la depuración, que no es prueba."
+ }
+},
+{
+ "id": "C1-016",
+ "cap": 1,
+ "oa": "FL-1.2.1",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "1.2.1",
+ "enunciado": "Una empresa no puede incluir en el proyecto a un grupo representativo de usuarios porque es costoso y no tienen disponibilidad.\n¿Cómo ayuda la prueba en esta situación?",
+ "opciones": {
+  "a": "Los probadores aplazan la validación hasta que el sistema esté en producción y haya usuarios reales",
+  "b": "Los probadores aprueban el producto en nombre de los usuarios y así reemplazan la prueba de aceptación",
+  "c": "Los probadores procuran que las necesidades de los usuarios se tengan en cuenta durante todo el ciclo de vida",
+  "d": "Los probadores redactan los requisitos, porque son quienes mejor conocen el negocio de los usuarios"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La prueba da a los usuarios una representación indirecta en el proyecto: quienes prueban cuidan que se consideren sus necesidades en todo el ciclo de vida.",
+ "distractores": {
+  "a": "Aplazar la validación contradice la prueba temprana y aumenta el riesgo.",
+  "b": "La representación es indirecta; no sustituye la aceptación por parte de los usuarios.",
+  "d": "Los requisitos no son responsabilidad del rol de prueba, aunque ayude a revisarlos."
+ }
+},
+{
+ "id": "C1-017",
+ "cap": 1,
+ "oa": "FL-1.2.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.2.3",
+ "trampa": "conceptos",
+ "diario": true,
+ "enunciado": "Por cansancio, una analista escribe en la especificación que el cupo diario es de 5 millones, cuando debía ser de 3. El código se implementa así y, en producción, un cliente retira 4 millones sin que el sistema lo impida.\n¿Cuál clasificación es correcta?",
+ "opciones": {
+  "a": "Error: la equivocación de la analista. Defecto: el cupo mal escrito. Fallo: el retiro permitido",
+  "b": "Error: el cupo mal escrito. Defecto: el retiro permitido. Fallo: la equivocación de la analista",
+  "c": "Error: la equivocación de la analista. Defecto: el retiro permitido. Fallo: el cupo mal escrito",
+  "d": "Error: el retiro permitido. Defecto: la equivocación de la analista. Fallo: el cupo mal escrito"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Una persona comete un error, que introduce un defecto en un producto de trabajo (aquí, la especificación y luego el código). Al ejecutarse, el sistema hace algo que no debía: ese es el fallo.",
+ "distractores": {
+  "b": "Los tres están cruzados: el fallo es lo que se observa cuando el sistema se ejecuta.",
+  "c": "El error está bien, pero el defecto está en el producto de trabajo y el fallo en la ejecución.",
+  "d": "El error es humano y el cupo mal escrito es un defecto en un documento."
+ }
+},
+{
+ "id": "C1-018",
+ "cap": 1,
+ "oa": "FL-1.3.1",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "1.3.1",
+ "enunciado": "Un equipo ejecutó 900 casos de prueba y ninguno falló. La gerencia concluye que el producto no tiene defectos.\n¿Cuál principio contradice esa conclusión?",
+ "opciones": {
+  "a": "La prueba depende del contexto",
+  "b": "Los defectos se agrupan",
+  "c": "Las pruebas se desgastan",
+  "d": "La prueba muestra la presencia de defectos, no su ausencia"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Aunque no se encuentren defectos, la prueba no puede demostrar que el objeto de prueba es correcto. Solo reduce la probabilidad de que queden defectos sin descubrir.",
+ "distractores": {
+  "a": "Dice que no hay un enfoque único; no trata de lo que se puede concluir de los resultados.",
+  "b": "Habla de la concentración de defectos en pocos componentes.",
+  "c": "Se refiere a repetir las mismas pruebas, algo que el enunciado no menciona."
+ }
+},
+{
+ "id": "C1-019",
+ "cap": 1,
+ "oa": "FL-1.3.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.3.1",
+ "diario": true,
+ "enunciado": "El mismo juego de pruebas manuales se repite sin cambios desde hace diez versiones. Antes encontraba varios defectos nuevos por ciclo y ahora no encuentra ninguno, aunque los usuarios siguen reportando fallos.\n¿Qué recomienda el principio que explica esta situación?",
+ "opciones": {
+  "a": "Modificar las pruebas y los datos existentes, y escribir pruebas nuevas",
+  "b": "Suspender la prueba, porque el producto ya alcanzó la calidad esperada",
+  "c": "Ejecutar el mismo juego con más frecuencia para aumentar la cobertura",
+  "d": "Probar todas las combinaciones de entradas posibles en la versión siguiente"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El principio es \"las pruebas se desgastan\": repetidas muchas veces, pierden eficacia para detectar defectos nuevos. Se compensa modificando pruebas y datos y agregando pruebas.",
+ "distractores": {
+  "b": "Los usuarios siguen reportando fallos; no encontrar defectos no prueba su ausencia.",
+  "c": "Repetir lo mismo no aumenta la cobertura ni recupera la eficacia.",
+  "d": "La prueba exhaustiva es imposible, salvo en casos triviales."
+ }
+},
+{
+ "id": "C1-020",
+ "cap": 1,
+ "oa": "FL-1.3.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.3.1",
+ "enunciado": "En la última versión, 2 de los 25 módulos concentraron el 70 % de los defectos.\n¿Cómo debería usarse este dato, según los principios de la prueba?",
+ "opciones": {
+  "a": "Como señal de que las pruebas de esos dos módulos se desgastaron y hay que retirarlas",
+  "b": "Como insumo de la prueba basada en riesgos, para dar más esfuerzo a esos módulos",
+  "c": "Como prueba de que los otros 23 módulos no tienen defectos y pueden omitirse",
+  "d": "Como razón para probar de forma exhaustiva únicamente esos dos módulos"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Los defectos se agrupan (principio de Pareto). Las agrupaciones previstas y las observadas son una entrada importante para la prueba basada en riesgos.",
+ "distractores": {
+  "a": "Las pruebas desgastadas encuentran menos defectos, no más.",
+  "c": "Que haya menos defectos no significa que no existan; no se puede demostrar su ausencia.",
+  "d": "La prueba exhaustiva tampoco es viable en dos módulos no triviales."
+ }
+},
+{
+ "id": "C1-021",
+ "cap": 1,
+ "oa": "FL-1.3.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.3.1",
+ "trampa": "verval",
+ "enunciado": "Una billetera digital cumple todos los requisitos especificados y se corrigieron todos los defectos encontrados. Tras el lanzamiento, casi nadie la usa porque no resuelve lo que los clientes necesitaban.\n¿Cuál principio ilustra este caso?",
+ "opciones": {
+  "a": "La prueba muestra la presencia de defectos, no su ausencia",
+  "b": "La prueba temprana ahorra tiempo y dinero",
+  "c": "La prueba exhaustiva es imposible",
+  "d": "La falacia de la ausencia de defectos"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Verificar los requisitos y corregir defectos no asegura el éxito: el sistema puede no satisfacer las necesidades de los usuarios. Además de verificar, hay que validar.",
+ "distractores": {
+  "a": "El caso no trata de defectos ocultos, sino de necesidades no satisfechas.",
+  "b": "Habla del costo de corregir tarde; no explica un producto correcto que nadie necesita.",
+  "c": "El problema no fue la cantidad de combinaciones probadas, sino construir algo que no se necesitaba."
+ }
+},
+{
+ "id": "C1-022",
+ "cap": 1,
+ "oa": "FL-1.3.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.3.1",
+ "enunciado": "¿Cuál situación aplica mejor el principio \"la prueba temprana ahorra tiempo y dinero\"?",
+ "opciones": {
+  "a": "Ejecutar primero los casos de prueba más cortos para terminar antes el ciclo de prueba",
+  "b": "Automatizar la prueba de sistema cuando el producto ya está estable en producción",
+  "c": "Revisar los requisitos en borrador para que sus defectos no pasen al diseño ni al código",
+  "d": "Reducir la cantidad de pruebas al inicio para concentrar el esfuerzo antes de liberar"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Los defectos eliminados temprano no provocan defectos en los productos de trabajo derivados. Para lograrlo, la prueba estática y la dinámica empiezan lo antes posible.",
+ "distractores": {
+  "a": "Ordenar por duración no adelanta la detección de defectos en el ciclo de vida.",
+  "b": "En producción ya es tarde; no se trata de prueba temprana.",
+  "d": "Es lo opuesto: concentra la detección al final, cuando corregir cuesta más."
+ }
+},
+{
+ "id": "C1-023",
+ "cap": 1,
+ "oa": "FL-1.3.1",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "1.3.1",
+ "enunciado": "Un equipo aplica en un juego casual el mismo enfoque de prueba, con la misma documentación y la misma cobertura, que usó en el control de un equipo médico. El trabajo resulta lento y costoso, sin beneficio visible.\n¿Qué principio se pasó por alto?",
+ "opciones": {
+  "a": "Los defectos se agrupan",
+  "b": "La prueba depende del contexto",
+  "c": "Las pruebas se desgastan",
+  "d": "La prueba exhaustiva es imposible"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "No hay un único enfoque de prueba aplicable a todo. El riesgo, el dominio y las restricciones hacen que se pruebe distinto en contextos distintos.",
+ "distractores": {
+  "a": "No hay información sobre cómo se distribuyen los defectos entre componentes.",
+  "c": "No se habla de pruebas repetidas que dejan de encontrar defectos.",
+  "d": "Nadie intentó probarlo todo; se copió un enfoque ajeno al contexto."
+ }
+},
+{
+ "id": "C1-024",
+ "cap": 1,
+ "oa": "FL-1.4.1",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "1.4.1",
+ "enunciado": "¿Cuál actividad del proceso de prueba responde a la pregunta \"¿qué probar?\"?",
+ "opciones": {
+  "a": "Implementación de la prueba",
+  "b": "Planificación de la prueba",
+  "c": "Diseño de la prueba",
+  "d": "Análisis de la prueba"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "El análisis estudia la base de prueba para identificar características comprobables y definir condiciones de prueba. Responde \"¿qué probar?\" en términos de criterios de cobertura medibles.",
+ "distractores": {
+  "a": "Crea o adquiere lo necesario para ejecutar, como datos y procedimientos.",
+  "b": "Define los objetivos y el enfoque de prueba, no las condiciones concretas.",
+  "c": "Responde \"¿cómo probar?\": convierte las condiciones en casos de prueba."
+ }
+},
+{
+ "id": "C1-025",
+ "cap": 1,
+ "oa": "FL-1.4.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.1",
+ "enunciado": "Una probadora organiza casos de prueba en procedimientos, arma juegos de pruebas, prepara los datos y comprueba que el entorno quedó bien configurado.\n¿En cuál actividad del proceso de prueba está?",
+ "opciones": {
+  "a": "Ejecución de la prueba",
+  "b": "Análisis de la prueba",
+  "c": "Implementación de la prueba",
+  "d": "Diseño de la prueba"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Implementar es crear o adquirir los productos de prueba necesarios para ejecutar: procedimientos, juegos, guiones, datos y un entorno construido y verificado.",
+ "distractores": {
+  "a": "Todavía no se ejecuta ninguna prueba ni se comparan resultados.",
+  "b": "El análisis identifica condiciones de prueba a partir de la base de prueba.",
+  "d": "En el diseño se definen los requisitos de datos y entorno; aquí ya se están construyendo."
+ }
+},
+{
+ "id": "C1-026",
+ "cap": 1,
+ "oa": "FL-1.4.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.1",
+ "enunciado": "¿Cuáles DOS tareas pertenecen a la compleción de la prueba?",
+ "opciones": {
+  "a": "Comparar los resultados reales con los resultados esperados",
+  "b": "Priorizar las condiciones de prueba según el nivel de riesgo",
+  "c": "Comparar el avance real de las actividades con el plan",
+  "d": "Crear solicitudes de cambio para los defectos que quedaron sin resolver",
+  "e": "Archivar o entregar los productos de prueba que puedan servir más adelante"
+ },
+ "respuesta": [
+  "d",
+  "e"
+ ],
+ "explicacion": "Al completar la prueba se crean solicitudes de cambio o elementos de la lista de trabajo para defectos sin resolver, se archivan o entregan productos de prueba útiles, se cierra el entorno y se registran lecciones aprendidas.",
+ "distractores": {
+  "a": "Es una tarea de la ejecución de la prueba.",
+  "b": "Se hace durante el análisis de la prueba.",
+  "c": "Es monitorización de la prueba, que ocurre durante todo el proceso."
+ }
+},
+{
+ "id": "C1-027",
+ "cap": 1,
+ "oa": "FL-1.4.1",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "1.4.1",
+ "enunciado": "Durante el ciclo, una líder nota que la ejecución va 30 % por debajo de lo previsto y asigna dos personas más para cumplir los objetivos de prueba.\n¿Qué actividades del proceso de prueba realizó?",
+ "opciones": {
+  "a": "Primero monitorización y después control de la prueba",
+  "b": "Primero planificación y después ejecución de la prueba",
+  "c": "Primero control y después monitorización de la prueba",
+  "d": "Primero análisis y después diseño de la prueba"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Comparar el avance real con el plan es monitorización. Tomar las acciones necesarias para cumplir los objetivos, como agregar recursos, es control.",
+ "distractores": {
+  "b": "No definió objetivos ni ejecutó pruebas; reaccionó a una desviación.",
+  "c": "El orden es inverso: primero observa la desviación y luego actúa.",
+  "d": "Esas actividades producen condiciones y casos de prueba, no medidas correctivas."
+ }
+},
+{
+ "id": "C1-028",
+ "cap": 1,
+ "oa": "FL-1.4.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.2",
+ "enunciado": "¿Cuál es un factor de contexto relacionado con el dominio de negocio que influye en el proceso de prueba?",
+ "opciones": {
+  "a": "El presupuesto disponible para el proyecto",
+  "b": "La normativa que debe cumplir el producto",
+  "c": "La experiencia de quienes integran el equipo",
+  "d": "La arquitectura técnica del producto"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Los factores del dominio de negocio incluyen la criticidad del objeto de prueba, los riesgos identificados, las necesidades del mercado y las normas legales específicas.",
+ "distractores": {
+  "a": "Es una restricción del proyecto.",
+  "c": "Es un factor relativo a los integrantes del equipo.",
+  "d": "Es un factor técnico."
+ }
+},
+{
+ "id": "C1-029",
+ "cap": 1,
+ "oa": "FL-1.4.2",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.2",
+ "enunciado": "Dos empresas prueban aplicaciones de transferencias. Una está sujeta a auditorías regulatorias estrictas y la otra lanza un piloto interno para 20 personas.\n¿Cuál consecuencia sobre la prueba es la más razonable?",
+ "opciones": {
+  "a": "La segunda puede omitir la prueba, porque las personas usuarias son internas",
+  "b": "La primera debería automatizar todas sus pruebas, porque lo exige cualquier auditoría",
+  "c": "La primera necesitará productos de prueba más detallados y quizás mayor cobertura",
+  "d": "Ambas deberían usar la misma estrategia, porque el tipo de aplicación es el mismo"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El contexto influye en la estrategia, las técnicas, la automatización, la cobertura requerida, el nivel de detalle de los productos de prueba y los informes.",
+ "distractores": {
+  "a": "El contexto cambia la manera de probar, no elimina la necesidad de hacerlo.",
+  "b": "El grado de automatización depende de varios factores; una auditoría no lo impone por sí misma.",
+  "d": "El tipo de aplicación es solo un factor; la regulación y la criticidad también pesan."
+ }
+},
+{
+ "id": "C1-030",
+ "cap": 1,
+ "oa": "FL-1.4.2",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "1.4.2",
+ "enunciado": "El patrocinador de un proyecto no responde consultas, el equipo no domina la herramienta de automatización y la fecha de entrega está fijada por contrato.\n¿A qué categorías de factores de contexto corresponden, en ese orden?",
+ "opciones": {
+  "a": "Dominio de negocio, integrantes del equipo y ciclo de vida de desarrollo",
+  "b": "Partes interesadas, factores técnicos y factores organizativos",
+  "c": "Factores organizativos, herramientas y dominio de negocio",
+  "d": "Partes interesadas, integrantes del equipo y restricciones del proyecto"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "La disposición a cooperar es un factor de las partes interesadas. Las habilidades y necesidades de formación son de los integrantes del equipo. El tiempo es una restricción del proyecto.",
+ "distractores": {
+  "a": "La cooperación del patrocinador no es del dominio y la fecha contractual no es del ciclo de vida.",
+  "b": "Los factores técnicos son el tipo de software o su arquitectura, no las habilidades de las personas.",
+  "c": "La falta de habilidad es del equipo, no de la herramienta, y un plazo es una restricción del proyecto."
+ }
+},
+{
+ "id": "C1-031",
+ "cap": 1,
+ "oa": "FL-1.4.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.3",
+ "enunciado": "¿Cuál es un producto de trabajo del diseño de la prueba?",
+ "opciones": {
+  "a": "Los requisitos del entorno de prueba",
+  "b": "El calendario de ejecución de la prueba",
+  "c": "Las bitácoras de prueba",
+  "d": "El registro de riesgos"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El diseño produce casos de prueba, contratos de prueba, elementos de cobertura y los requisitos de datos y de entorno. El entorno en sí se construye en la implementación.",
+ "distractores": {
+  "b": "Es un producto de la implementación de la prueba.",
+  "c": "Se generan durante la ejecución.",
+  "d": "Es un producto de la planificación de la prueba."
+ }
+},
+{
+ "id": "C1-032",
+ "cap": 1,
+ "oa": "FL-1.4.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.3",
+ "enunciado": "Relaciona cada producto de prueba con la actividad que lo genera:\n1. Informe de avance de la prueba\n2. Datos de prueba\n3. Condiciones de prueba\n4. Lecciones aprendidas documentadas",
+ "opciones": {
+  "a": "1: monitorización y control; 2: diseño; 3: planificación; 4: compleción",
+  "b": "1: ejecución; 2: implementación; 3: diseño; 4: compleción",
+  "c": "1: monitorización y control; 2: implementación; 3: análisis; 4: compleción",
+  "d": "1: compleción; 2: diseño; 3: análisis; 4: monitorización y control"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Los informes de avance salen de la monitorización y el control. Los datos de prueba, de la implementación. Las condiciones de prueba, del análisis. Las lecciones aprendidas, de la compleción.",
+ "distractores": {
+  "a": "Los datos se crean en la implementación y las condiciones en el análisis.",
+  "b": "El informe de avance no sale de la ejecución y las condiciones son previas al diseño.",
+  "d": "El informe de avance se emite durante la prueba. En el diseño se definen los requisitos de datos, no los datos."
+ }
+},
+{
+ "id": "C1-033",
+ "cap": 1,
+ "oa": "FL-1.4.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.3",
+ "enunciado": "Para probar un módulo de pagos sin el servicio del banco, el equipo construye un simulador que responde como ese servicio.\n¿De qué actividad del proceso de prueba es producto el simulador?",
+ "opciones": {
+  "a": "De la planificación de la prueba",
+  "b": "De la implementación de la prueba",
+  "c": "De la ejecución de la prueba",
+  "d": "Del diseño de la prueba"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Los elementos del entorno de prueba, como stubs, controladores, simuladores y virtualizaciones de servicios, son productos de la implementación.",
+ "distractores": {
+  "a": "La planificación produce el plan, el calendario y los criterios de entrada y salida.",
+  "c": "La ejecución usa el simulador y produce bitácoras e informes de defecto.",
+  "d": "El diseño define qué entorno se necesita; construirlo es implementación."
+ }
+},
+{
+ "id": "C1-034",
+ "cap": 1,
+ "oa": "FL-1.4.3",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "1.4.3",
+ "enunciado": "¿Cuáles DOS productos de prueba se generan durante la ejecución?",
+ "opciones": {
+  "a": "Las bitácoras de prueba",
+  "b": "Los contratos de prueba",
+  "c": "Los informes de defecto sobre fallos observados",
+  "d": "El informe de compleción de la prueba",
+  "e": "Los juegos de pruebas"
+ },
+ "respuesta": [
+  "a",
+  "c"
+ ],
+ "explicacion": "La ejecución genera bitácoras de prueba e informes de defecto. Los defectos de la base de prueba pueden reportarse antes, durante el análisis.",
+ "distractores": {
+  "b": "Se crean durante el diseño de la prueba.",
+  "d": "Se genera en la compleción de la prueba.",
+  "e": "Se arman en la implementación, antes de ejecutar."
+ }
+},
+{
+ "id": "C1-035",
+ "cap": 1,
+ "oa": "FL-1.4.4",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "1.4.4",
+ "diario": true,
+ "enunciado": "El negocio cambia la regla de reversos y el equipo quiere saber rápidamente qué casos de prueba debe actualizar.\n¿Qué le ayuda más?",
+ "opciones": {
+  "a": "La trazabilidad entre los requisitos y los casos de prueba",
+  "b": "El informe de compleción de la versión anterior",
+  "c": "El promedio de defectos encontrados por cada caso de prueba",
+  "d": "La lista de casos de prueba ordenada por fecha de creación"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Una buena trazabilidad entre la base de prueba y los productos de prueba permite determinar el impacto de los cambios.",
+ "distractores": {
+  "b": "Resume la prueba pasada; no permite ubicar los casos afectados.",
+  "c": "Es una métrica; no dice qué casos dependen de la regla de reversos.",
+  "d": "La fecha no relaciona los casos con los requisitos."
+ }
+},
+{
+ "id": "C1-036",
+ "cap": 1,
+ "oa": "FL-1.4.4",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.4",
+ "enunciado": "¿Para qué sirve la trazabilidad entre los resultados de prueba y los riesgos?",
+ "opciones": {
+  "a": "Para identificar a la persona que introdujo cada uno de los defectos",
+  "b": "Para comprobar que cada requisito tiene al menos un caso de prueba",
+  "c": "Para calcular cuánto esfuerzo de prueba requerirá la versión siguiente",
+  "d": "Para evaluar el nivel de riesgo residual del objeto de prueba"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Relacionar resultados con riesgos permite evaluar qué riesgo residual queda. Relacionar casos con requisitos permite comprobar la cobertura de requisitos.",
+ "distractores": {
+  "a": "La trazabilidad no busca asignar culpas.",
+  "b": "Para eso se necesita la trazabilidad entre casos de prueba y requisitos.",
+  "c": "La estimación usa técnicas propias; esta relación no la calcula."
+ }
+},
+{
+ "id": "C1-037",
+ "cap": 1,
+ "oa": "FL-1.4.4",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.4",
+ "enunciado": "Un equipo mantiene trazabilidad entre requisitos, casos de prueba, resultados y defectos.\n¿Cuál NO es un beneficio que se pueda esperar de esa trazabilidad?",
+ "opciones": {
+  "a": "Que los informes de prueba sean más fáciles de entender al incluir el estado de los requisitos",
+  "b": "Que los casos de prueba dejen de necesitar mantenimiento cuando cambian los requisitos",
+  "c": "Que sea más sencillo atender una auditoría sobre lo que se probó y con qué resultado",
+  "d": "Que se pueda evaluar en qué medida los casos de prueba cubren los requisitos"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "La trazabilidad ayuda a ubicar los casos afectados por un cambio, pero alguien debe actualizarlos. Los demás son beneficios reales.",
+ "distractores": {
+  "a": "Sí es un beneficio: los informes muestran el estado de los elementos de la base de prueba.",
+  "c": "Sí es un beneficio: la trazabilidad facilita las auditorías.",
+  "d": "Sí es un beneficio: apoya la evaluación de la cobertura."
+ }
+},
+{
+ "id": "C1-038",
+ "cap": 1,
+ "oa": "FL-1.4.5",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "1.4.5",
+ "enunciado": "¿En cuáles actividades se centra principalmente el rol de gestión de la prueba?",
+ "opciones": {
+  "a": "Planificación, monitorización, control y compleción de la prueba",
+  "b": "Planificación, análisis, diseño y ejecución de la prueba",
+  "c": "Análisis, diseño, implementación y ejecución de la prueba",
+  "d": "Diseño, control, implementación y compleción de la prueba"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "El rol de gestión tiene la responsabilidad general del proceso, del equipo y del liderazgo de la prueba. Se centra en planificación, monitorización, control y compleción.",
+ "distractores": {
+  "b": "Mezcla actividades de los dos roles y omite monitorización, control y compleción.",
+  "c": "Son las actividades en las que se centra el rol de prueba.",
+  "d": "Diseño e implementación son actividades centrales del rol de prueba."
+ }
+},
+{
+ "id": "C1-039",
+ "cap": 1,
+ "oa": "FL-1.4.5",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.5",
+ "enunciado": "En un equipo ágil no existe el cargo de jefe de pruebas.\n¿Qué ocurre con las tareas de gestión de la prueba?",
+ "opciones": {
+  "a": "Las debe asumir la dirección de desarrollo en todos los casos",
+  "b": "Quedan pendientes hasta que se contrate a esa persona",
+  "c": "Desaparecen, porque en ágil no se planifica la prueba",
+  "d": "Parte de ellas puede asumirla el propio equipo ágil"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "En el desarrollo ágil, algunas tareas de gestión de la prueba puede manejarlas el equipo. Las que abarcan varios equipos o toda la organización pueden quedar a cargo de alguien externo al equipo.",
+ "distractores": {
+  "a": "Puede hacerlo, pero no es obligatorio; el rol lo pueden ejercer distintas personas.",
+  "b": "El rol no depende de un cargo específico.",
+  "c": "En ágil se planifica en cada iteración y liberación; las tareas se mantienen."
+ }
+},
+{
+ "id": "C1-040",
+ "cap": 1,
+ "oa": "FL-1.4.5",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.4.5",
+ "enunciado": "¿Cuál afirmación sobre los roles en la prueba es correcta?",
+ "opciones": {
+  "a": "El rol de prueba tiene la responsabilidad general del proceso y del equipo de prueba",
+  "b": "El rol de gestión de la prueba solo lo puede ejercer quien tenga el cargo de jefe de pruebas",
+  "c": "Una misma persona puede ejercer el rol de prueba y el de gestión de la prueba a la vez",
+  "d": "Las tareas de cada rol son fijas y no cambian con el contexto del proyecto"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "Los roles no equivalen a cargos. Distintas personas pueden asumirlos en momentos distintos y una sola puede ejercer ambos al mismo tiempo.",
+ "distractores": {
+  "a": "Esa responsabilidad es del rol de gestión de la prueba.",
+  "b": "También puede ejercerlo un líder de equipo o la jefatura de desarrollo, entre otros.",
+  "d": "Dependen del proyecto, el producto, las habilidades y la organización."
+ }
+},
+{
+ "id": "C1-041",
+ "cap": 1,
+ "oa": "FL-1.4.5",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "1.4.5",
+ "enunciado": "Una persona elabora condiciones de prueba, prepara datos, automatiza guiones y registra resultados. Otra define el enfoque de prueba, sigue el avance y prepara el informe de cierre.\n¿Qué roles ejercen, en ese orden?",
+ "opciones": {
+  "a": "Rol de prueba y rol de gestión de la prueba",
+  "b": "Rol de gestión de la prueba y rol de prueba",
+  "c": "Rol de prueba en ambos casos, con distinta experiencia",
+  "d": "Rol de desarrollo y rol de gestión de la prueba"
+ },
+ "respuesta": [
+  "a"
+ ],
+ "explicacion": "Analizar, diseñar, implementar y ejecutar es el aspecto técnico: rol de prueba. Planificar, monitorizar, controlar y completar corresponde al rol de gestión de la prueba.",
+ "distractores": {
+  "b": "Están invertidos: la primera persona hace el trabajo técnico.",
+  "c": "La segunda persona planifica y monitoriza, tareas propias de la gestión.",
+  "d": "Automatizar guiones de prueba no convierte a la primera persona en desarrolladora."
+ }
+},
+{
+ "id": "C1-042",
+ "cap": 1,
+ "oa": "FL-1.5.1",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "1.5.1",
+ "diario": true,
+ "enunciado": "Un probador debe informar que la función estrella de la versión falla en el caso más común. La persona que la desarrolló suele tomar los defectos como críticas personales.\n¿Cuál es la mejor forma de comunicarlo?",
+ "opciones": {
+  "a": "Reportarlo a la jefatura sin hablar con quien lo desarrolló",
+  "b": "Describir el fallo y su impacto con hechos, en tono constructivo",
+  "c": "Señalar que el defecto se debe a la falta de cuidado de esa persona",
+  "d": "Esperar al cierre del ciclo para no generar un conflicto"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Comunicar defectos puede percibirse como una crítica al producto y a su autor. Por eso la información sobre defectos y fallos debe darse de manera constructiva.",
+ "distractores": {
+  "a": "Evita la conversación, afecta la colaboración y puede empeorar la relación.",
+  "c": "Juzga a la persona y no al producto, lo que dificulta que acepte la información.",
+  "d": "Retrasa la corrección y contradice la retroalimentación temprana."
+ }
+},
+{
+ "id": "C1-043",
+ "cap": 1,
+ "oa": "FL-1.5.1",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.5.1",
+ "enunciado": "¿Para qué le sirve principalmente a un probador el conocimiento del dominio?",
+ "opciones": {
+  "a": "Para aplicar técnicas de prueba con mayor eficacia",
+  "b": "Para usar mejor las herramientas de prueba disponibles",
+  "c": "Para encontrar defectos difíciles prestando atención al detalle",
+  "d": "Para entender a usuarios y negocio, y comunicarse con ellos"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "El conocimiento del dominio permite entender a usuarios finales y representantes del negocio, y comunicarse con ellos.",
+ "distractores": {
+  "a": "Eso lo aporta el conocimiento sobre pruebas.",
+  "b": "Eso lo aporta el conocimiento técnico.",
+  "c": "Eso depende de la minuciosidad, el cuidado y la curiosidad."
+ }
+},
+{
+ "id": "C1-044",
+ "cap": 1,
+ "oa": "FL-1.5.1",
+ "k": "K2",
+ "dificultad": 3,
+ "seccion": "1.5.1",
+ "enunciado": "Un analista está convencido de que su diseño es correcto y le cuesta aceptar un resultado de prueba que muestra lo contrario.\n¿Qué fenómeno describe esta situación?",
+ "opciones": {
+  "a": "La falacia de la ausencia de defectos",
+  "b": "El enmascaramiento de defectos",
+  "c": "El sesgo de confirmación",
+  "d": "La falta de independencia de la prueba"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "El sesgo de confirmación dificulta aceptar información que contradice las creencias que ya se tienen. Es una de las razones por las que la comunicación es una habilidad clave al probar.",
+ "distractores": {
+  "a": "Es creer que verificar y corregir defectos asegura el éxito del sistema.",
+  "b": "Ocurre cuando un defecto impide detectar otro.",
+  "d": "Se refiere a la cercanía entre quien crea y quien prueba, no a la dificultad para aceptar información."
+ }
+},
+{
+ "id": "C1-045",
+ "cap": 1,
+ "oa": "FL-1.5.3",
+ "k": "K2",
+ "dificultad": 1,
+ "seccion": "1.5.3",
+ "enunciado": "¿Cuál es el beneficio principal de la independencia de la prueba?",
+ "opciones": {
+  "a": "Reemplazar la necesidad de conocer a fondo el producto que se prueba",
+  "b": "Reconocer fallos y defectos distintos a los que detecta quien desarrolló",
+  "c": "Reducir el tiempo necesario para corregir los defectos encontrados",
+  "d": "Aumentar el sentido de responsabilidad de desarrollo por la calidad"
+ },
+ "respuesta": [
+  "b"
+ ],
+ "explicacion": "Quienes prueban con independencia tienen otra formación, otra perspectiva técnica y otros sesgos. Por eso suelen reconocer tipos de fallos y defectos diferentes.",
+ "distractores": {
+  "a": "La independencia no sustituye la familiaridad con el producto.",
+  "c": "La independencia no acelera la corrección; incluso puede complicar la comunicación.",
+  "d": "Es al revés: un riesgo es que desarrollo pierda parte de esa responsabilidad."
+ }
+},
+{
+ "id": "C1-046",
+ "cap": 1,
+ "oa": "FL-1.5.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.5.3",
+ "enunciado": "Los componentes los prueba quien los escribe. La integración la revisa otra persona del mismo equipo. El sistema lo prueba un equipo distinto de la misma organización. Un laboratorio externo hace la evaluación final.\n¿Cuáles son los niveles de independencia, en ese orden?",
+ "opciones": {
+  "a": "Cierta, alta, alta y muy alta",
+  "b": "Ninguna, cierta, cierta y alta",
+  "c": "Ninguna, alta, muy alta y muy alta",
+  "d": "Ninguna, cierta, alta y muy alta"
+ },
+ "respuesta": [
+  "d"
+ ],
+ "explicacion": "Quien prueba su propio trabajo no tiene independencia. Un par del mismo equipo aporta cierta independencia. Alguien de otro equipo de la organización, alta. Alguien externo a la organización, muy alta.",
+ "distractores": {
+  "a": "Probar el trabajo propio no aporta independencia, y un par del mismo equipo aporta solo cierta.",
+  "b": "Otro equipo de la organización aporta alta independencia y un laboratorio externo, muy alta.",
+  "c": "Un par del equipo no llega a alta, y otro equipo interno no llega a muy alta."
+ }
+},
+{
+ "id": "C1-047",
+ "cap": 1,
+ "oa": "FL-1.5.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.5.3",
+ "enunciado": "¿Cuáles DOS situaciones son desventajas posibles de la independencia de la prueba?",
+ "opciones": {
+  "a": "Que desarrollo pierda parte de su sentido de responsabilidad por la calidad",
+  "b": "Que se vea a quienes prueban como un cuello de botella",
+  "c": "Que quienes prueban tengan los mismos sesgos que desarrollo",
+  "d": "Que solo se pueda aplicar la independencia en la prueba de aceptación",
+  "e": "Que quienes prueban cuestionen los supuestos de la especificación"
+ },
+ "respuesta": [
+  "a",
+  "b"
+ ],
+ "explicacion": "Entre las desventajas están el aislamiento, los problemas de comunicación, una relación de confrontación, la pérdida de responsabilidad de desarrollo y que se culpe a la prueba por los retrasos.",
+ "distractores": {
+  "c": "Con independencia los sesgos son diferentes.",
+  "d": "Lo habitual es combinar varios niveles de independencia a lo largo del proyecto.",
+  "e": "Es una ventaja: la independencia permite verificar o refutar supuestos."
+ }
+},
+{
+ "id": "C1-048",
+ "cap": 1,
+ "oa": "FL-1.2.3",
+ "k": "K2",
+ "dificultad": 2,
+ "seccion": "1.2.3",
+ "trampa": "conceptos",
+ "enunciado": "Un equipo analiza por qué varias historias salieron con reglas mal escritas. Descubre que nadie recibió formación sobre el producto y decide capacitar a quienes escriben las historias.\n¿Qué representa la falta de formación en este caso?",
+ "opciones": {
+  "a": "Un fallo del proceso de prueba",
+  "b": "El error de quien escribió las reglas",
+  "c": "La causa raíz de los defectos",
+  "d": "Un defecto en las historias"
+ },
+ "respuesta": [
+  "c"
+ ],
+ "explicacion": "La causa raíz es la razón fundamental de un problema, por ejemplo una situación que lleva a cometer errores. Al tratarla se previenen fallos o defectos similares, o se reduce su frecuencia.",
+ "distractores": {
+  "a": "Un fallo es un comportamiento incorrecto observado al ejecutar el sistema.",
+  "b": "El error es la equivocación al escribirlas; la falta de formación es lo que la propició.",
+  "d": "Los defectos son las reglas mal escritas en las historias."
+ }
+}
+]
